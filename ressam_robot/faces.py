@@ -19,7 +19,8 @@ MODEL = os.environ.get("FACE_MODEL", "/tmp/claude-0/s/171201640631/scratchpad/mo
 DET_W = int(os.environ.get("DET_W", 1088))      # full width: catches small background faces
 DET_SCALE = DET_W / W
 DET_H = int(np.ceil(H * DET_SCALE / 32) * 32)
-CACHE = os.path.join(WORK, "faces")
+CACHE = os.environ.get("FACE_CACHE", os.path.join(WORK, "faces"))
+CACHES = [os.path.join(WORK, "faces"), os.path.join(WORK, "faces768")]   # multi-scale union
 LABELS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "face_labels.json")
 
 
@@ -183,7 +184,8 @@ def blur_face(img, box, strength=1.0):
     img[Y1:Y2, X1:X2] = (roi * (1 - mask[..., None]) + bl * mask[..., None]).astype(np.uint8)
 
 
-def track_hits_point(tr, f, x, y, slack=0.15):
+def track_hits_point(tr, f, x, y, slack=-0.25):
+    """Point within the box (negative slack = inner region only, so neighbours are not matched)."""
     for ff in (f - 1, f, f + 1):
         b = tr["frames"].get(ff)
         if b:
@@ -215,8 +217,21 @@ def cmd_detect(names):
         print(s["n"], len(frames), "kare,", sum(len(r) for r in res), "tespit", flush=True)
 
 
+def merged_dets(name):
+    runs = [json.load(open(os.path.join(c, name + ".json"))) for c in CACHES if os.path.exists(os.path.join(c, name + ".json"))]
+    out = []
+    for fi in range(len(runs[0])):
+        ds = [d for r in runs for d in r[fi]]
+        if len(ds) > 1:
+            b = np.array([d["box"] for d in ds], np.float32)
+            sc = np.array([d["score"] for d in ds], np.float32)
+            ds = [ds[i] for i in nms(b, sc, 0.4)]
+        out.append(ds)
+    return out
+
+
 def load_tracks(name, min_len=3):
-    dets = json.load(open(os.path.join(CACHE, name + ".json")))
+    dets = merged_dets(name)
     tracks = build_tracks(dets)
     out = []
     for tr in tracks:
@@ -280,6 +295,11 @@ def cmd_blur():
                 continue
             for f, b in dense_track(tr, n).items():
                 plan.setdefault(f, []).append(b)
+        for kfs in labels.get(name, {}).get("track_kf", []):    # manual keyframed boxes [[f, x1, y1, x2, y2], ...]
+            kfs = sorted(kfs)
+            fk = [k[0] for k in kfs]
+            for f in range(max(0, fk[0]), min(n, fk[-1] + 1)):
+                plan.setdefault(f, []).append([float(np.interp(f, fk, [k[j] for k in kfs])) for j in range(1, 5)])
         for f0, f1, x1, y1, x2, y2 in extra:
             for f in range(max(0, f0), min(n, f1 + 1)):
                 plan.setdefault(f, []).append([x1, y1, x2, y2])
