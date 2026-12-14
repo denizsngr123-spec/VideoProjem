@@ -67,6 +67,8 @@ class Shot:
         self.__dict__.update(cfg)
         m = meta[cfg["n"]]
         self.file, self.pre = m["file"], m["pre"]
+        if os.environ.get("BLUR") == "1":          # cocuk yuzleri bulaniklastirilmis planlar
+            self.file = m["blur_file"]
         self.ka = cfg.get("ka", (0.5, 0.5))
         self.frames = None
 
