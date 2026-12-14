@@ -184,6 +184,105 @@ def blur_face(img, box, strength=1.0):
     img[Y1:Y2, X1:X2] = (roi * (1 - mask[..., None]) + bl * mask[..., None]).astype(np.uint8)
 
 
+# ---------------- kalp cikartmasi (bulaniklastirma yerine) ----------------
+def _heart_base(S=512):
+    t = np.linspace(0, 2 * np.pi, 800)
+    x = 16 * np.sin(t) ** 3
+    y = -(13 * np.cos(t) - 5 * np.cos(2 * t) - 2 * np.cos(3 * t) - np.cos(4 * t))
+    pad = S * 0.09
+    sc = (S - 2 * pad) / 32.0
+    pts = np.stack([x * sc + S / 2, (y - y.min()) * sc + pad + (S - 2 * pad - (y.max() - y.min()) * sc) / 2], 1)
+    m = np.zeros((S, S), np.uint8)
+    cv2.fillPoly(m, [pts.astype(np.int32)], 255, lineType=cv2.LINE_AA)
+    dt = cv2.distanceTransform((m > 127).astype(np.uint8), cv2.DIST_L2, 5)
+    cy, cx = np.unravel_index(np.argmax(dt), dt.shape)
+    return m, (cx, cy), dt.max()
+
+
+HEART_M, HEART_C, HEART_R = _heart_base()
+_SPRITES = {}
+
+
+def heart_sprite(color):
+    """RGBA kalp: beyaz kenar, yumusak golge, ustten aydinlik degrade, parlak nokta."""
+    key = tuple(int(c) for c in color)
+    if key in _SPRITES:
+        return _SPRITES[key]
+    S = HEART_M.shape[0]
+    fill = HEART_M.astype(np.float32) / 255
+    k = int(S * 0.045) * 2 + 1
+    outl = cv2.dilate(HEART_M, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (k, k))).astype(np.float32) / 255
+    sh = np.roll(cv2.GaussianBlur(outl, (0, 0), S * 0.02), int(S * 0.025), axis=0) * 0.35
+    yy, xx = np.mgrid[0:S, 0:S].astype(np.float32)
+    c = np.array(key, np.float32)
+    if key == (250, 250, 250):
+        edge = np.array([255, 120, 170], np.float32)            # beyaz kalbe pembe kenar
+    else:
+        edge = np.array([255, 255, 255], np.float32)
+    g = (yy / S)[..., None]
+    body = (c + (255 - c) * 0.30) * (1 - g) + c * 0.88 * g      # ustten aydinlik
+    hl = np.exp(-(((xx - S * 0.33) / (S * 0.075)) ** 2 + ((yy - S * 0.30) / (S * 0.045)) ** 2))
+    hl = cv2.warpAffine(hl, cv2.getRotationMatrix2D((S * 0.33, S * 0.30), 35, 1), (S, S))[..., None]
+    body = body * (1 - hl * 0.55) + 255 * hl * 0.55
+    rgb = edge * outl[..., None] * (1 - fill[..., None]) + body * fill[..., None]
+    a = np.clip(outl + sh * (1 - outl), 0, 1)
+    rgb = np.where(outl[..., None] > 0.01, rgb / np.maximum(outl[..., None], 1e-3), 0)  # golge siyah
+    rgba = np.dstack([np.clip(rgb, 0, 255), a * 255]).astype(np.float32)
+    _SPRITES[key] = rgba
+    return rgba
+
+
+def clothing_color(frames, boxes):
+    """Yuzun altindaki kiyafet bolgesinin medyan rengi -> canli bir kalp rengi."""
+    px = []
+    for f, (x1, y1, x2, y2) in boxes:
+        fw, fh = x2 - x1, y2 - y1
+        cx = (x1 + x2) / 2
+        X1, X2 = int(max(0, cx - 0.35 * fw)), int(min(W, cx + 0.35 * fw))
+        Y1, Y2 = int(max(0, y2 + 0.7 * fh)), int(min(H, y2 + 1.7 * fh))
+        if X2 - X1 > 4 and Y2 - Y1 > 4:
+            px.append(frames[f, Y1:Y2:3, X1:X2:3].reshape(-1, 3))
+    if not px:
+        return (255, 120, 170)
+    med = np.median(np.concatenate(px), 0) / 255
+    import colorsys
+    h, s, v = colorsys.rgb_to_hsv(*med)
+    if s < 0.30 and v > 0.58:
+        return (250, 250, 250)                                   # beyaz/krem kiyafet
+    if 0.0 <= h < 0.12 and s < 0.6 and v > 0.3:                  # ten/ahsap tonu: canli karamel-turuncu
+        h, s, v = 0.07, 0.75, 0.95
+    if s < 0.16:
+        if v > 0.62:
+            return (250, 250, 250)                               # beyaz/krem kiyafet
+        v = max(0.22, min(v, 0.45))
+        r, g, b = colorsys.hsv_to_rgb(h, s, v)
+        return (int(r * 255), int(g * 255), int(b * 255))
+    s = min(0.95, max(0.62, s * 1.4 + 0.1))
+    v = min(1.0, max(0.62, v * 1.35))
+    r, g, b = colorsys.hsv_to_rgb(h, s, v)
+    return (int(r * 255), int(g * 255), int(b * 255))
+
+
+def draw_heart(img, box, color, f):
+    x1, y1, x2, y2 = box
+    fw, fh = x2 - x1, y2 - y1
+    pulse = 1 + 0.05 * (0.5 + 0.5 * np.sin(2 * np.pi * f / 15))
+    scale = 0.56 * max(fw, fh) / HEART_R * pulse                 # ic cember yuzu tamamen kaplar
+    spr = heart_sprite(color)
+    S = spr.shape[0]
+    D = max(4, int(S * scale))
+    sp = cv2.resize(spr, (D, D), interpolation=cv2.INTER_AREA if D < S else cv2.INTER_LINEAR)
+    ox = int((x1 + x2) / 2 - HEART_C[0] * scale)
+    oy = int((y1 + y2) / 2 - fh * 0.04 - HEART_C[1] * scale)
+    X1, Y1, X2, Y2 = max(0, ox), max(0, oy), min(W, ox + D), min(H, oy + D)
+    if X2 <= X1 or Y2 <= Y1:
+        return
+    s = sp[Y1 - oy:Y2 - oy, X1 - ox:X2 - ox]
+    a = s[..., 3:4] / 255
+    roi = img[Y1:Y2, X1:X2].astype(np.float32)
+    img[Y1:Y2, X1:X2] = (roi * (1 - a) + s[..., :3] * a).astype(np.uint8)
+
+
 def track_hits_point(tr, f, x, y, slack=-0.25):
     """Point within the box (negative slack = inner region only, so neighbours are not matched)."""
     for ff in (f - 1, f, f + 1):
@@ -294,18 +393,30 @@ def cmd_blur():
             if ti in skip:
                 continue
             for f, b in dense_track(tr, n).items():
-                plan.setdefault(f, []).append(b)
-        for kfs in labels.get(name, {}).get("track_kf", []):    # manual keyframed boxes [[f, x1, y1, x2, y2], ...]
+                plan.setdefault(f, []).append((b, "t%d" % ti))
+        for ki, kfs in enumerate(labels.get(name, {}).get("track_kf", [])):    # manual keyframed boxes
             kfs = sorted(kfs)
             fk = [k[0] for k in kfs]
             for f in range(max(0, fk[0]), min(n, fk[-1] + 1)):
-                plan.setdefault(f, []).append([float(np.interp(f, fk, [k[j] for k in kfs])) for j in range(1, 5)])
-        for f0, f1, x1, y1, x2, y2 in extra:
+                plan.setdefault(f, []).append(([float(np.interp(f, fk, [k[j] for k in kfs])) for j in range(1, 5)], "k%d" % ki))
+        for ei, (f0, f1, x1, y1, x2, y2) in enumerate(extra):
             for f in range(max(0, f0), min(n, f1 + 1)):
-                plan.setdefault(f, []).append([x1, y1, x2, y2])
-        for f, boxes in plan.items():
-            for b in boxes:
-                blur_face(frames[f], b)
+                plan.setdefault(f, []).append(([x1, y1, x2, y2], "e%d" % ei))
+        STYLE = os.environ.get("FACE_STYLE", "heart")
+        colors = {}
+        if STYLE == "heart":
+            per = {}
+            for f, items in plan.items():
+                for b, key in items:
+                    per.setdefault(key, []).append((f, b))
+            for key, lst in per.items():
+                colors[key] = clothing_color(frames, lst[::max(1, len(lst) // 10)])
+        for f, items in plan.items():
+            for b, key in items:
+                if STYLE == "heart":
+                    draw_heart(frames[f], b, colors[key], f)
+                else:
+                    blur_face(frames[f], b)
         out = os.path.join(outdir, name + ".mp4")
         p = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
                               "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "fast", "-crf", "12",
