@@ -91,7 +91,7 @@ shots = [Shot(s) for s in SHOTS]
 
 
 # ======================================================================= global motion
-HITS = [(0.5, 0.8), (1.0, 0.55), (8.5, 0.25), (9.0, 0.3), (9.5, 0.35), (10.0, 1.0),
+HITS = [(0.5, 0.8), (1.0, 0.55), (10.0, 1.0),
         (26.5, 0.35), (27.0, 0.45), (28.0, 0.8)]
 
 
@@ -558,7 +558,6 @@ def chapter(num, word_lines, size=150):
 CH1 = chapter("01", ["İNŞA ET"])
 CH2 = chapter("02", ["ÇALIŞTIR!"], 170)
 CH3 = chapter("03", ["SANAT", "BAŞLASIN!"], 150)
-COUNT = {n: text_sprite(n, MONT(560), extrude=(C_PINK, 12, 1.8, 1.8), shadow=0.6) for n in "321"}
 
 SCI_HEAD = text_sprite("BİLİM KÖŞESİ", MONT(38, "Black"), fill=C_YELLOW, tracking=5, shadow=0)
 SCI_TXT = text_sprite("Pervane döner → robot titrer → çizer!", fit_font("Pervane döner → robot titrer → çizer!", 900, lambda z: MONT(z, "Bold")), shadow=0)
@@ -681,21 +680,6 @@ def overlay(t):
 
     # ---------------- chapter 01
     draw_chapter(cv, t, CH1, 4.15, 6.85)
-
-    # ---------------- countdown
-    for n, t0 in zip("321", (8.5, 9.0, 9.5)):
-        if t0 <= t < t0 + 0.5:
-            q = (t - t0) / 0.5
-            sc = 1.5 - 0.5 * ease_out(clamp(q / 0.35), 4) + 0.12 * q
-            al = clamp(q / 0.08) * (1 - ease_in(clamp((q - 0.7) / 0.3), 2))
-            place(cv, COUNT[n], 540, 930, scale=sc * 0.9, alpha=al)
-            ring = loop_points(540, 930, 300, 300, turns=1.0, rot=0, n=160, start=-90)
-            res = stroke_layer(ring, ease_out(q / 0.45), [C_PINK, C_YELLOW, C_GREEN][int(n) - 1], 10)
-            if res:
-                img, pos = res
-                if al < 1:
-                    img.putalpha(img.getchannel("A").point(lambda v: int(v * al)))
-                paste_clip(cv, img, *pos)
 
     # ---------------- chapter 02 / 03
     draw_chapter(cv, t, CH2, 10.0, 11.7, y=1280)

@@ -2,7 +2,7 @@
 
 Bolumler (saniye):
   0-4   giris (pad + arp, baslik vuruslari 0.5 / 1.0)
-  4-10  insa (davul girer), 8-10 yukselis + geri sayim, 9.875 sessizlik
+  4-10  insa (davul girer), 8-10 yukselis, 9.875 sessizlik
   10-20 DROP (tam ritim + zil melodisi)
   20-26 duygusal bolum (yumusak), 25-26 yukselis
   26-28 final ritim, 28 kapanis akoru
@@ -274,9 +274,6 @@ fx.add(riser(1.95), 8.0 - 0.05, 0.55)
 fx.add(riser(1.0), 25.0, 0.4)
 fx.add(riser(0.95), 27.05, 0.3)
 
-# countdown blips 3-2-1
-for t0, m in [(8.5, 84), (9.0, 86), (9.5, 88)]:
-    fx.add(blip(m), t0, 0.5)
 
 # transition whooshes
 for (tc, kind, d) in TRANSITIONS:
