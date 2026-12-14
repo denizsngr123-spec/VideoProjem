@@ -200,6 +200,8 @@ def _heart_base(S=512):
 
 
 HEART_M, HEART_C, HEART_R = _heart_base()
+_cols = np.where(HEART_M.max(0) > 127)[0]
+HEART_WPX = _cols[-1] - _cols[0]          # kalbin piksel genisligi
 _SPRITES = {}
 
 
@@ -210,7 +212,7 @@ def heart_sprite(color):
         return _SPRITES[key]
     S = HEART_M.shape[0]
     fill = HEART_M.astype(np.float32) / 255
-    k = int(S * 0.045) * 2 + 1
+    k = int(S * 0.03) * 2 + 1
     outl = cv2.dilate(HEART_M, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (k, k))).astype(np.float32) / 255
     sh = np.roll(cv2.GaussianBlur(outl, (0, 0), S * 0.02), int(S * 0.025), axis=0) * 0.35
     yy, xx = np.mgrid[0:S, 0:S].astype(np.float32)
@@ -266,14 +268,14 @@ def clothing_color(frames, boxes):
 def draw_heart(img, box, color, f):
     x1, y1, x2, y2 = box
     fw, fh = x2 - x1, y2 - y1
-    pulse = 1 + 0.05 * (0.5 + 0.5 * np.sin(2 * np.pi * f / 15))
-    scale = 0.56 * max(fw, fh) / HEART_R * pulse                 # ic cember yuzu tamamen kaplar
+    pulse = 1 + 0.03 * (0.5 + 0.5 * np.sin(2 * np.pi * f / 15))
+    scale = float(os.environ.get("HEART_K", 0.92)) * max(fw, fh) / HEART_WPX * pulse   # kalp ~ yuz boyutunda
     spr = heart_sprite(color)
     S = spr.shape[0]
     D = max(4, int(S * scale))
     sp = cv2.resize(spr, (D, D), interpolation=cv2.INTER_AREA if D < S else cv2.INTER_LINEAR)
     ox = int((x1 + x2) / 2 - HEART_C[0] * scale)
-    oy = int((y1 + y2) / 2 - fh * 0.04 - HEART_C[1] * scale)
+    oy = int((y1 + y2) / 2 + fh * 0.03 - HEART_C[1] * scale)
     X1, Y1, X2, Y2 = max(0, ox), max(0, oy), min(W, ox + D), min(H, oy + D)
     if X2 <= X1 or Y2 <= Y1:
         return
