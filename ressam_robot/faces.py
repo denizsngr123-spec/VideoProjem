@@ -217,10 +217,7 @@ def heart_sprite(color):
     sh = np.roll(cv2.GaussianBlur(outl, (0, 0), S * 0.02), int(S * 0.025), axis=0) * 0.35
     yy, xx = np.mgrid[0:S, 0:S].astype(np.float32)
     c = np.array(key, np.float32)
-    if key == (250, 250, 250):
-        edge = np.array([255, 120, 170], np.float32)            # beyaz kalbe pembe kenar
-    else:
-        edge = np.array([255, 255, 255], np.float32)
+    edge = np.array([255, 255, 255], np.float32)
     g = (yy / S)[..., None]
     body = (c + (255 - c) * 0.30) * (1 - g) + c * 0.88 * g      # ustten aydinlik
     hl = np.exp(-(((xx - S * 0.33) / (S * 0.075)) ** 2 + ((yy - S * 0.30) / (S * 0.045)) ** 2))
@@ -248,21 +245,17 @@ def clothing_color(frames, boxes):
         return (255, 120, 170)
     med = np.median(np.concatenate(px), 0) / 255
     import colorsys
-    h, s, v = colorsys.rgb_to_hsv(*med)
-    if s < 0.30 and v > 0.58:
-        return (250, 250, 250)                                   # beyaz/krem kiyafet
-    if 0.0 <= h < 0.12 and s < 0.6 and v > 0.3:                  # ten/ahsap tonu: canli karamel-turuncu
-        h, s, v = 0.07, 0.75, 0.95
-    if s < 0.16:
-        if v > 0.62:
-            return (250, 250, 250)                               # beyaz/krem kiyafet
-        v = max(0.22, min(v, 0.45))
-        r, g, b = colorsys.hsv_to_rgb(h, s, v)
-        return (int(r * 255), int(g * 255), int(b * 255))
-    s = min(0.95, max(0.62, s * 1.4 + 0.1))
-    v = min(1.0, max(0.62, v * 1.35))
-    r, g, b = colorsys.hsv_to_rgb(h, s, v)
-    return (int(r * 255), int(g * 255), int(b * 255))
+    h, sat, v = colorsys.rgb_to_hsv(*med)
+    # emoji kalp paleti: kiyafet rengine en yakin canli ton
+    PAL = {"kirmizi": (255, 59, 92), "turuncu": (255, 140, 50), "sari": (255, 205, 40), "yesil": (40, 205, 110),
+           "mavi": (45, 150, 255), "mor": (160, 95, 255), "pembe": (255, 105, 180)}
+    if sat < 0.22 or v < 0.22:                        # notr: beyaz/gri/siyah kiyafet
+        return PAL["pembe"] if v > 0.5 else PAL["mor"]
+    if h < 0.12 and sat < 0.6:                        # kahve/bej/ten tonu
+        return PAL["turuncu"]
+    hues = {"kirmizi": 0.0, "turuncu": 0.07, "sari": 0.14, "yesil": 0.36, "mavi": 0.59, "mor": 0.76, "pembe": 0.9}
+    best = min(hues, key=lambda k: min(abs(h - hues[k]), 1 - abs(h - hues[k])))
+    return PAL[best]
 
 
 def draw_heart(img, box, color, f):
