@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="blue">#1240E0</color>
+    <color name="blue_dark">#0B2BA8</color>
+    <color name="ink">#0B0D14</color>
+    <color name="mute">#4A5068</color>
+    <color name="zone">#EEF2FF</color>
+    <color name="line">#D5DCF5</color>
+    <color name="bad">#B3261E</color>
+    <color name="ok">#0F7A3A</color>
+    <color name="white">#FFFFFF</color>
+</resources>

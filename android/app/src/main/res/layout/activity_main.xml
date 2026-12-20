@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:background="@color/white"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/blue"
+        android:orientation="vertical"
+        android:paddingStart="16dp"
+        android:paddingTop="18dp"
+        android:paddingEnd="16dp"
+        android:paddingBottom="18dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/app_name"
+            android:textColor="@color/white"
+            android:textSize="34sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Videoyu kaliteyi koruyarak istediğiniz boyuta indirir."
+            android:textColor="#DBE3FF"
+            android:textSize="16sp" />
+    </LinearLayout>
+
+    <ScrollView
+        android:id="@+id/scroll"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:paddingBottom="32dp">
+
+            <!-- Choose a video -->
+            <LinearLayout android:id="@+id/cardPick" style="@style/Card">
+
+                <TextView
+                    android:id="@+id/btnPick"
+                    android:layout_width="match_parent"
+                    android:layout_height="120dp"
+                    android:background="@drawable/pick_box"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:gravity="center"
+                    android:text="Video seç"
+                    android:textColor="@color/blue"
+                    android:textSize="19sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/info"
+                    style="@style/Body"
+                    android:textColor="@color/ink"
+                    android:visibility="gone" />
+
+                <TextView
+                    android:id="@+id/pickErr"
+                    style="@style/Body"
+                    android:textColor="@color/bad"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <!-- Settings -->
+            <LinearLayout android:id="@+id/cardSet" style="@style/Card">
+
+                <TextView style="@style/CardTitle" android:text="Ayarlar" />
+
+                <TextView style="@style/Label" android:text="Hedef boyut (MB)" />
+
+                <EditText
+                    android:id="@+id/target"
+                    android:hint="Hedef boyut (MB)"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:layout_marginTop="6dp"
+                    android:importantForAutofill="no"
+                    android:inputType="number"
+                    android:maxLength="4"
+                    android:text="50"
+                    android:textSize="17sp" />
+
+                <TextView style="@style/Label" android:text="Çözünürlük" />
+
+                <Spinner
+                    android:id="@+id/res"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:layout_marginTop="6dp" />
+
+                <TextView
+                    android:id="@+id/plan"
+                    style="@style/Body"
+                    android:text="Önce bir video seçin." />
+
+                <Button
+                    android:id="@+id/btnGo"
+                    style="@style/MainButton"
+                    android:enabled="false"
+                    android:text="Küçült" />
+            </LinearLayout>
+
+            <!-- Working -->
+            <LinearLayout
+                android:id="@+id/cardRun"
+                style="@style/Card"
+                android:visibility="gone">
+
+                <TextView
+                    android:id="@+id/runTitle"
+                    style="@style/CardTitle"
+                    android:text="Küçültülüyor…" />
+
+                <TextView
+                    android:id="@+id/pct"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="%0"
+                    android:textColor="@color/ink"
+                    android:textSize="44sp"
+                    android:textStyle="bold" />
+
+                <ProgressBar
+                    android:id="@+id/bar"
+                    style="@android:style/Widget.ProgressBar.Horizontal"
+                    android:layout_width="match_parent"
+                    android:layout_height="14dp"
+                    android:layout_marginTop="10dp"
+                    android:max="100"
+                    android:progressDrawable="@drawable/progress" />
+
+                <TextView
+                    android:id="@+id/times"
+                    style="@style/Body"
+                    android:text="Geçen: 0:00 · Kalan: hesaplanıyor" />
+
+                <TextView
+                    style="@style/Body"
+                    android:text="Bitene kadar bu ekranda kalın. Ekran kendiliğinden kapanmaz." />
+
+                <Button
+                    android:id="@+id/btnStop"
+                    style="@style/AltButton"
+                    android:text="Durdur" />
+            </LinearLayout>
+
+            <!-- Done -->
+            <LinearLayout
+                android:id="@+id/cardDone"
+                style="@style/Card"
+                android:visibility="gone">
+
+                <TextView style="@style/CardTitle" android:text="Hazır" />
+
+                <TextView
+                    android:id="@+id/outSize"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/ink"
+                    android:textSize="44sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/outMsg"
+                    style="@style/Body"
+                    android:textColor="@color/ok" />
+
+                <TextView style="@style/Label" android:layout_marginTop="14dp" android:text="Dosya adı" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <EditText
+                        android:id="@+id/fileName"
+                        android:hint="Dosya adı"
+                        android:layout_width="0dp"
+                        android:layout_height="52dp"
+                        android:layout_weight="1"
+                        android:importantForAutofill="no"
+                        android:inputType="text"
+                        android:imeOptions="actionDone"
+                        android:maxLength="120"
+                        android:selectAllOnFocus="true"
+                        android:textSize="17sp" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:text=".mp4"
+                        android:textColor="@color/mute"
+                        android:textSize="17sp" />
+                </LinearLayout>
+
+                <Button
+                    android:id="@+id/btnSave"
+                    style="@style/MainButton"
+                    android:text="Galeriye kaydet" />
+
+                <TextView
+                    android:id="@+id/savedMsg"
+                    style="@style/Body"
+                    android:textColor="@color/ok"
+                    android:visibility="gone" />
+
+                <Button
+                    android:id="@+id/btnShare"
+                    style="@style/MainButton"
+                    android:text="Paylaş"
+                    android:visibility="gone" />
+
+                <Button
+                    android:id="@+id/btnPlay"
+                    style="@style/AltButton"
+                    android:text="İzle"
+                    android:visibility="gone" />
+
+                <Button
+                    android:id="@+id/btnAgain"
+                    style="@style/AltButton"
+                    android:text="Başka video küçült" />
+            </LinearLayout>
+
+            <TextView
+                style="@style/Body"
+                android:layout_marginTop="16dp"
+                android:text="Video telefonunuzda işlenir, hiçbir yere gönderilmez. İnternet gerekmez." />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
