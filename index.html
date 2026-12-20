@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Video küçült</title>
+<meta name="claude:search" content="Telefonda çalışan bir video küçültme aracı. Bir video seçip hedef boyutu (ör. 50 MB) yazıyorsunuz; araç videoyu cihazın kendi kodlayıcısıyla, kaliteyi olabildiğince koruyarak bu boyuta indiriyor ve indirmenizi sağlıyor. Mavi başlık şeridi, büyük video seçme alanı, ilerleme çubuğu ve önizlemeli sonuç ekranı var. Video sıkıştırıcı, MP4 küçültücü.">
+<meta name="description" content="Videoyu telefonda, kaliteyi koruyarak istenen boyuta (ör. 50 MB) indirir. Video cihazdan dışarı çıkmaz.">
+<meta name="theme-color" content="#1240e0">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/mediabunny@1.66.5/dist/bundles/mediabunny.min.mjs" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0a0d18);--ink:light-dark(#0b0d14,#eef1fb);--mute:light-dark(#4a5068,#a3abc6);--zone:light-dark(#eef2ff,#141a30);--line:light-dark(#d5dcf5,#27304f);--blue:#1240e0;--blue-ink:light-dark(#1240e0,#8aa4ff);--bad:light-dark(#b3261e,#ff8a80);--ok:light-dark(#0f7a3a,#7be3a3)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,.big{font-family:"Space Grotesk",Inter,system-ui,sans-serif;font-weight:700;line-height:1.05;margin:0}
+header{background:var(--blue);color:#fff;padding:22px 16px 20px}
+header div,main{max-width:640px;margin:0 auto}
+h1{font-size:clamp(32px,8vw,44px)}
+header p{margin:6px 0 0;color:#dbe3ff;font-size:16px}
+main{padding:16px 16px 48px;display:grid;gap:16px}
+section{background:var(--zone);border:1px solid var(--line);border-radius:14px;padding:16px}
+h2{font-size:20px;margin-bottom:12px}
+.pick{display:flex;align-items:center;justify-content:center;gap:12px;min-height:132px;border:2px dashed var(--blue-ink);border-radius:12px;background:var(--bg);color:var(--blue-ink);font:600 19px/1.2 "Space Grotesk",Inter,sans-serif;cursor:pointer;text-align:center;padding:16px}
+.pick:focus-within{outline:3px solid var(--blue-ink);outline-offset:3px}
+.pick input{position:absolute;opacity:0;width:1px;height:1px}
+.pick svg{flex:none}
+.facts{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr) minmax(0,.8fr);gap:8px;margin:14px 0 0;padding:0;list-style:none}
+.facts li{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px}
+.facts span{display:block;font-size:13px;color:var(--mute)}
+.facts b{font:600 17px/1.2 "Space Grotesk",Inter,sans-serif;white-space:nowrap}
+.name{margin:12px 0 0;font-size:14px;color:var(--mute);overflow-wrap:anywhere}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+label{display:grid;gap:6px;font-weight:600;font-size:15px}
+input[type=number],select{font:16px Inter,system-ui,sans-serif;min-height:48px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);width:100%}
+input:focus-visible,select:focus-visible,button:focus-visible,a.btn:focus-visible{outline:3px solid var(--blue-ink);outline-offset:2px}
+.plan{margin:12px 0 0;font-size:15px;color:var(--mute)}
+.plan b{color:var(--ink)}
+button,a.btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:52px;width:100%;border:0;border-radius:12px;background:var(--blue);color:#fff;font:600 18px "Space Grotesk",Inter,sans-serif;cursor:pointer;text-decoration:none;padding:0 16px}
+button:disabled{opacity:.45;cursor:default}
+button.alt,a.btn.alt{background:var(--bg);color:var(--blue-ink);border:2px solid var(--blue-ink)}
+.acts{display:grid;gap:10px;margin-top:14px}
+.bar{height:14px;border-radius:7px;background:var(--bg);border:1px solid var(--line);overflow:hidden;margin:12px 0 8px}
+.bar i{display:block;height:100%;width:0;background:var(--blue);transition:width .3s}
+.big{font-size:44px}
+.stat{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:var(--mute);font-size:15px}
+.note{font-size:14px;color:var(--mute);margin:10px 0 0}
+.msg{margin:12px 0 0;font-weight:500}
+.msg.bad{color:var(--bad)}.msg.ok{color:var(--ok)}
+video{display:block;width:100%;max-height:60vh;background:#000;border-radius:10px;margin-top:12px}
+.trust{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--mute)}
+.trust svg{flex:none;margin-top:2px;color:var(--blue-ink)}
+[hidden]{display:none!important}
+@media(max-width:340px){.facts{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){.bar i{transition:none}}
+</style>
+</head>
+<body>
+<header><div>
+  <h1>Video küçült</h1>
+  <p>Videoyu kaliteyi koruyarak istediğiniz boyuta indirir.</p>
+</div></header>
+
+<main>
+  <section id="s-pick">
+    <label class="pick" for="file">
+      <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="5" width="15" height="14" rx="2"/><path d="m17 10 5-3v10l-5-3z"/></svg>
+      <span id="pick-txt">Video seç</span>
+      <input id="file" type="file" accept="video/*">
+    </label>
+    <div id="facts" hidden>
+      <ul class="facts">
+        <li><span>Boyut</span><b id="f-size"></b></li>
+        <li><span>Çözünürlük</span><b id="f-res"></b></li>
+        <li><span>Süre</span><b id="f-dur"></b></li>
+      </ul>
+      <p class="name" id="f-name"></p>
+    </div>
+    <p class="msg bad" id="pick-err" hidden></p>
+  </section>
+
+  <section id="s-set">
+    <h2>Ayarlar</h2>
+    <div class="row">
+      <label>Hedef boyut (MB)
+        <input id="target" type="number" inputmode="decimal" min="1" max="4000" step="1" value="50">
+      </label>
+      <label>Çözünürlük
+        <select id="res">
+          <option value="auto">Otomatik</option>
+          <option value="orig">Orijinal</option>
+          <option value="1080">1080p</option>
+          <option value="720">720p</option>
+          <option value="480">480p</option>
+        </select>
+      </label>
+    </div>
+    <p class="plan" id="plan">Önce bir video seçin.</p>
+    <div class="acts">
+      <button id="go" disabled>Küçült</button>
+    </div>
+  </section>
+
+  <section id="s-run" hidden>
+    <h2 id="run-title">Küçültülüyor…</h2>
+    <div class="big" id="pct">%0</div>
+    <div class="bar" role="progressbar" aria-labelledby="run-title" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="bar"><i></i></div>
+    <div class="stat"><span id="elapsed">Geçen: 0:00</span><span id="eta">Kalan: hesaplanıyor</span></div>
+    <p class="note">Bitene kadar ekranı açık tutun ve bu sayfadan çıkmayın; arka planda telefon işlemi durdurabilir.</p>
+    <div class="acts"><button class="alt" id="stop">Durdur</button></div>
+  </section>
+
+  <section id="s-done" hidden>
+    <h2>Hazır</h2>
+    <div class="big" id="out-size"></div>
+    <p class="msg ok" id="out-msg"></p>
+    <video id="preview" controls playsinline></video>
+    <div class="acts">
+      <button id="dl">İndir</button>
+      <button class="alt" id="share" hidden>Paylaş</button>
+      <button class="alt" id="again">Başka video küçült</button>
+    </div>
+    <p class="msg" id="dl-msg" hidden></p>
+    <p class="note" id="dl-note">İndirilen video telefonun <b>İndirilenler (Download)</b> klasörüne kaydedilir.</p>
+  </section>
+
+  <p class="trust"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>Video telefonunuzda işlenir, hiçbir yere gönderilmez.</p>
+</main>
+
+<script type="module" src="app.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
