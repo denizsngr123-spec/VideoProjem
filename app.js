@@ -1,7 +1,9 @@
-import {
-  Input, Output, Conversion, ALL_FORMATS, BlobSource, BufferTarget,
-  Mp4OutputFormat, Quality, getFirstEncodableVideoCodec,
-} from 'https://cdn.jsdelivr.net/npm/mediabunny@1.66.5/dist/bundles/mediabunny.min.mjs';
+// Loaded on its own, so the page still answers (with a clear message) if the library cannot be fetched.
+const LIB_URL = 'https://cdn.jsdelivr.net/npm/mediabunny@1.66.5/dist/bundles/mediabunny.min.mjs';
+const libP = import(LIB_URL);
+const LIB_FAIL = 'Video işleme bileşeni yüklenemedi. İnternet bağlantınızı kontrol edip sayfayı yenileyin.';
+libP.catch(() => showPickError(LIB_FAIL));
+const lib = () => libP.catch(() => { throw new Error(LIB_FAIL); });
 
 const $ = (id) => document.getElementById(id);
 const MB = 1000 * 1000;          // the platform's "50 MB" read as decimal megabytes: the safer reading
@@ -45,6 +47,7 @@ function showPickError(text) {
 
 // ---------- reading the chosen video ----------
 async function probe(f) {
+  const { Input, ALL_FORMATS, BlobSource } = await lib();
   const input = new Input({ source: new BlobSource(f), formats: ALL_FORMATS });
   try {
     const v = await input.getPrimaryVideoTrack();
@@ -125,7 +128,7 @@ $('file').addEventListener('change', async () => {
   } catch (err) {
     file = null;
     $('plan').textContent = 'Önce bir video seçin.';
-    showPickError(`Video okunamadı: ${err.message || err}`);
+    showPickError(err.message === LIB_FAIL ? LIB_FAIL : `Video okunamadı: ${err.message || err}`);
     return;
   }
   $('f-size').textContent = fmtMB(f.size);
@@ -143,6 +146,10 @@ for (const id of ['target', 'res']) {
 
 // ---------- the encode ----------
 async function encodeOnce(plan, onProgress) {
+  const {
+    Input, Output, Conversion, ALL_FORMATS, BlobSource, BufferTarget,
+    Mp4OutputFormat, Quality, getFirstEncodableVideoCodec,
+  } = await lib();
   const codec = await getFirstEncodableVideoCodec(['avc', 'hevc', 'vp9', 'av1'], {
     width: plan.w, height: plan.h, bitrate: plan.bitrate, frameRate: plan.fps,
   });
