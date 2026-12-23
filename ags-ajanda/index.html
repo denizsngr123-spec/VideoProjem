@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>AGS çalışma ajandası</title>
-<meta name="claude:search" content="AGS sınavı için 24 Aralık 2026 – 8 Mayıs 2027 arası 20 haftalık çalışma ajandası uygulaması. Günlük iki oturum işaretlenir, süre tutulur, kaçan oturum başka güne taşınır; deneme puanları, yanlış defteri, alışkanlıklar ve ders ilerlemesi izlenir. Ay renklerinde bir üst alan ve 135 günlük yol çizimi var. Study planner, exam tracker, countdown.">
+<meta name="claude:search" content="AGS sınavı için 24 Aralık 2026 – 8 Mayıs 2027 arası 20 haftalık çalışma ajandası uygulaması. Günlük iki oturum işaretlenir, süre tutulur, kaçan oturum başka güne taşınır; deneme puanları, yanlış defteri, alışkanlıklar ve ders ilerlemesi izlenir. 43 konunun her biri için bilgi kartı, doğru/yanlış ve mini deneme soruları var. Ay renklerinde bir üst alan ve 135 günlük yol çizimi var. Study planner, exam tracker, countdown.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Nunito:wght@400;600;700;800&display=swap">
 <style>
@@ -160,6 +160,27 @@ details summary{cursor:pointer;min-height:44px;display:flex;align-items:center;f
 .dy input{text-align:center}
 .den{align-items:start}
 form{display:grid;gap:12px}
+.pk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.pk button{background:var(--card);border:1.5px solid color-mix(in srgb,var(--c) 40%,transparent);padding:7px 4px;line-height:1.25;font-size:15px}
+.pk small{display:block;color:var(--soft);font-weight:600;font-size:13px}
+.kl{display:grid;gap:8px;align-content:start}
+.kl details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:0 14px}
+.kl summary{color:var(--ink);gap:12px;min-height:50px;line-height:1.3}.kl summary span{flex:1}.kl summary small{color:var(--soft);font-size:14px;white-space:nowrap}
+.kl .pk{padding-bottom:14px}
+.qz{max-width:680px;margin:auto;display:grid;gap:14px}
+.qz .pb{margin:0}
+.qb{background:light-dark(color-mix(in srgb,var(--c) 7%,#fff),color-mix(in srgb,var(--c) 17%,#1d1b25));border:1.5px solid color-mix(in srgb,var(--c) 26%,transparent);border-radius:18px;padding:20px;display:grid;gap:12px;justify-items:start;overflow-wrap:anywhere}
+.qb .q{font-size:21px;line-height:1.35;font-weight:800;text-wrap:pretty}
+button.qb{width:100%;min-height:250px;align-content:center;justify-items:center;text-align:center;user-select:none}
+button.qb .a{font-size:18px;font-weight:600;line-height:1.45}
+.op{display:grid;gap:8px}
+.op button{display:flex;align-items:center;gap:12px;text-align:left;background:var(--card);border:1.5px solid var(--line);min-height:52px;padding:8px 14px;font-weight:600;line-height:1.35}
+.op button b{flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--fill);font-size:14px}
+.op [aria-pressed=true]{border-color:var(--c);box-shadow:inset 0 0 0 1px var(--c)}.op [aria-pressed=true] b{background:var(--c);color:#fff}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.pair button{min-height:52px}
+.vd{border-radius:14px;padding:12px 16px;background:var(--fill);border-left:6px solid light-dark(#15804b,#4cc38a)}.vd.no{border-color:light-dark(#c42f36,#ff8a8f)}
+.vd b{display:block}
+
 #tm{position:fixed;z-index:6;left:12px;right:12px;bottom:calc(70px + env(safe-area-inset-bottom,0px));max-width:620px;margin:auto;background:#23243a;color:#fff;border-radius:18px;padding:10px 12px 10px 18px;display:flex;align-items:center;gap:10px;flex-wrap:wrap;box-shadow:0 8px 28px #0005}
 #tm>div{flex:1 1 150px;line-height:1.2;font-size:14px}#tm b{display:block;font-size:30px;font-variant-numeric:tabular-nums;line-height:1.1}
 #tm button{background:#ffffff24;color:#fff;padding:0 13px}#tm .ok{background:#fff;color:#23243a}
@@ -180,7 +201,7 @@ form{display:grid;gap:12px}
  <a href="#bugun"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="m8.5 12 2.6 2.6 4.6-5"/></svg>Bugün</a>
  <a href="#plan"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Plan</a>
  <a href="#denemeler"><svg viewBox="0 0 24 24"><path d="M4 20V4M4 20h16M8 15l4-4 3 2 5-6"/></svg>Deneme</a>
- <a href="#yanlislar"><svg viewBox="0 0 24 24"><path d="M6 3h13v18H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zM9.500 9l5 5M14.500 9l-5 5"/></svg>Yanlışlar</a>
+ <a href="#calis"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="13" height="14" rx="2.500"/><path d="M8 3.500h10.500A2.500 2.500 0 0 1 21 6v11M7 14l2 2 3.500-4"/></svg>Çalış</a>
  <a href="#ilerleme"><svg viewBox="0 0 24 24"><path d="M5 20v-7M12 20V4M19 20v-11"/></svg>İlerleme</a>
 </nav>
 <main class="wrap" id="view"></main>
@@ -332,6 +353,784 @@ const EXS=[2,1,4,5,0,3]; // denemede sonuç girilen dersler
 const MON=[[2026,11,'Aralık','Ara','#d63a40'],[2027,0,'Ocak','Oca','#1f6fe0'],[2027,1,'Şubat','Şub','#7c4deb'],[2027,2,'Mart','Mar','#15804b'],[2027,3,'Nisan','Nis','#bf5209'],[2027,4,'Mayıs','May','#cb3d85']];
 const DAY=['Pazar','Pazartesi','Salı','Çarşamba','Perşembe','Cuma','Cumartesi'],DS=['Pt','Sa','Ça','Pe','Cu','Ct','Pz'];
 const HAB=['Telefonsuz çalıştım','Yanlış defteri','Zamanında uyudum'];
+/* Konu bankası. # kimlik | ders | konu, sonra K kart | cevap, D doğru ifade, Y yanlış ifade | doğrusu,
+   S soru | doğru şık | dört yanlış şık | !açıklama. Şıklar ekranda karıştırılır. Satır sırası kayıtlarda anahtar olduğu için yenileri her türün sonuna eklenir. */
+const BANKA=`
+# eb1 | 0 | Eğitimin Temelleri
+K İdealizme göre gerçeklik nerededir? | Düşüncede, idealarda. Değişmez doğrular vardır; öğretmen model ve merkezdedir.
+K Pragmatizmin eğitim anlayışı nedir? | Doğru, işe yarayandır ve değişir. Eğitim yaşamın kendisidir; yaparak yaşayarak öğrenilir.
+K Daimicilik hangi felsefelere dayanır? | İdealizm ve realizme. Değişmeyen evrensel doğrular ve klasik eserler öğretilir.
+K Esasicilik neyi savunur? | Kültürel mirasın özünün, temel bilgi ve becerilerin disiplinle ve öğretmen merkezli aktarılmasını.
+K Yeniden kurmacılıkta okulun görevi nedir? | Toplumu değiştirmek, yeniden biçimlendirmek. Okul değişimin öncüsüdür.
+K Kültürleme ile kültürleşme farkı nedir? | Kültürleme bireye kendi toplumunun kültürünü kazandırır; kültürleşme farklı kültürlerin karşılıklı etkileşimidir.
+D İlerlemecilik pragmatizme dayanır ve öğrenciyi merkeze alır.
+D Okulun açık işlevlerinden biri, bilgi ve beceri kazandırmaktır; eş ve arkadaş edinme gizli işlevdir.
+D Varoluşçuluğa göre birey kendi özünü seçimleriyle kendisi oluşturur.
+Y Daimicilik, değişen toplum ihtiyaçlarına göre sürekli yenilenen bir program ister. | Bunu ilerlemecilik ister; daimicilik değişmeyen evrensel doğruları savunur.
+Y Kültürleme, iki farklı kültürün karşılaşıp birbirini etkilemesidir. | Bu kültürleşmedir. Kültürleme toplumun kendi kültürünü bireye kazandırmasıdır.
+Y Realizme göre gerçeklik insan zihninin ürünüdür. | Realizmde gerçeklik zihinden bağımsız, dış dünyadadır.
+S Bir öğretmen derste öğrencilerin çevre sorunlarına çözüm üretip toplumu dönüştürecek projeler yapmasını istiyor. Hangi eğitim akımına uygundur? | Yeniden kurmacılık | Daimicilik | Esasicilik | Realizm | İdealizm | !Toplumu değiştirme vurgusu yeniden kurmacılığa aittir.
+S “Okul yaşama hazırlık değil, yaşamın kendisidir.” sözü hangi akımı yansıtır? | İlerlemecilik | Daimicilik | Esasicilik | İdealizm | Realizm | !Dewey ile özdeşleşen bu görüş ilerlemeciliğin temelidir.
+S Bir kişinin yaşadığı toplumun değerlerini ailesinden ve çevresinden öğrenmesine ne denir? | Kültürleme | Kültürleşme | Kültür şoku | Asimilasyon | Kültürel gecikme | !Bireyin kendi kültürünü kazanması kültürlemedir.
+S Teknolojinin hızla gelişmesine karşın değerlerin ona aynı hızda uyum sağlayamaması hangi kavramla açıklanır? | Kültürel gecikme | Kültürleme | Alt kültür | Kültürel yayılma | Kültürleşme | !Maddi kültürün hızlı, manevi kültürün yavaş değişmesi kültürel gecikmedir.
+S Matematik, fen, dil ve tarih gibi temel derslerin sıkı bir disiplinle öğretilmesini savunan akım hangisidir? | Esasicilik | İlerlemecilik | Varoluşçuluk | Yeniden kurmacılık | Pragmatizm | !“Temel bilgi” ve disiplin vurgusu esasiciliğin ayırt edici özelliğidir.
+# eb2 | 0 | Gelişim Psikolojisi
+K Piaget'nin dört bilişsel gelişim dönemi | Duyusal motor (0-2), işlem öncesi (2-7), somut işlemler (7-11), soyut işlemler (11+).
+K Yakınsal gelişim alanı nedir? | Vygotsky: Çocuğun tek başına yapabildiği ile yardımla yapabildiği arasındaki fark.
+K Erikson'da ilkokul çağının çatışması | Çalışkanlığa karşı aşağılık (yetersizlik) duygusu.
+K Erikson'da ergenliğin çatışması | Kimlik kazanmaya karşı rol karmaşası.
+K Kohlberg'in üç ahlak düzeyi | Gelenek öncesi, geleneksel ve gelenek sonrası düzey.
+K Kritik dönem nedir? | Belirli bir gelişimin çevre etkilerine en açık olduğu, kaçırılınca telafisinin güçleştiği dönem.
+D Büyüme niceliksel, gelişim ise niceliksel ve niteliksel değişmeleri kapsar.
+D Korunum ilkesi somut işlemler döneminde kazanılır.
+D Gelişim baştan ayağa ve içten dışa doğru ilerler.
+Y Olgunlaşma, öğrenme yaşantıları sonucunda gerçekleşir. | Olgunlaşma kalıtımın etkisiyle, öğrenmeden bağımsız gerçekleşir.
+Y Nesne sürekliliği işlem öncesi dönemde kazanılır. | Duyusal motor dönemde kazanılır.
+Y Erikson'a göre 0-1 yaşın çatışması özerkliğe karşı utanç ve şüphedir. | 0-1 yaşın çatışması temel güvene karşı güvensizliktir.
+S Aynı miktar suyu ince uzun bardağa dökünce “Şimdi daha çok oldu.” diyen çocuk hangi özelliği henüz kazanmamıştır? | Korunum | Nesne sürekliliği | Animizm | Ertelenmiş taklit | Döngüsel tepki | !Biçim değişse de miktarın aynı kaldığını kavramak korunumdur.
+S “Kurallara uymalıyım çünkü toplum düzeni bozulur.” diyen kişi Kohlberg'in hangi evresindedir? | Kanun ve düzen | Ceza ve itaat | Saf çıkarcı | İyi çocuk olma | Evrensel ahlak ilkeleri | !Toplumsal düzenin korunması kanun ve düzen evresidir; geleneksel düzeydedir.
+S Köpeğe “hav hav” diyen çocuğun gördüğü kediye de “hav hav” demesi Piaget'ye göre nedir? | Özümleme | Uyumsama | Dengeleme | Korunum | Tersine çevirme | !Yeni nesneyi var olan şemaya yerleştirmek özümlemedir.
+S Öğretmenin, tek başına çözemediği problemi ipuçlarıyla çözmesi için öğrenciye geçici destek vermesine ne denir? | Yapı iskelesi | Pekiştirme | Genelleme | Kalıplama | Güdüleme | !Vygotsky'nin yaklaşımından doğan iskele desteği, öğrenci yetkinleştikçe azaltılır.
+S Bir ergenin anne babasının seçtiği mesleği hiç sorgulamadan benimsemesi Marcia'nın hangi kimlik statüsüdür? | İpotekli kimlik | Başarılı kimlik | Askıya alınmış kimlik | Dağınık kimlik | Ters kimlik | !Araştırma yapmadan bağlanma ipotekli (erken bağlanmış) kimliktir.
+# eb3 | 0 | Öğrenme Psikolojisi
+K Klasik koşullanmada zil sesi neye dönüşür? | Başlangıçta nötr uyarıcıdır, etle eşleşince koşullu uyarıcı olur (Pavlov).
+K Olumsuz pekiştirme nedir? | Rahatsız edici uyarıcıyı ortamdan çekerek davranışın sıklığını artırmak.
+K I. tip ve II. tip ceza farkı | I. tipte hoş olmayan uyarıcı verilir; II. tipte hoşa giden uyarıcı çekilir. İkisi de davranışı azaltır.
+K Bandura'da gözlem yoluyla öğrenmenin süreçleri | Dikkat, hatırda tutma, davranışı meydana getirme (uygulama), güdülenme.
+K Bilgiyi işleme kuramında bellek türleri | Duyusal kayıt, kısa süreli (işleyen) bellek, uzun süreli bellek.
+K Örtük öğrenme kimin kavramıdır? | Tolman. Öğrenme gerçekleşir ama ihtiyaç doğana kadar davranışa yansımaz.
+D Olumlu ve olumsuz pekiştirmenin ikisi de davranışın görülme sıklığını artırır.
+D Premack ilkesinde çok yapılan etkinlik, az yapılan için pekiştireç olarak kullanılır.
+D Değişken oranlı pekiştirme, sönmeye en dirençli tarifelerdendir.
+Y Olumsuz pekiştirme bir ceza türüdür. | Ceza davranışı azaltır; olumsuz pekiştirme artırır.
+Y Öz yeterlik, kişinin genel olarak kendini ne kadar sevdiğidir. | Öz yeterlik, belirli bir işi başarabileceğine olan inançtır; anlatılan öz saygıya yakındır.
+Y İçgörüsel öğrenme (Köhler) deneme yanılmayla adım adım gerçekleşir. | İçgörüsel öğrenmede çözüm bütün kavranınca aniden gelir. Deneme yanılma Thorndike'a aittir.
+S Ödevini bitirene “O zaman bugün tahtayı temizlemene gerek yok.” diyen öğretmen ne kullanmıştır? | Olumsuz pekiştirme | I. tip ceza | II. tip ceza | Olumlu pekiştirme | Sönme | !İstenmeyen iş ortamdan çekilerek davranış güçlendirilmiştir.
+S Kavga eden öğrencinin teneffüs hakkının elinden alınması nedir? | II. tip ceza | I. tip ceza | Olumsuz pekiştirme | Olumlu pekiştirme | Biçimlendirme | !Hoşa giden bir şey çekilerek davranış azaltılmak istenmiştir.
+S Beyaz önlüklü doktordan korkan çocuğun beyaz önlüklü kuaförden de korkması hangi kavramdır? | Genelleme | Ayırt etme | Sönme | Kendiliğinden geri gelme | Gölgeleme | !Koşullu uyarıcıya benzeyenlere de aynı tepkiyi vermek genellemedir.
+S Gezegen adlarının baş harflerinden anlamlı bir cümle kurup sıralamayı ezberleyen öğrenci hangi stratejiyi kullanır? | Bellek destekleyici ipuçları | Yürütücü biliş | Not alma | Algısal organizasyon | Sönme | !Bilgiyi akılda kalıcı kodlarla bağlamak bellek destekleyicidir (mnemonik).
+S Arkadaşının derse katıldığı için övüldüğünü gören öğrencinin de katılmaya başlaması neyle açıklanır? | Dolaylı pekiştirme | Dolaylı ceza | Klasik koşullanma | Olumsuz pekiştirme | Sönme | !Modelin pekiştirildiğini gözlemlemek Bandura'nın dolaylı pekiştirmesidir.
+# eb4 | 0 | Öğretim Yöntem ve Teknikleri
+K Strateji, yöntem, teknik sırası | Strateji genel yaklaşım, yöntem hedefe giden yol, teknik yöntemin uygulanış biçimidir.
+K Sunuş yoluyla öğretim kimin? | Ausubel. Ön düzenleyici kullanılır, genelden özele gidilir, anlamlı öğrenme amaçlanır.
+K Buluş yoluyla öğretim kimin? | Bruner. Örneklerden ilke ve kurala öğrenci ulaşır; genellikle tümevarım kullanılır.
+K Altı şapkada siyah ve sarı şapka | Siyah riskleri ve olumsuzlukları, sarı yararları ve olumlu yönleri ele alır.
+K Gagné'nin ilk üç öğretim etkinliği | Dikkat çekme, hedeften haberdar etme, ön bilgileri hatırlatma.
+K İş birlikli öğrenmenin temel koşulu | Olumlu bağımlılık: Grup üyeleri ancak birlikte başarır; bireysel sorumluluk da vardır.
+D Beyin fırtınasında fikirler üretilirken eleştiri yapılmaz.
+D Gösterip yaptırma, psikomotor becerilerin öğretiminde etkilidir.
+D Araştırma-inceleme stratejisinde öğrenci problemi bilimsel yöntemle çözer.
+Y Beyaz şapka duyguları ifade eder. | Beyaz şapka nesnel bilgidir; duyguları kırmızı şapka ifade eder.
+Y Buluş yoluyla öğretimde kuralı öğretmen dersin başında açıklar. | Kurala öğrenci örnekleri inceleyerek ulaşır.
+Y Panelde konuşmacılar birbirine zıt iki tezi jüri önünde savunur. | Bu münazaradır. Panelde konu küçük bir grupça sohbet havasında tartışılır.
+S Öğretmen, grubun her üyesine konunun bir parçasını verir; aynı parçayı alanlar uzmanlaşıp gruplarına öğretir. Hangi teknik? | Birleştirme (Jigsaw) | Kartopu | Akvaryum | İstasyon | Vızıltı 22 | !Uzman gruplar birleştirme tekniğinin ayırt edici özelliğidir.
+S İçteki grup tartışırken dıştaki grubun onları dinleyip gözlediği teknik hangisidir? | Akvaryum (iç çember) | Panel | Forum | Münazara | Kartopu | !İç içe iki çember akvaryum tekniğidir.
+S Gerçek ya da gerçeğe yakın bir olayın sınıfta çözümlenip çözüm önerildiği yöntem hangisidir? | Örnek olay | Benzetim | Rol oynama | Gezi gözlem | Anlatma | !Olay incelemesi üzerinden öğrenme örnek olay yöntemidir.
+S Pilotların uçuş eğitimini yapay bir kabinde alması hangi tekniğe örnektir? | Benzetim (simülasyon) | Örnek olay | Drama | Mikro öğretim | Gösteri | !Gerçek durumun riskleri azaltılmış yapay ortamda yaşatılması benzetimdir.
+S Bir istasyonda hikâye, birinde afiş, birinde slogan üretilip grupların yarım kalan işi tamamladığı teknik hangisidir? | İstasyon | Köşeleme | Kartopu | Görüş geliştirme | Altı şapka | !Başkasının başladığı işi sürdürmek istasyon tekniğidir.
+# eb5 | 0 | Sınıf Yönetimi
+K Sınıf yönetiminin boyutları | Fiziksel ortam, plan-program, zaman, ilişki (iletişim) ve davranış yönetimi.
+K Önlemsel model nedir? | Sorun çıkmadan önce ortamı ve kuralları düzenleyerek istenmeyen davranışı engelleme.
+K Tepkisel model nedir? | İstenmeyen davranış ortaya çıktıktan sonra ödül ve ceza ile düzeltme; klasik modeldir.
+K Ben dili örneği | “Ders bölündüğünde dikkatim dağılıyor.” Kişiyi değil, davranışın bende yarattığı etkiyi anlatır.
+K Kounin'in “farkındalık” kavramı | Öğretmenin sınıfta olan her şeyi bildiğini öğrencilere hissettirmesi.
+K Sınıf kuralları nasıl olmalı? | Az sayıda, olumlu ifadeli, açık, öğrencilerle birlikte ve yılın başında belirlenmeli.
+D Küçük ve kısa süreli istenmeyen davranışlarda görmezden gelme kullanılabilir.
+D U düzeni oturma, tartışma ve yüz yüze iletişim için uygundur.
+D Bütünsel model, önlemsel, tepkisel ve gelişimsel modellerin birlikte kullanılmasıdır.
+Y Sen dili, öğrenciyi savunmaya geçirmediği için önerilir. | Sen dili suçlayıcıdır ve savunmaya iter; önerilen ben dilidir.
+Y İstenmeyen davranışa müdahale en sert yöntemle başlamalıdır. | En hafif, dersi en az bölen müdahaleden (göz teması, yaklaşma) başlanır.
+Y Sınıf kuralları “koşma, bağırma” gibi yasaklarla yazılmalıdır. | “Sınıfta yürürüz.” gibi olumlu, beklenen davranışı anlatan ifadeler yeğlenir.
+S Ders anlatırken fısıldaşan iki öğrenciye önce ne yapmak uygundur? | Göz teması kurmak ve yaklaşmak | Dersi durdurup azarlamak | Müdüre göndermek | Yerlerini hemen değiştirmek | Velisini çağırmak | !Dersi bölmeyen en hafif müdahaleyle başlanır.
+S Yıl başında öğrencilerle kuralları belirleyen, oturma düzenini sorun çıkmayacak biçimde kuran öğretmen hangi modeli uygular? | Önlemsel | Tepkisel | Klasik | Otoriter | Serbest | !Sorun doğmadan önlem alınmıştır.
+S “Çok saygısızsın, hep böyle yapıyorsun!” ifadesi neye örnektir? | Sen dili | Ben dili | Etkin dinleme | Empati | Geri bildirim | !Davranışı değil kişiliği hedef alan suçlayıcı dildir.
+S Kararları öğrencilerle paylaşan, sınırları açık olan ve sorumluluk veren öğretmen tutumu hangisidir? | Demokratik | Otoriter | İlgisiz | Aşırı koruyucu | Tutarsız | !Paylaşım ve açık sınırlar birlikte demokratik tutumu gösterir.
+S Aynı anda hem tahtayı kullanıp hem de arka sıradaki öğrenciyi işaretle uyaran öğretmen Kounin'in hangi ilkesini kullanır? | Aynı anda birden çok işi yürütme | Dalga etkisi | Doygunluk | İvme kaybı | Grup dağılması | !Dersi kesmeden iki durumu birlikte yönetmektir.
+# eb6 | 0 | Program Okuryazarlığı
+K Eğitim programının dört ögesi | Hedef (niçin), içerik (ne), eğitim durumları (nasıl), sınama durumları (ne kadar).
+K Örtük program nedir? | Resmî programda yazmayan, okul ortamının ve ilişkilerin kazandırdığı öğrenmeler.
+K İhmal edilen program nedir? | Resmî programda olduğu hâlde ya da önemli olduğu hâlde okutulmayan içerik.
+K Sarmal içerik düzenleme | Konular, yeri geldikçe genişletilip derinleştirilerek yeniden öğretilir (Bruner).
+K Yenilenmiş Bloom taksonomisinin basamakları | Hatırlama, anlama, uygulama, çözümleme, değerlendirme, yaratma.
+K Aşamalılık ve kaynaşıklık ilkeleri | Aşamalılık konuların dikey sırası; kaynaşıklık derslerin birbirini yatay desteklemesidir.
+D Hedeflerin aday hedefken eğitim felsefesi, psikoloji ve konu alanı süzgecinden geçirilmesi gerekir.
+D Doğrusal yaklaşım, birbirinin ön koşulu olan ardışık konularda uygundur.
+D Taba'nın program geliştirme modeli tümevarıma dayanır ve öğretmenlerin katkısını önemser.
+Y Eğitim programı ile öğretim programı aynı kapsamdadır. | Eğitim programı daha geniştir; öğretim programı bir dersin ya da öğretimin planını içerir.
+Y “Nasıl öğretelim?” sorusunun karşılığı içeriktir. | Nasıl sorusunun karşılığı eğitim durumlarıdır; içerik “ne öğretelim” sorusudur.
+Y Yenilenmiş taksonomide en üst basamak değerlendirmedir. | En üst basamak yaratmadır; değerlendirme ondan önce gelir.
+S Ünitelerin kendi içinde anlamlı, birbirinden bağımsız parçalar hâlinde düzenlendiği içerik yaklaşımı hangisidir? | Modüler | Doğrusal | Sarmal | Piramitsel | Çekirdek | !Bağımsız parçalar (modüller) modüler yaklaşımın özelliğidir.
+S Okulda dakik olmanın değerini, kimse ders olarak anlatmadan okul düzeninden öğrenen öğrenci hangi programın etkisindedir? | Örtük program | Resmî program | İhmal edilen program | Destekleyici program | Öğretim programı | !Yazılı olmayan, ortamdan gelen öğrenmeler örtük programdır.
+S “İki romanı ölçütlere göre karşılaştırıp hangisinin daha başarılı olduğuna karar verir.” hangi basamaktadır? | Değerlendirme | Hatırlama | Anlama | Uygulama | Yaratma | !Ölçüte dayalı yargıya varma değerlendirme basamağıdır.
+S İlk yıllarda geniş tabanlı, sonraki yıllarda giderek daralan uzmanlaşmaya dayalı içerik düzenlemesi hangisidir? | Piramitsel | Sarmal | Modüler | Doğrusal | Proje merkezli | !Tabandan uzmanlığa daralma piramitsel yaklaşımdır.
+S Bir programın uygulanmadan önce, uygulanırken ve sonunda incelenmesi hangi çalışmadır? | Program değerlendirme | İhtiyaç analizi | İçerik seçimi | Hedef yazma | Belirtke tablosu | !Programın etkililiği hakkında karar verme sürecidir.
+# eb7 | 0 | Ölçme ve Değerlendirme
+K Ölçme ile değerlendirme farkı | Ölçme gözlem sonucunu sayı ya da sembolle gösterir; değerlendirme ölçütle karşılaştırıp karar verir.
+K Güvenirlik nedir? | Ölçme sonuçlarının tesadüfi hatalardan arınık, tutarlı ve kararlı olması.
+K Geçerlik nedir? | Aracın ölçmek istediği özelliği başka özelliklerle karıştırmadan ölçme derecesi.
+K Ölçek türleri | Sınıflama, sıralama, eşit aralıklı, oranlı (gerçek sıfır yalnız oranlıda).
+K Biçimlendirici değerlendirme | Süreç içinde, öğrenme eksiklerini belirleyip gidermek için yapılır; not amacı taşımaz.
+K Madde ayırt ediciliği ne gösterir? | Maddenin bilenle bilmeyeni ayırma gücünü; değer yükseldikçe madde daha iyi ayırır.
+D Bir ölçme aracının geçerli olması için güvenilir olması gerekir.
+D Yazılı yoklamada puanlayıcı yanlılığı güvenirliği düşürür; dereceli puanlama anahtarı bunu azaltır.
+D Mod, bir dağılımda en çok tekrar eden değerdir.
+Y Her güvenilir ölçme aracı aynı zamanda geçerlidir. | Güvenirlik geçerlik için gereklidir ama yeterli değildir.
+Y Sıcaklık (°C) oranlı ölçeğe örnektir. | Celsius'ta sıfır gerçek yokluk değildir; eşit aralıklı ölçektir.
+Y Bağıl değerlendirmede ölçüt, önceden belirlenen sabit bir puandır. | Bu mutlak değerlendirmedir. Bağılda ölçüt grubun başarısıdır.
+S Terazinin her ölçümde 200 gram fazla göstermesi hangi hatadır? | Sabit hata | Tesadüfi hata | Sistematik (orantılı) hata | Örnekleme hatası | Puanlayıcı hatası | !Miktarı her ölçümde aynı olan hata sabittir; ölçülenle orantılı artsaydı sistematik olurdu.
+S 4, 6, 6, 8, 11 puanlarının ortancası (medyan) kaçtır? | 6 | 7 | 8 | 5 | 11 | !Sıralı beş değerin ortasındaki 6'dır. Ortalama ise 7'dir.
+S Dönem başında öğrencilerin ön koşul bilgilerini belirlemek için yapılan değerlendirme hangisidir? | Tanıma ve yerleştirme | Biçimlendirme ve yetiştirme | Değer biçme | Bağıl değerlendirme | Akran değerlendirme | !Girişte yapılan değerlendirme tanılayıcıdır.
+S Bir sınavda kapsamın tümünden dengeli soru sorulmasını sağlamak için hazırlanan tablo hangisidir? | Belirtke tablosu | Dereceli puanlama anahtarı | Kontrol listesi | Frekans tablosu | Yapılandırılmış grid | !Hedef ve içeriği birlikte gösterir; kapsam geçerliğini artırır.
+S Ortalaması 60, standart sapması 10 olan sınavda 75 alan öğrencinin z puanı kaçtır? | 1,5 | 0,75 | 15 | 65 | 2,5 | !z = (75 − 60) / 10 = 1,5. T puanı ise 65 olur.
+# eb8 | 0 | Rehberlik
+K Rehberliğin üç alanı (sorun alanına göre) | Eğitsel, mesleki ve kişisel-sosyal rehberlik.
+K Gizlilik ilkesi | Danışanın paylaştıkları izni olmadan açıklanmaz; kendine ya da başkasına zarar riski gibi durumlar istisnadır.
+K Koşulsuz kabul nedir? | Danışanı yargılamadan, olduğu gibi değerli görmek (Rogers).
+K Sosyometri neyi ölçer? | Gruptaki ilişkileri: kimin tercih edildiğini, reddedildiğini, yalnız kaldığını.
+K Oryantasyon hizmeti nedir? | Öğrenciyi yeni okuluna, çevreye ve olanaklara alıştıran duruma alıştırma hizmeti.
+K Konsültasyon (müşavirlik) nedir? | Rehber öğretmenin öğretmen, veli ve yöneticilere öğrenciye yardım için danışmanlık vermesi.
+D Rehberlik bütün öğrencilere yöneliktir, yalnız sorunlu öğrencilere değil.
+D Kişinin kendini karşısındakinin yerine koyup onu anlaması ve bunu iletmesi empatidir.
+D Rehberlikte gönüllülük esastır; öğrenci yardım almaya zorlanmaz.
+Y Rehberlikte kararı uzman, öğrenci adına verir. | Karar bireyindir; rehberlik kendi kararını verebilmesi için yardım eder.
+Y Psikolojik danışma ile rehberlik eş anlamlıdır. | Rehberlik daha geniştir; psikolojik danışma onun içinde bir hizmettir.
+Y Yöneltme yapılırken yalnızca sınav notlarına bakılır. | İlgi, yetenek, değer ve kişilik özellikleri birlikte ele alınır.
+S Verimli ders çalışma yollarını öğretmek hangi rehberlik alanına girer? | Eğitsel | Mesleki | Kişisel-sosyal | Sağlık | Boş zaman | !Okul başarısı ve çalışma becerileri eğitsel rehberliktir.
+S Öğrenciyi sorununa göre başka bir uzmana ya da kuruma gönderme hizmeti hangisidir? | Sevk (yöneltme) | İzleme | Oryantasyon | Bireyi tanıma | Bilgi toplama | !Kurumun olanaklarını aşan durumlarda uygun yere sevk edilir.
+S “Bu sınavdan kalınca çok üzülmüş ve hayal kırıklığı yaşamışsın.” diyen danışman hangi tepkiyi verir? | Duygu yansıtma | Yargılama | Öğüt verme | Yorumlama | Yüzleştirme | !Danışanın duygusunu ona geri iletmek duygu yansıtmadır.
+S Madde bağımlılığını hiç denememiş öğrencilere bu konuda seminer verilmesi hangi rehberlik türüdür? | Önleyici | İyileştirici | Uyum sağlayıcı | Yöneltici | Tamamlayıcı | !Sorun doğmadan yapılan çalışma önleyicidir.
+S Sınıfta kimsenin seçmediği öğrenciyi belirlemek için hangi teknik uygundur? | Sosyometri | Otobiyografi | Vaka incelemesi | Problem tarama listesi | Arzu listesi | !Grup içi tercih ve yalnız bireyler sosyometriyle görülür.
+# eb9 | 0 | Öğretim Teknolojileri
+K Dale'in yaşantı konisi ne söyler? | Somut ve doğrudan yaşantılar en kalıcı öğrenmeyi sağlar; yukarı çıktıkça soyutluk artar.
+K ADDIE modeli | Analiz, tasarım, geliştirme, uygulama, değerlendirme.
+K Ters yüz sınıf | Konu evde video gibi araçlarla öğrenilir; sınıf zamanı uygulama ve tartışmaya ayrılır.
+K TPAB (TPACK) nedir? | Teknoloji, pedagoji ve alan bilgisinin öğretmende bütünleşmesi.
+K Senkron ve asenkron öğrenme | Senkron eş zamanlı (canlı ders), asenkron farklı zamanlıdır (kayıtlı ders, forum).
+K Artırılmış ve sanal gerçeklik farkı | Artırılmış gerçeklik gerçek dünyaya dijital katman ekler; sanal gerçeklik bütünüyle yapay ortam sunar.
+D Harmanlanmış öğrenme, yüz yüze ve çevrim içi öğretimi birleştirir.
+D Bir öğretim materyali basit, amaca uygun ve öğrenci düzeyine uygun olmalıdır.
+D ASSURE modeli öğrenenlerin analiziyle başlar.
+Y Bir slayta ne kadar çok bilgi ve animasyon konursa öğrenme o kadar artar. | Gereksiz öge bilişsel yükü artırır; sadelik ve amaca uygunluk esastır.
+Y Yaşantı konisinde en soyut basamak doğrudan yaşantılardır. | Doğrudan yaşantılar en somuttur ve tabandadır; en soyut sözel sembollerdir.
+Y Uzaktan canlı ders asenkron öğrenmeye örnektir. | Canlı ders eş zamanlıdır, yani senkrondur.
+S Öğrencilerin konuyu evde videodan izleyip derste problem çözdüğü model hangisidir? | Ters yüz sınıf | Mikro öğretim | Programlı öğretim | Sunuş yoluyla öğretim | Tam öğrenme | !Bilgi aktarımı eve, uygulama sınıfa taşınmıştır.
+S Yaşantı konisine göre kalbin yapısını en kalıcı hangi etkinlik öğretir? | Gerçek bir kalbi inceleyip kesmek | Şemasına bakmak | Hakkında metin okumak | Anlatımı dinlemek | Fotoğrafını görmek | !Doğrudan yaşantı koninin tabanındadır.
+S ADDIE modelinde öğrencilerin ihtiyaçlarının ve özelliklerinin belirlendiği aşama hangisidir? | Analiz | Tasarım | Geliştirme | Uygulama | Değerlendirme | !İhtiyaç ve hedef kitle belirleme ilk aşama olan analizdedir.
+S Telefon kamerasını kitaba tutunca üç boyutlu volkanın sayfada belirmesi hangi teknolojidir? | Artırılmış gerçeklik | Sanal gerçeklik | Benzetim | Etkileşimli tahta | Bulut depolama | !Gerçek görüntünün üstüne dijital katman eklenmiştir.
+S Bir materyalde en önemli kavramın farklı renk ve büyüklükte gösterilmesi hangi tasarım ilkesidir? | Vurgu | Denge | Hizalama | Yakınlık | Bütünlük | !Dikkati önemli ögeye çekmek vurgu ilkesidir.
+# eb10 | 0 | Türk Millî Eğitim Sistemi
+K Tevhid-i Tedrisat Kanunu | 3 Mart 1924. Bütün eğitim kurumları Maarif Vekâletine bağlandı; öğretim birliği sağlandı.
+K Zorunlu eğitim süresi | 2012'deki 6287 sayılı Kanun'la 12 yıl: 4 yıl ilkokul, 4 yıl ortaokul, 4 yıl lise.
+K Örgün eğitimin kademeleri | Okul öncesi, ilköğretim, ortaöğretim ve yükseköğretim.
+K Köy Enstitüleri | 1940'ta kuruldu. Köyden öğretmen yetiştirdi, iş içinde eğitim uyguladı; 1954'te kapatıldı.
+K Enderun Mektebi | Osmanlı'da sarayda devlet adamı yetiştiren kurum; devşirme çocuklar eğitilirdi.
+K Talim ve Terbiye Kurulunun görevi | Öğretim programlarını, ders kitaplarını ve eğitim politikalarını inceleyip karara bağlamak.
+D İlk erkek öğretmen okulu Darülmuallimin 1848'de açılmıştır.
+D Maarif-i Umumiye Nizamnamesi (1869), eğitim sistemini bütünüyle düzenleyen ilk kapsamlı belgedir.
+D Millet Mektepleri, yeni Türk harflerini halka öğretmek için açılmıştır.
+Y Türk eğitim sistemi yerinden yönetimle yürütülür; programları okullar belirler. | Sistem merkezden yönetilir; programlar Bakanlıkça hazırlanır.
+Y Okul öncesi eğitim zorunlu eğitimin içindedir. | Okul öncesi isteğe bağlıdır; zorunlu eğitim ilkokulla başlar.
+Y Yaygın eğitim yalnızca okula hiç gitmemiş kişiler içindir. | Örgün eğitime hiç girmemiş, ayrılmış ya da devam eden herkes yararlanabilir.
+S Medreselerin kapatılmasının yolunu açan ve eğitimde birliği sağlayan kanun hangisidir? | Tevhid-i Tedrisat Kanunu | Maarif-i Umumiye Nizamnamesi | Kanun-i Esasi | 1739 sayılı Kanun | 222 sayılı Kanun | !Bütün okullar tek bakanlığa bağlanmıştır.
+S Zorunlu eğitim hangi yıl 8 yıldan 12 yıla çıkarılmıştır? | 2012 | 1997 | 1973 | 2005 | 1961 | !1997'de 8 yıla, 2012'de 12 yıla çıkmıştır.
+S Halk eğitimi merkezinde verilen okuma yazma kursu hangi eğitim türüdür? | Yaygın eğitim | Örgün eğitim | Okul öncesi eğitim | İlköğretim | Yükseköğretim | !Örgün eğitim yanında ya da dışında düzenlenen etkinliklerdir.
+S “İş için, iş içinde, işle eğitim” anlayışıyla kurulan kurum hangisidir? | Köy Enstitüleri | Sıbyan mektepleri | Rüştiyeler | Enderun | Darülfünun | !Üretim ve eğitimi birleştiren Köy Enstitüleridir.
+S Darülfünun'un yerine 1933'te kurulan kurum hangisidir? | İstanbul Üniversitesi | Ankara Üniversitesi | Gazi Eğitim Enstitüsü | Mülkiye Mektebi | Galatasaray Lisesi | !1933 üniversite reformuyla İstanbul Üniversitesi açıldı.
+# eb11 | 0 | Türkiye Yüzyılı Maarif Modeli
+K Modelin nihai hedefi | Yetkin ve erdemli insan yetiştirmek.
+K Erdem-Değer-Eylem çerçevesi | Değerlerin eylemlerle gözlenebilir kılınması; eylemlerden değere, değerlerden erdemli insana ulaşma.
+K Dokuz okuryazarlık becerisi | Bilgi, dijital, finansal, görsel, kültür, vatandaşlık, veri, sürdürülebilirlik ve sanat okuryazarlığı.
+K Eğilimlerin işlevi | Bilgi ve becerinin kullanılmasını tetikleyen niyet, duyarlılık ve isteklilik.
+K Farklılaştırma nasıl yapılır? | Hızlı ilerleyenler için zenginleştirme, ek desteğe ihtiyaç duyanlar için destekleme etkinlikleriyle.
+K Öğrenme çıktısı ve süreç bileşenleri | “Kazanım” yerine kullanılır; süreç bileşenleri çıktıya giden beceri basamaklarını gösterir.
+D Modelde alan becerileri, kavramsal beceriler ve eğilimler birlikte ele alınır.
+D Erdem-Değer-Eylem çerçevesinde 20 çatı değer yer alır.
+D Model 2024-2025 öğretim yılında okul öncesi, 1, 5 ve 9. sınıflarda uygulanmaya başlamıştır.
+Y Modelde değerler ayrı bir ders olarak okutulur, diğer derslerle ilişkilendirilmez. | Değerler programlar arası bileşendir; derslerin içine bütünleştirilir.
+Y Model yalnızca bilgi aktarımını hedefler. | Bilgi, beceri, eğilim ve değerleri bütüncül olarak geliştirmeyi hedefler.
+Y Okuryazarlık becerileri yalnızca okuma ve yazmayı kapsar. | Bilgi, dijital, finansal, veri gibi dokuz alanı kapsar.
+S Aşağıdakilerden hangisi modeldeki okuryazarlık becerilerinden biri değildir? | Spor okuryazarlığı | Finansal okuryazarlık | Veri okuryazarlığı | Görsel okuryazarlık | Sürdürülebilirlik okuryazarlığı | !Dokuz beceri arasında spor okuryazarlığı yoktur.
+S Öğrencinin merak, azim gibi özelliklerinin becerilerini kullanmasını tetiklemesi modelin hangi bileşenidir? | Eğilimler | Öğrenme kanıtları | İçerik çerçevesi | Farklılaştırma | Okul temelli planlama | !Eğilimler becerilerin işe koşulmasını tetikler.
+S Konuyu kolayca kavrayan öğrencilere daha derin bir proje verilmesi hangi uygulamadır? | Zenginleştirme | Destekleme | Ön değerlendirme | Köprü kurma | Temel kabuller | !Farklılaştırmanın ileri düzeydeki öğrencilere dönük yönüdür.
+S Modelin öğrenci profilinin merkezinde hangi ikili yer alır? | Yetkinlik ve erdem | Hız ve rekabet | Ezber ve disiplin | Not ve sıralama | Uzmanlık ve üretim | !Model “yetkin ve erdemli insan”ı hedefler.
+S Modelde değerlerin gözlemlenmesi hangi yolla sağlanır? | Eylemler | Yazılı sınavlar | Ezberlenen tanımlar | Not ortalaması | Devamsızlık kaydı | !Çerçevede değerler eylemler aracılığıyla görünür olur.
+# ta1 | 4 | İslamiyet öncesi Türk tarihi
+K Kut anlayışı nedir? | Hükümdara yönetme yetkisinin Tanrı tarafından verildiğine inanılmasıdır.
+K Kurultay (toy) nedir? | Devlet işlerinin görüşüldüğü meclis. Son söz kağanındır.
+K Orhun Yazıtları kime aittir? | II. Kök Türk Devleti dönemine: Bilge Kağan, Kül Tigin ve Tonyukuk adına dikildi.
+K Uygurların ayırt edici özelliği | Yerleşik yaşama geçmeleri, Maniheizmi benimsemeleri; mimari, minyatür ve matbaada gelişmeleri.
+K İkili teşkilat nedir? | Ülkenin doğu ve batı olarak yönetilmesi. Doğuda kağan, batıda yabgu bulunur.
+K Mete Han'ın orduya katkısı | Onlu sistemi kurdu; bu düzen birçok orduya örnek oldu.
+D Tarihte Türk adıyla kurulan ilk devlet Kök Türk Devleti'dir.
+D Bilinen ilk teşkilatlı Türk devleti Asya Hun Devleti'dir.
+D Töre, eski Türklerde yazısız hukuk kurallarıdır.
+Y Uygurlar bütün tarihleri boyunca göçebe yaşamıştır. | Yerleşik yaşama geçerek şehirler kurmuşlardır.
+Y Ülkenin hanedanın ortak malı sayılması taht kavgalarını önlemiştir. | Tam tersine taht kavgalarına ve bölünmelere yol açmıştır.
+Y Balbal, kağanın eşine verilen unvandır. | Balbal mezar başına dikilen taştır; kağanın eşi hatundur.
+S Türk tarihinin ve edebiyatının ilk önemli yazılı belgelerinden sayılan eser hangisidir? | Orhun Yazıtları | Kutadgu Bilig | Divanü Lügati't-Türk | Siyasetname | Atabetü'l-Hakayık | !Diğer dördü İslamiyet'in kabulünden sonra yazılmıştır.
+S Ordu sisteminde onlu düzeni kuran hükümdar kimdir? | Mete Han | Bilge Kağan | Attila | Bumin Kağan | Teoman | !Asya Hun hükümdarı Mete Han'dır.
+S Museviliği benimseyen Türk devleti hangisidir? | Hazarlar | Uygurlar | Avarlar | Kırgızlar | Karluklar | !Hazar yöneticileri Museviliği kabul etmiştir.
+S Attila hangi Türk devletinin hükümdarıdır? | Avrupa Hun Devleti | Asya Hun Devleti | I. Kök Türk Devleti | Uygur Devleti | Avar Devleti | !Roma'yı baskı altına alan Avrupa Hun hükümdarıdır.
+S Eski Türklerde kağanın eşi olan ve kurultaya da katılabilen kişiye ne denirdi? | Hatun | Yabgu | Şad | Tigin | Buyruk | !Yabgu batı kanadı yöneticisi, tigin hükümdar oğludur.
+# ta2 | 4 | Türk-İslam devletleri
+K Talas Savaşı'nın önemi (751) | Türklerin İslamiyet'le tanışıp kabul etmelerini hızlandırdı; kâğıt yapımı yayıldı.
+K İlk Müslüman Türk devletleri | Orta Asya'da ilk büyük Müslüman Türk devleti Karahanlılar; İtil Bulgarları da ilklerdendir.
+K İkta sistemi | Toprak gelirlerinin hizmet karşılığı asker ve memurlara bırakılması. Osmanlı'da tımar olarak sürdü.
+K Nizamiye medreseleri | Büyük Selçuklu veziri Nizamülmülk'ün açtığı yükseköğretim kurumları.
+K Miryokefalon'un önemi (1176) | Anadolu'nun Türk yurdu olduğu kesinleşti.
+K Atabey nedir? | Selçuklularda meliklerin eğitiminden sorumlu deneyimli devlet adamı.
+D Malazgirt Savaşı 1071'de yapılmış ve Anadolu'nun kapıları Türklere açılmıştır.
+D Sultan unvanını kullanan ilk Türk hükümdarı Gazneli Mahmut kabul edilir.
+D Dandanakan Savaşı (1040) sonunda Büyük Selçuklu Devleti kurulmuştur.
+Y Kösedağ Savaşı'nı Anadolu Selçukluları kazanmıştır. | 1243'te Moğollar kazandı; Anadolu Selçuklu Devleti yıkılış sürecine girdi.
+Y Kutadgu Bilig, Kaşgarlı Mahmut'un sözlüğüdür. | Kutadgu Bilig Yusuf Has Hacip'in siyasetnamesidir; sözlük Divanü Lügati't-Türk'tür.
+Y Kervansaraylar yalnızca askerî amaçla yapılmıştır. | Asıl amaç ticaret yollarında güvenlik ve konaklamadır.
+S Araplara Türkçe öğretmek ve Türkçenin zenginliğini göstermek için yazılan eser hangisidir? | Divanü Lügati't-Türk | Kutadgu Bilig | Siyasetname | Divan-ı Hikmet | Atabetü'l-Hakayık | !Kaşgarlı Mahmut'un eseridir.
+S Anadolu'nun Türkleşmesini başlatan savaş hangisidir? | Malazgirt | Talas | Dandanakan | Kösedağ | Katvan | !1071'den sonra Anadolu'da ilk Türk beylikleri kuruldu.
+S Mısır'da kurulan, Ayn Calut'ta Moğolları durduran Türk devleti hangisidir? | Memlükler | Tolunoğulları | İhşidiler | Eyyubiler | Karahanlılar | !1260'taki zafer Moğol ilerleyişini durdurdu.
+S Osmanlı'daki tımar sisteminin Selçuklulardaki karşılığı hangisidir? | İkta | Vakıf | Lonca | Divan | Haraç | !İkisinde de toprak geliri hizmet karşılığı verilir.
+S Anadolu'da esnaf ve zanaatkârları ahlaki ve mesleki ilkelerle örgütleyen teşkilat hangisidir? | Ahilik | Atabeylik | Lonca Meclisi | Enderun | Gulam | !Ahi Evran ile özdeşleşmiştir.
+# ta3 | 4 | Osmanlı tarihi
+K Fetret Devri | 1402 Ankara Savaşı'ndan 1413'e kadar süren taht kavgaları dönemi; Çelebi Mehmet son verdi.
+K İstanbul'un fethinin sonuçları | 1453. Bizans sona erdi, Osmanlı toprak bütünlüğü sağlandı, Yükselme Dönemi başladı.
+K Karlofça Antlaşması | 1699. Osmanlı'nın batıda büyük çapta toprak kaybettiği ilk antlaşma.
+K Tanzimat Fermanı | 1839. Can, mal, namus güvenliği; kanun üstünlüğü; adil vergi ve askerlik.
+K Kanun-i Esasi | 1876. İlk Osmanlı anayasası; I. Meşrutiyet onunla başladı.
+K Divan-ı Hümayun | Devlet işlerinin görüşüldüğü en yüksek kurul. Son karar padişahındır.
+D Halifelik, Yavuz Sultan Selim'in Mısır Seferi'nden sonra Osmanlı'ya geçmiştir.
+D Yeniçeri Ocağı 1826'da II. Mahmut tarafından kaldırılmıştır.
+D Lale Devri'nde ilk Türk matbaası kurulmuştur.
+Y Islahat Fermanı (1856) yalnızca Müslümanlara yeni haklar tanımıştır. | Asıl olarak gayrimüslimlere geniş haklar tanımıştır.
+Y II. Meşrutiyet 1876'da ilan edilmiştir. | 1876 I. Meşrutiyet'tir; II. Meşrutiyet 1908'de ilan edildi.
+Y Tımar sisteminde askerlerin maaşı doğrudan hazineden ödenir. | Hazineden maaş alan kapıkullarıdır; tımarlı sipahinin geçimi toprak gelirinden sağlanır.
+S Osmanlı'nın Rumeli'de kazandığı ilk toprak hangisidir? | Çimpe Kalesi | Edirne | Belgrad | Selanik | Varna | !Orhan Bey döneminde Bizans'a yardım karşılığı alındı.
+S Avrupa'nın Osmanlı'yı Balkanlardan atma umudunu kıran, 1444'teki savaş hangisidir? | Varna | Mohaç | Preveze | Niğbolu | Çaldıran | !II. Murat Haçlı ordusunu Varna'da yendi. Niğbolu 1396'dadır.
+S Avrupa'ya ilk sürekli elçilikleri açan ve Nizam-ı Cedit ordusunu kuran padişah kimdir? | III. Selim | II. Mahmut | III. Ahmet | Abdülmecit | I. Mahmut | !Nizam-ı Cedit III. Selim'in ıslahat programıdır.
+S Osmanlı'da adalet ve eğitim işlerinden sorumlu Divan üyesi kimdir? | Kazasker | Nişancı | Defterdar | Sadrazam | Kaptanıderya | !Nişancı yazışma ve tuğra, defterdar maliye işlerine bakar.
+S I. Dünya Savaşı'nda Osmanlı'nın başarıyla sonuçlandırdığı cephe hangisidir? | Çanakkale | Kanal | Kafkas (Sarıkamış) | Suriye-Filistin | Hicaz | !Çanakkale savunması İtilaf'ın Boğazları geçmesini önledi.
+# ta4 | 4 | Millî Mücadele
+K Mondros'un 7. maddesi | İtilaf Devletlerine güvenlik gerekçesiyle istedikleri stratejik noktayı işgal hakkı verdi.
+K Amasya Genelgesi'nin önemi | “Milletin bağımsızlığını yine milletin azim ve kararı kurtaracaktır.” Amaç, gerekçe ve yöntem ilk kez açıklandı.
+K Erzurum ve Sivas Kongresi farkı | Erzurum toplanışı bakımından bölgesel, kararlarıyla ulusal; Sivas her yönüyle ulusal.
+K TBMM'nin açılışı | 23 Nisan 1920, Ankara.
+K Sakarya Savaşı'nın sonuçları | 1921. Mustafa Kemal'e gazilik ve mareşallik verildi; Kars ve Ankara Antlaşmaları imzalandı.
+K Lozan Barış Antlaşması | 24 Temmuz 1923. Yeni Türk devletinin bağımsızlığı uluslararası alanda tanındı.
+D Mustafa Kemal 19 Mayıs 1919'da Samsun'a çıkmıştır.
+D Misakımillî son Osmanlı Mebusan Meclisinde kabul edilmiştir.
+D Gümrü Antlaşması, TBMM'nin imzaladığı ilk antlaşmadır.
+Y Sevr Antlaşması Osmanlı Mebusan Meclisince onaylanıp yürürlüğe girmiştir. | Meclis kapalıydı; onaylanmadığı için hukuken geçersizdir, uygulanmadı.
+Y Mudanya Ateşkesi'yle Doğu Trakya savaş yapılarak kurtarılmıştır. | Doğu Trakya, savaş yapılmadan görüşmelerle kurtarıldı.
+Y Manda ve himaye ilk kez Sivas Kongresi'nde reddedilmiştir. | İlk kez Erzurum'da reddedildi, Sivas'ta kesin olarak reddedildi.
+S Bütün millî cemiyetler hangi olayda tek çatı altında birleştirilmiştir? | Sivas Kongresi | Erzurum Kongresi | Amasya Genelgesi | Havza Genelgesi | Amasya Görüşmeleri | !Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti adını aldılar.
+S Düzenli ordunun Batı Cephesi'nde kazandığı ilk başarı hangisidir? | I. İnönü | II. İnönü | Sakarya | Büyük Taarruz | Kütahya-Eskişehir | !Ocak 1921'de kazanıldı.
+S Ordunun ihtiyaçlarını karşılamak için Sakarya Savaşı öncesi çıkarılan emirler hangisidir? | Tekâlif-i Milliye | Hıyanet-i Vataniye | Takrir-i Sükûn | Misakımillî | Teşkilat-ı Esasiye | !Başkomutanlık yetkisiyle yayımlandı.
+S Türkiye'nin güney sınırını Hatay dışında büyük ölçüde belirleyen antlaşma hangisidir? | Ankara Antlaşması (1921) | Moskova Antlaşması | Kars Antlaşması | Gümrü Antlaşması | Mudanya Ateşkesi | !Fransa ile Sakarya zaferinden sonra imzalandı.
+S Lozan'da çözülemeyip sonraya bırakılan konu hangisidir? | Musul sorunu | Kapitülasyonlar | Azınlıklar | Savaş tazminatı | Batı sınırı | !1926'da Ankara Antlaşması'yla Musul Irak'a bırakıldı.
+# ta5 | 4 | Atatürk ilkeleri ve inkılapları
+K Altı ilke | Cumhuriyetçilik, milliyetçilik, halkçılık, devletçilik, laiklik, inkılapçılık.
+K 3 Mart 1924'te neler oldu? | Halifelik kaldırıldı, Tevhid-i Tedrisat kabul edildi, Şeriye ve Evkaf Vekâleti kaldırıldı.
+K Halkçılıkla ilgili inkılaplar | Aşar'ın kaldırılması, Soyadı Kanunu, Medeni Kanun, kadınlara siyasi haklar.
+K Türk Medeni Kanunu | 17 Şubat 1926. İsviçre'den alındı; kadın-erkek eşitliği ve resmî nikâh getirdi.
+K Kadınların siyasi hakları | 1930 belediye, 1933 muhtarlık, 1934 milletvekili seçme ve seçilme hakkı.
+K Laikliğin anayasaya girişi | 1937. Aynı yıl diğer ilkeler de anayasaya girdi. 1928'de devletin dini maddesi çıkarılmıştı.
+D Saltanat 1 Kasım 1922'de kaldırılmıştır.
+D Yeni Türk harfleri 1 Kasım 1928'de kabul edilmiştir.
+D Cumhuriyetçilik ilkesinin temelinde millî egemenlik vardır.
+Y Devletçilik, özel teşebbüsün tümüyle yasaklanmasıdır. | Özel girişim serbesttir; devlet, onun yapamadığı büyük yatırımları üstlenir.
+Y Tevhid-i Tedrisat Kanunu yalnızca halkçılık ilkesiyle ilgilidir. | En çok laiklikle ve öğretim birliği yönüyle milliyetçilikle ilişkilendirilir.
+Y Cumhuriyet, halifelik kaldırıldıktan sonra ilan edilmiştir. | Cumhuriyet 29 Ekim 1923'te, halifeliğin kaldırılması 3 Mart 1924'tedir.
+S Türk Tarih Kurumu ve Türk Dil Kurumunun kurulması en çok hangi ilkeyle ilgilidir? | Milliyetçilik | Devletçilik | Halkçılık | Laiklik | Cumhuriyetçilik | !Millî tarih ve dil bilincini güçlendirme amacı vardır.
+S Ayrıcalık belirten ağa, paşa gibi unvanların kaldırılması hangi ilkenin gereğidir? | Halkçılık | Devletçilik | Laiklik | İnkılapçılık | Cumhuriyetçilik | !Toplumda eşitliği sağlamaya yöneliktir.
+S I. Beş Yıllık Sanayi Planı hangi ilkeyle doğrudan ilgilidir? | Devletçilik | Milliyetçilik | Laiklik | Halkçılık | Cumhuriyetçilik | !1934'te uygulanan planla devlet fabrikaları kuruldu.
+S Aşağıdakilerden hangisi eğitim alanındaki inkılaplardan değildir? | Kabotaj Kanunu | Harf İnkılabı | Tevhid-i Tedrisat | Millet Mekteplerinin açılması | Üniversite reformu | !Kabotaj, denizlerde taşımacılık hakkıdır; ekonomiyle ilgilidir.
+S Çok partili yaşama geçiş denemelerinden, 1930'da Fethi Okyar'ın kurduğu parti hangisidir? | Serbest Cumhuriyet Fırkası | Terakkiperver Cumhuriyet Fırkası | Demokrat Parti | Cumhuriyet Halk Fırkası | Millî Kalkınma Partisi | !Terakkiperver 1924'te kurulmuştur.
+# ta6 | 4 | Çağdaş Türk ve dünya tarihi
+K I. Dünya Savaşı'nı başlatan olay | 1914'te Avusturya-Macaristan veliahdının Saraybosna'da öldürülmesi.
+K II. Dünya Savaşı'nın başlangıcı | 1 Eylül 1939, Almanya'nın Polonya'yı işgali.
+K Truman Doktrini ve Marshall Planı | 1947-48. ABD'nin Sovyet yayılmasına karşı askerî ve ekonomik yardımları.
+K NATO ve Varşova Paktı | NATO 1949'da Batı Bloku'nun, Varşova Paktı 1955'te Doğu Bloku'nun askerî örgütü.
+K Kıbrıs Barış Harekâtı | 20 Temmuz 1974, garantörlük hakkına dayanarak yapıldı. KKTC 15 Kasım 1983'te ilan edildi.
+K Montrö Boğazlar Sözleşmesi | 1936. Boğazların denetimi ve silahlandırılması Türkiye'ye geçti.
+D Türkiye, NATO'ya 1952'de üye olmuştur.
+D Hatay 1939'da Türkiye'ye katılmıştır.
+D Türkiye'de iktidar 1950 seçimleriyle ilk kez seçimle el değiştirmiştir.
+Y Türkiye II. Dünya Savaşı'nda Almanya'nın yanında savaşmıştır. | Savaşta fiilen yer almadı; 1945'te Almanya ve Japonya'ya sembolik olarak savaş ilan etti.
+Y Balkan Antantı, 1949'da kurulan bir ekonomik birliktir. | 1934'te Türkiye, Yunanistan, Yugoslavya ve Romanya arasında güvenlik için kuruldu.
+Y Soğuk Savaş, ABD ile SSCB'nin doğrudan cephede savaşmasıdır. | Doğrudan savaş olmadan yaşanan siyasi, askerî, ekonomik ve ideolojik rekabettir.
+S Doğu sınırının güvenliği için 1937'de Türkiye, İran, Irak ve Afganistan arasında imzalanan pakt hangisidir? | Sadabat Paktı | Balkan Antantı | Bağdat Paktı | Varşova Paktı | Locarno Antlaşması | !Bağdat Paktı ise 1955'tedir.
+S Türkiye'nin NATO'ya kabulünde etkili olan, asker gönderdiği savaş hangisidir? | Kore Savaşı | Vietnam Savaşı | Körfez Savaşı | Süveyş Krizi | II. Dünya Savaşı | !1950'de Kore'ye birlik gönderildi.
+S Birleşmiş Milletler hangi yıl kurulmuştur? | 1945 | 1919 | 1939 | 1949 | 1955 | !II. Dünya Savaşı'nın ardından barışı korumak için kuruldu.
+S Doğu ve Batı Almanya'nın birleşmesine giden yolu açan 1989 olayı hangisidir? | Berlin Duvarı'nın yıkılması | Küba Krizi | Prag Baharı | Helsinki Belgesi | Marshall Planı | !Birleşme 1990'da tamamlandı.
+S SSCB'de Gorbaçov'un “yeniden yapılanma” politikasının adı nedir? | Perestroyka | Glasnost | Detant | Apartheid | Kominform | !Glasnost açıklık, perestroyka yeniden yapılanmadır.
+# co1 | 5 | Türkiye'nin konumu
+K Türkiye'nin matematik konumu | 36°-42° kuzey paralelleri, 26°-45° doğu meridyenleri.
+K Doğu-batı yerel saat farkı | 19 meridyen × 4 dakika = 76 dakika.
+K Özel konum nedir? | Kıtalara, denizlere, yollara, komşulara ve yer altı kaynaklarına göre konum.
+K Orta kuşakta olmanın sonuçları | Dört mevsim yaşanır, batı rüzgârları etkilidir, cephe yağışları görülür.
+K Türkiye'nin en uzun kara sınırı | Suriye. En kısa sınır Nahçıvan (Azerbaycan) iledir.
+K Dönencelerin dışında olmanın sonucu | Güneş ışınları hiçbir zaman dik gelmez; gölge boyu sıfır olmaz.
+D Türkiye'de güneyden kuzeye gidildikçe gece-gündüz süresi farkı artar.
+D Aynı meridyen üzerindeki yerlerde yerel saat aynıdır.
+D Türkiye üç tarafı denizlerle çevrili bir ülkedir.
+Y Türkiye'nin iki kıtada toprağının bulunması matematik konumla ilgilidir. | Kıtalara göre konum özel konumdur.
+Y Batıda Güneş doğudan daha erken doğar. | Dünya batıdan doğuya döndüğü için Güneş doğuda daha erken doğar.
+Y Türkiye'de güneye bakan yamaçlar daha az güneş alır. | Kuzey Yarım Küre'de olduğu için güney yamaçlar (bakı) daha çok güneşlenir.
+S Aşağıdakilerden hangisi Türkiye'nin özel konumunun sonucudur? | Boğazların stratejik önem taşıması | Dört mevsimin yaşanması | 76 dakikalık yerel saat farkı | Güneş ışınlarının dik gelmemesi | Kuzeye gidildikçe gölgenin uzaması | !Diğerleri enlem ve boylamla, yani matematik konumla ilgilidir.
+S 30° doğu meridyeninde yerel saat 12.00 iken 40° doğu meridyeninde kaçtır? | 12.40 | 11.20 | 12.10 | 13.00 | 12.20 | !10 × 4 = 40 dakika; doğuda saat ileridir.
+S Türkiye'nin aşağıdaki ülkelerden hangisiyle kara sınırı yoktur? | Romanya | Gürcistan | Irak | Bulgaristan | Ermenistan | !Romanya ile Karadeniz üzerinden denizden komşudur, kara sınırı yoktur.
+S 21 Haziran'da Türkiye'de en uzun gündüz nerede yaşanır? | Sinop | Hatay | Antalya | Ankara | Konya | !Yazın kuzeye gidildikçe gündüz uzar; en kuzeydeki seçenek Sinop'tur.
+S Aynı tarihte öğle vakti gölge boyunun en kısa olduğu il hangisidir? | Hatay | Sinop | Samsun | Ankara | Edirne | !Güneye gidildikçe ışınlar daha dik gelir ve gölge kısalır.
+# co2 | 5 | Yer şekilleri
+K Alp-Himalaya kuşağının Türkiye'deki dağları | Kuzey Anadolu Dağları ve Toroslar. Kıvrım dağlardır.
+K Kırık (horst-graben) dağlar nerede? | Ege Bölgesi'nde: Kaz Dağı, Madra, Yunt, Bozdağlar, Aydın, Menteşe.
+K Boyuna ve enine kıyı | Dağlar kıyıya paralelse boyuna (Karadeniz, Akdeniz), dik ise enine (Ege) kıyı oluşur.
+K Karstik şekillere örnek | Lapya, dolin, uvala, polye, obruk, mağara, traverten. En çok Akdeniz'de görülür.
+K Türkiye'nin en yüksek dağı | Ağrı Dağı, 5137 m. Volkaniktir.
+K Türkiye'nin fay kuşakları | Kuzey Anadolu, Doğu Anadolu ve Batı Anadolu fay kuşakları.
+D Türkiye'nin ortalama yükseltisi yüksektir ve batıdan doğuya doğru artar.
+D Çukurova, Bafra ve Çarşamba delta ovalarıdır.
+D Peribacaları, volkanik tüflerin sel ve rüzgârla aşınmasıyla oluşur.
+Y Karadeniz kıyıları girintili çıkıntılıdır, doğal liman çoktur. | Dağlar kıyıya paralel olduğundan kıyı az girintilidir; Sinop başlıca doğal limandır.
+Y Uludağ genç bir volkan dağıdır. | Uludağ iç püskürük kütledir (batolit); volkan konisi değildir.
+Y Konya Ovası bir delta ovasıdır. | İç kesimde yer alan tektonik ovadır; delta denize dökülen akarsu ağzında oluşur.
+S Ege'de kıyının çok girintili olmasının temel nedeni nedir? | Dağların kıyıya dik uzanması | Akarsuların çok olması | İklimin ılıman olması | Gelgitin güçlü olması | Volkanların bulunması | !Çöküntü alanlarına deniz sokulmuştur.
+S Aşağıdaki dağlardan hangisi volkanik değildir? | Kaçkar Dağı | Erciyes | Hasan Dağı | Nemrut | Süphan | !Kaçkarlar Kuzey Anadolu Dağları içindedir.
+S Konya çevresinde sık görülen, tavanı çökmüş derin karstik çukur hangisidir? | Obruk | Falez | Peribacası | Lagün | Birikinti konisi | !Yer altında kireç taşının erimesiyle tavan çöker.
+S Falezler (yalıyar) hangi dış kuvvetin aşındırmasıyla oluşur? | Dalgalar | Rüzgâr | Buzullar | Yer altı suları | Akıntılar | !Dik kıyılarda dalga aşındırmasıyla oluşur.
+S Deprem riskinin en düşük olduğu yer hangisidir? | Karaman çevresi | Erzincan | Bingöl | Düzce | Denizli | !Fay hatlarından uzak alanlardan biridir.
+# co3 | 5 | İklim ve bitki örtüsü
+K Akdeniz iklimi | Yazlar sıcak ve kurak, kışlar ılık ve yağışlı. Bitki örtüsü maki.
+K Karadeniz iklimi | Her mevsim yağışlı, sıcaklık farkı az. Bitki örtüsü orman.
+K Karasal iklim | Yazlar sıcak, kışlar soğuk; İç Anadolu'da en çok yağış ilkbaharda. Bitki örtüsü bozkır.
+K Garig nedir? | Makinin tahrip edildiği yerlerde yetişen kısa boylu çalılar.
+K Erzurum-Kars çevresinin iklim farkı | Yaz yağışları en fazladır; bitki örtüsü gür çayırlardır.
+K Föhn rüzgârı | Yamaçtan aşağı inerken ısınan kuru rüzgâr; Doğu Karadeniz'de kışın sıcaklığı artırır.
+D Türkiye'nin en çok yağış alan ili Rize'dir.
+D Denizden uzaklaştıkça genellikle yıllık sıcaklık farkı artar.
+D Poyraz kuzeydoğudan, lodos güneybatıdan eser.
+Y Akdeniz ikliminde en çok yağış yazın düşer. | En çok yağış kışın düşer, yaz kuraktır.
+Y Antropojen bozkır doğal olarak ağaç yetişmeyen yerlerde görülür. | Ormanın insan eliyle yok edildiği yerlerde görülür.
+Y İç Anadolu'nun az yağış almasının nedeni enlemidir. | Asıl neden çevresinin dağlarla kapalı olmasıdır.
+S Sıcaklığın kıyıda ılıman, iç kesimde sert olmasını en çok hangi etken açıklar? | Denizellik-karasallık | Enlem | Bakı | Boylam | Gündüz süresi | !Deniz geç ısınıp geç soğuduğu için kıyıyı ılımanlaştırır.
+S İlkbahar sonunda İç Anadolu'da görülen konveksiyonel yağışın yerel adı nedir? | Kırkikindi | Cemre | Meltem | Kırağı | Çisenti | !Isınan havanın yükselmesiyle öğleden sonra yağar.
+S Aşağıdakilerden hangisi bir maki türüdür? | Zeytin | Ladin | Kayın | Sarıçam | Geven | !Defne, mersin, sandal ve kocayemiş de makidir.
+S Doğu Karadeniz'in Batı'ya göre çok yağış almasının başlıca nedeni nedir? | Dağların yüksek ve denize paralel olması | Enlemin düşük olması | Nüfusun fazla olması | Orman bulunması | Boylamın farklı olması | !Nemli hava yamaçta yükselerek yamaç yağışı bırakır.
+S Akdeniz kıyısında makinin üst sınırının Marmara'dan daha yüksek olması neyle ilgilidir? | Enlem | Boylam | Yer altı suları | Gelgit | Nüfus yoğunluğu | !Güneye gidildikçe sıcaklık artar, maki daha yükseğe çıkar.
+# co4 | 5 | Su kaynakları ve topraklar
+K Türkiye'nin en uzun akarsuyu | Kızılırmak. Tamamı Türkiye topraklarındadır ve Karadeniz'e dökülür.
+K Türkiye'nin en büyük gölleri | Van Gölü en büyük (sodalı), Tuz Gölü ikinci büyük (tuzlu).
+K Türkiye akarsularının özellikleri | Rejimleri düzensiz, akışları hızlı, enerji potansiyelleri yüksektir; taşımacılığa çoğu elverişsizdir.
+K Terra rossa | Akdeniz ikliminde kireç taşı üzerinde oluşan kırmızı toprak.
+K Alüvyal toprak | Akarsuların taşıyıp biriktirdiği verimli toprak; delta ve ova tabanlarında bulunur.
+K Kapalı havza | Sularını denize ulaştıramayan havza: Van, Tuz Gölü, Konya, Göller Yöresi gibi.
+D Fırat ve Dicle, Basra Körfezi'ne ulaşır.
+D Van Gölü, volkanik set gölüdür.
+D Çernozyom, Erzurum-Kars çevresinde görülen verimli kara topraktır.
+Y Tuz Gölü derin olduğu için yazın alanı değişmez. | Sığdır; yazın buharlaşmayla alanı çok küçülür.
+Y Türkiye'de akarsuların çoğu deniz ulaşımına uygundur. | Eğim fazla ve rejim düzensiz olduğundan uygun değildir; Bartın Çayı istisnadır.
+Y Podzol topraklar kurak alanlarda oluşur ve tarıma çok elverişlidir. | Nemli-serin, iğne yapraklı orman alanlarında oluşur; yıkanmış ve verimsizdir.
+S Aşağıdakilerden hangisi heyelan set gölüdür? | Tortum | Beyşehir | Nemrut Krateri | Tuz Gölü | Büyükçekmece | !Tortum, Abant, Sera ve Yedigöller heyelan set gölleridir.
+S Kaynağını Türkiye'den alıp başka bir ülkeden denize dökülen akarsu hangisidir? | Çoruh | Kızılırmak | Sakarya | Gediz | Seyhan | !Çoruh Gürcistan'dan Karadeniz'e dökülür.
+S Akdeniz akarsularının debisi en çok ne zaman yükselir? | Kış | Yaz | Sonbahar başı | Ağustos | Yaz sonu | !Yağışlar kışın yoğunlaşır.
+S Hangisi taşınmış topraklardandır? | Alüvyal | Terra rossa | Çernozyom | Podzol | Kestane renkli | !Alüvyon, lös ve moren taşınmıştır; diğerleri yerinde oluşur.
+S Aşağıdaki göllerden hangisi buzul gölü örneğidir? | Aynalı Göl (Kaçkarlar) | Sapanca | Manyas | Bafa | Acıgöl | !Yüksek dağlardaki sirk çanaklarında oluşmuştur.
+# co5 | 5 | Nüfus, göç ve yerleşme
+K Aritmetik nüfus yoğunluğu | Toplam nüfus ÷ yüzölçümü.
+K Fizyolojik nüfus yoğunluğu | Toplam nüfus ÷ tarım alanı.
+K İlk nüfus sayımı | Cumhuriyet döneminde 1927. 2007'den beri Adrese Dayalı Nüfus Kayıt Sistemi kullanılır.
+K İtici ve çekici göç nedenleri | İtici: işsizlik, toprak azlığı, afet. Çekici: iş, eğitim, sağlık olanakları.
+K Beyin göçü | Nitelikli, iyi eğitimli insanların başka ülkeye yerleşmesi.
+K Toplu ve dağınık yerleşme | Su azsa ve arazi düzse toplu (İç Anadolu); su bol, arazi engebeliyse dağınık (Doğu Karadeniz).
+D Nüfusu en çok olan il İstanbul'dur.
+D Mevsimlik göçe tarım işçilerinin Çukurova'ya gitmesi örnektir.
+D Gerçek nüfus artışı, doğal artış ile göçün birlikte sonucudur.
+Y Türkiye'de nüfus ülkeye dengeli dağılmıştır. | Dağılış dengesizdir; kıyılar ve sanayi bölgeleri yoğundur.
+Y Doğum oranı yükseldikçe nüfus piramidinin tabanı daralır. | Doğum oranı yükselince taban genişler.
+Y 1927'den beri kır nüfusunun oranı sürekli artmıştır. | Özellikle 1950'den sonra göçle kent nüfusunun oranı artmıştır.
+S Aşağıdakilerden hangisinde nüfus yoğunluğu en azdır? | Tunceli | Kocaeli | Hatay | İzmir | Gaziantep | !Engebeli arazi ve sınırlı iş olanağı yoğunluğu düşürür.
+S 600.000 nüfuslu, 12.000 km² yüzölçümlü bir ilin aritmetik yoğunluğu kaçtır? | 50 | 20 | 72 | 5 | 500 | !600.000 ÷ 12.000 = 50 kişi/km².
+S Karadeniz'de evlerin yamaçlara dağılmış olmasının başlıca nedeni nedir? | Engebeli arazi ve bol su | Kuraklık | Düz ovalar | Yüksek gelir | Sanayi | !Tarım alanları parçalıdır, su her yerde bulunur.
+S Aşağıdaki kentlerden hangisinin gelişmesinde madencilik en etkilidir? | Zonguldak | Antalya | Nevşehir | Eskişehir | Çanakkale | !Taş kömürü kenti büyütmüştür.
+S Yaşlı nüfus oranının artması aşağıdakilerden hangisine yol açar? | Sosyal güvenlik giderlerinin artmasına | Okul ihtiyacının hızla artmasına | Ortalama yaşın düşmesine | Piramit tabanının genişlemesine | Doğum oranının yükselmesine | !Emeklilik ve sağlık harcamaları büyür.
+# co6 | 5 | Tarım ve hayvancılık
+K İntansif tarım | Birim alandan modern yöntemlerle yüksek verim alınan yoğun tarım.
+K Nadas | Toprağın su ve besin kazanması için bir süre boş bırakılması. En çok İç Anadolu'da.
+K Çay nerede yetişir? | Doğu Karadeniz'de, özellikle Rize'de. Bol yağış ve ılıman kış ister.
+K Fındık üretimi | Karadeniz kıyıları; Ordu, Giresun, Sakarya, Samsun. Türkiye dünyada ilk sıradadır.
+K Mera ve ahır hayvancılığı | Mera otlağa dayanır, verimi düşüktür; ahır hayvancılığı yemle yapılır, verimi yüksektir.
+K GAP nedir? | Fırat ve Dicle üzerinde sulama ve enerjiyi amaçlayan Güneydoğu Anadolu Projesi.
+D Büyükbaş hayvancılık Erzurum-Kars'ta gür çayırlar sayesinde gelişmiştir.
+D Muz, Türkiye'de Akdeniz kıyısında Anamur, Alanya ve çevresinde yetişir.
+D Tarımda verimi artıran etkenlerin başında sulama gelir.
+Y Tiftik keçisi en çok Karadeniz kıyısında yetiştirilir. | İç Anadolu'da, özellikle Ankara çevresinde yetiştirilir.
+Y Zeytin, kış soğuklarına en dayanıklı bitkidir. | Kışın ılık olmasını ister; bu yüzden Akdeniz ikliminde yetişir.
+Y Buğday olgunlaşırken bol yağış ister. | Büyürken yağış, olgunlaşırken kuraklık ister.
+S Yaz yağışı ve nem istediği için Karadeniz kıyısında buğdayın yerini alan tahıl hangisidir? | Mısır | Arpa | Çavdar | Yulaf | Nohut | !Bu yüzden Karadeniz'de mısır yaygındır.
+S GAP ile Güneydoğu'da ekimi en çok artan sanayi bitkisi hangisidir? | Pamuk | Çay | Fındık | Tütün | Haşhaş | !Sulama pamuk üretimini büyütmüştür.
+S Ekimi devlet denetiminde olan bitki hangisidir? | Haşhaş | Ayçiçeği | Pamuk | Mısır | Soya | !Uyuşturucu yapımında kullanılabildiği için denetlenir; Afyonkarahisar öne çıkar.
+S İpek böcekçiliğinin geleneksel merkezi hangi ildir? | Bursa | Muğla | Kars | Konya | Rize | !Dut yetiştiriciliğine bağlı olarak gelişmiştir.
+S Seracılığın en çok Akdeniz kıyısında gelişmesinin nedeni nedir? | Kışların ılık ve güneşli geçmesi | Yazların yağışlı olması | Nüfusun az olması | Yükseltinin fazla olması | Çayırların gür olması | !Isıtma gideri düşer, güneşlenme yüksektir.
+# co7 | 5 | Maden, enerji, sanayi, ulaşım, turizm
+K Türkiye'nin dünyada ilk olduğu maden | Bor. Kütahya, Eskişehir, Balıkesir ve Bursa'da çıkarılır.
+K Demir yatakları | Divriği (Sivas), Hekimhan (Malatya), Hasançelebi başlıcalarıdır.
+K Taş kömürü ve linyit | Taş kömürü Zonguldak; linyit yaygındır, en büyük rezerv Afşin-Elbistan'dadır.
+K Yenilenebilir enerji kaynakları | Güneş, rüzgâr, su, jeotermal, biyokütle, dalga.
+K Jeotermal santral | İlk santral Denizli Kızıldere (Sarayköy). Fay hatlarının çok olduğu Ege'de yoğundur.
+K Demir yolları neden yetersiz? | Arazinin engebeli olması yapım maliyetini artırır.
+D Petrol en çok Güneydoğu Anadolu'da çıkarılır.
+D Atatürk Barajı Fırat Nehri üzerindedir.
+D Karadeniz'deki Sakarya Gaz Sahası'ndan doğal gaz üretilmektedir.
+Y Krom en çok Zonguldak'ta çıkarılır. | Krom Fethiye, Elâzığ (Guleman) gibi yerlerde çıkarılır; Zonguldak taş kömürüyle bilinir.
+Y Linyit yenilenebilir enerji kaynağıdır. | Fosil yakıttır, yenilenemez.
+Y Türkiye'de yük ve yolcunun büyük bölümü deniz yoluyla taşınır. | Yurt içinde kara yolu, dış ticarette deniz yolu öne çıkar.
+S Karabük'te demir çelik fabrikasının kurulmasında en etkili olan nedir? | Taş kömürüne yakınlık | Demir yatağına yakınlık | Deniz kıyısında olma | Turizm | Pazara yakınlık | !Enerji kaynağına, yani Zonguldak kömürüne yakındır.
+S Rüzgâr santrallerinin en yoğun olduğu kesim hangisidir? | Ege ve Marmara kıyıları | Doğu Karadeniz | Hakkâri çevresi | Tuz Gölü çevresi | Erzurum-Kars | !İzmir, Balıkesir ve Çanakkale öne çıkar.
+S Türkiye'nin ilk nükleer güç santrali nerede yapılmaktadır? | Mersin Akkuyu | Sinop İnceburun | Kırklareli İğneada | Hatay İskenderun | Zonguldak Çatalağzı | !Yapımı Mersin Gülnar'daki Akkuyu'dadır.
+S Lüle taşının çıkarıldığı il hangisidir? | Eskişehir | Erzurum | Kütahya | Malatya | Artvin | !Erzurum Oltu taşıyla bilinir.
+S Türkiye'de kış turizmi merkezi olmayan yer hangisidir? | Kuşadası | Palandöken | Uludağ | Sarıkamış | Kartalkaya | !Kuşadası yaz ve deniz turizmi merkezidir.
+# me1 | 3 | Anayasa: genel yapı ve ilkeler
+K Cumhuriyetin nitelikleri (md. 2) | İnsan haklarına saygılı, Atatürk milliyetçiliğine bağlı, demokratik, laik ve sosyal hukuk devleti.
+K Değiştirilemeyecek hükümler | İlk üç madde: devletin şekli, cumhuriyetin nitelikleri; bütünlük, dil, bayrak, marş, başkent. Güvencesi md. 4.
+K Yasama, yürütme, yargı | Yasama TBMM; yürütme Cumhurbaşkanı; yargı bağımsız ve tarafsız mahkemeler.
+K TBMM'nin üye sayısı ve seçim dönemi | 600 milletvekili; seçimler beş yılda bir, Cumhurbaşkanı seçimiyle aynı gün.
+K Kanun önünde eşitlik | Md. 10. Dil, ırk, renk, cinsiyet, siyasi düşünce, inanç, din, mezhep ayrımı gözetilemez.
+K Anayasanın üstünlüğü | Md. 11. Kanunlar Anayasa'ya aykırı olamaz; herkesi bağlar.
+D Egemenlik kayıtsız şartsız milletindir.
+D Milletvekili seçilme yaşı 18'dir.
+D Cumhurbaşkanı kararnamesi, kanunda açıkça düzenlenen konularda çıkarılamaz.
+Y Yasama yetkisi Cumhurbaşkanı'na devredilebilir. | Yasama yetkisi TBMM'nindir ve devredilemez (md. 7).
+Y Anayasa'nın ilk üç maddesi referandumla değiştirilebilir. | Değiştirilemez, değiştirilmesi teklif bile edilemez (md. 4).
+Y Yürütme yetkisi Başbakan ve Bakanlar Kuruluna aittir. | 2017 değişikliğinden sonra yürütme yetkisi Cumhurbaşkanı'nındır.
+S Kanunların Anayasa'ya uygunluğunu denetleyen organ hangisidir? | Anayasa Mahkemesi | Danıştay | Yargıtay | Sayıştay | Uyuşmazlık Mahkemesi | !Bireysel başvuruları da karara bağlar.
+S Devletin vatandaşına insan onuruna yaraşır asgari yaşam sağlamayı üstlenmesi hangi niteliktir? | Sosyal devlet | Laik devlet | Hukuk devleti | Üniter devlet | Cumhuriyet | !Sosyal adalet ve güvenlik sosyal devletin gereğidir.
+S Yönetimin her işleminin yargı denetimine açık olması hangi ilkeyle ilgilidir? | Hukuk devleti | Sosyal devlet | Laiklik | Milliyetçilik | Devletçilik | !Devletin de hukuka bağlı olmasıdır.
+S Anayasa değişikliği teklifi en az kaç milletvekilinin imzasını gerektirir? | 200 | 100 | 301 | 360 | 400 | !Üye tam sayısının üçte biri: 600 / 3 = 200.
+S 1982 Anayasası'na göre başkent hangi maddede düzenlenmiştir? | 3 | 1 | 2 | 5 | 10 | !Md. 3 bütünlük, resmî dil, bayrak, millî marş ve başkenti içerir.
+# me2 | 3 | Temel hak ve ödevler, eğitim hakkı
+K Temel hakların üç bölümü | Kişinin hakları ve ödevleri; sosyal ve ekonomik haklar ve ödevler; siyasi haklar ve ödevler.
+K Eğitim hakkı hangi maddede? | Anayasa md. 42: Eğitim ve öğrenim hakkı ve ödevi.
+K Hakların sınırlanması (md. 13) | Özüne dokunmadan, Anayasa'daki sebeplerle ve ancak kanunla; ölçülülük ilkesine uygun olmalı.
+K Sert çekirdek haklar (md. 15) | Yaşam hakkı, maddi-manevi bütünlük, inancını açıklamaya zorlanamama, suçların geriye yürümezliği, masumiyet karinesi.
+K Eğitim dili (md. 42) | Türkçeden başka dil, eğitim kurumlarında Türk vatandaşlarına ana dilleri olarak okutulamaz ve öğretilemez.
+K Siyasi haklara örnek | Türk vatandaşlığı, seçme ve seçilme, kamu hizmetine girme, dilekçe ve bilgi edinme hakkı.
+D Kimse, eğitim ve öğrenim hakkından yoksun bırakılamaz.
+D İlköğretim kız ve erkek bütün vatandaşlar için zorunludur, Devlet okullarında parasızdır.
+D Vergi ödevi, siyasi haklar ve ödevler bölümünde yer alır.
+Y Eğitim hakkı, siyasi haklar arasında düzenlenmiştir. | Sosyal ve ekonomik haklar ve ödevler arasındadır.
+Y Temel haklar yönetmelikle sınırlanabilir. | Ancak kanunla sınırlanabilir.
+Y Eğitim ve öğretim özgürlüğü, Anayasa'ya sadakat borcunu ortadan kaldırır. | Md. 42 bunun tersini söyler: sadakat borcunu ortadan kaldırmaz.
+S Aşağıdakilerden hangisi kişinin haklarındandır? | Haberleşme hürriyeti | Eğitim hakkı | Sendika kurma hakkı | Sosyal güvenlik hakkı | Seçme hakkı | !Seçme siyasi, diğer üçü sosyal ve ekonomik haktır.
+S Devletin, maddi olanağı olmayan başarılı öğrencilere burs vermesi hangi maddeye dayanır? | 42 | 10 | 24 | 66 | 74 | !Md. 42 devletin burs ve benzeri yardım yapmasını öngörür.
+S Olağanüstü hâlde bile dokunulamayan hak hangisidir? | Masumiyet karinesi | Toplantı ve gösteri hakkı | Seyahat hürriyeti | Basın hürriyeti | Sendika hakkı | !Suçluluğu mahkeme kararıyla sabit olmayan kimse suçlu sayılamaz.
+S Anayasa'ya göre din kültürü ve ahlak bilgisi dersi hangi kurumlarda zorunludur? | İlk ve ortaöğretim kurumlarında | Yalnız ilkokulda | Yalnız lisede | Okul öncesinde | Yükseköğretimde | !Anayasa md. 24'te düzenlenmiştir.
+S Hak sınırlanırken araçla amaç arasında makul denge aranması hangi ilkedir? | Ölçülülük | Eşitlik | Laiklik | Kanunilik | Süreklilik | !Md. 13'teki güvencelerden biridir.
+# me3 | 3 | İnsan hakları hukuku
+K İnsan Hakları Evrensel Beyannamesi | 10 Aralık 1948'de BM Genel Kurulunda kabul edildi. 10 Aralık İnsan Hakları Günü'dür.
+K Avrupa İnsan Hakları Sözleşmesi | 1950'de Roma'da imzalandı. Denetimini Strazburg'daki AİHM yapar.
+K Üç kuşak hak | 1. medeni ve siyasi; 2. ekonomik, sosyal, kültürel; 3. dayanışma hakları (çevre, barış, gelişme).
+K Çocuk Haklarına Dair Sözleşme | 1989, BM. 18 yaşına kadar herkes çocuktur. Temel ilke çocuğun yüksek yararıdır.
+K AYM'ye bireysel başvuru | 2010 değişikliğiyle geldi, 23 Eylül 2012'de başladı. Önce olağan yollar tüketilmelidir.
+K İnsan haklarının özellikleri | Evrensel, doğuştan, vazgeçilmez, devredilemez, bölünmez.
+D Avrupa İnsan Hakları Mahkemesi Avrupa Konseyine bağlıdır.
+D Çocuğa kanunen erken yaşta reşit olma hakkı tanınmışsa Sözleşme'deki 18 yaş kuralının istisnası olur.
+D Usulüne göre yürürlüğe konmuş temel haklara ilişkin andlaşma ile kanun çatışırsa andlaşma esas alınır.
+Y Avrupa İnsan Hakları Mahkemesi, Avrupa Birliğinin bir organıdır. | Avrupa Konseyinin organıdır; AB'nin mahkemesi Lüksemburg'dadır.
+Y Evrensel Beyanname, hukuken bağlayıcı bir sözleşmedir. | Beyanname niteliğindedir; doğrudan bağlayıcı bir sözleşme değildir.
+Y AİHM'e iç hukuk yolları tüketilmeden başvurulabilir. | Kural olarak önce iç hukuk yolları tüketilmelidir.
+S Temiz bir çevrede yaşama hakkı hangi kuşak haklar içinde değerlendirilir? | Üçüncü kuşak | Birinci kuşak | İkinci kuşak | Negatif haklar | Siyasi haklar | !Dayanışma haklarındandır.
+S Çocuk Haklarına Dair Sözleşme'nin temel ilkelerinden olmayan hangisidir? | Karşılıklılık | Ayrım gözetmeme | Çocuğun yüksek yararı | Yaşama ve gelişme | Çocuğun görüşüne saygı | !Dört temel ilke diğer seçeneklerdir.
+S Magna Carta hangi yıl ilan edilmiştir? | 1215 | 1689 | 1776 | 1789 | 1948 | !İngiltere'de kralın yetkilerini sınırlayan ilk belgelerdendir.
+S İdarenin işleyişiyle ilgili şikâyetleri TBMM'ye bağlı olarak inceleyen kurum hangisidir? | Kamu Denetçiliği Kurumu | Sayıştay | Danıştay | Hâkimler ve Savcılar Kurulu | Yüksek Seçim Kurulu | !Ombudsmanlık olarak da bilinir.
+S Eğitim hakkı genellikle hangi hak grubunda yer alır? | Ekonomik, sosyal ve kültürel haklar | Dayanışma hakları | Yalnızca siyasi haklar | Negatif statü hakları | Usul hakları | !Devletin hizmet sunmasını gerektiren ikinci kuşak haklardandır.
+# me4 | 3 | 1739 Millî Eğitim Temel Kanunu
+K Kanunun konusu | 1973. Türk millî eğitiminin amaçları, ilkeleri, sistemin yapısı, öğretmenlik, okul binaları, araçlar ve Devletin görevleri.
+K Temel ilke sayısı ve maddeleri | 14 ilke, md. 4-17.
+K Genellik ve eşitlik | Eğitim kurumları dil, ırk, cinsiyet, engellilik ve din ayrımı gözetmeden herkese açıktır.
+K Yöneltme | Fertler ilgi, istidat ve kabiliyetleri ölçüsünde programlara yöneltilerek yetiştirilir.
+K Süreklilik | Genel ve mesleki eğitimin hayat boyu devam etmesi esastır.
+K Sistemin iki ana bölümü | Örgün eğitim ve yaygın eğitim (md. 18).
+D Millî eğitim sistemi örgün ve yaygın eğitim olmak üzere iki ana bölümden kurulur.
+D Karma eğitim ilkesinde, eğitimin türüne ve zorunluluğa göre bazı okullar yalnız kıza ya da erkeğe ayrılabilir.
+D Okul öncesi eğitim isteğe bağlıdır.
+Y Fırsat ve imkân eşitliği yalnızca ilköğretimi kapsar. | Bütün kadın ve erkeklere eğitimde fırsat eşitliği sağlanır; ihtiyacı olanlara burs ve yatılılık gibi yardımlar yapılır.
+Y Eğitim yalnızca okullarda yapılır. | “Her yerde eğitim” ilkesine göre evde, çevrede, iş yerlerinde de sürer.
+Y Millî eğitim hizmetinden aileler sorumludur, devletin görevi yalnızca denetimdir. | Eğitim hizmetinin yürütülmesinden Devlet adına Millî Eğitim Bakanlığı sorumludur.
+S Maddi durumu yetersiz başarılı öğrencilere yatılılık ve burs verilmesi hangi ilkedir? | Fırsat ve imkân eşitliği | Yöneltme | Süreklilik | Bilimsellik | Planlılık | !Olanak eksikliğini giderme fırsat ve imkân eşitliğidir.
+S Programların ve ders araçlarının yeniliklere göre sürekli geliştirilmesi hangi ilkedir? | Bilimsellik | Laiklik | Karma eğitim | Yöneltme | Her yerde eğitim | !Bilimsel ve teknolojik esaslara göre geliştirme bilimselliktir.
+S Aşağıdakilerden hangisi 1739'daki temel ilkelerden biri değildir? | Rekabet | Laiklik | Planlılık | Eğitim hakkı | Demokrasi eğitimi | !Rekabet adlı bir ilke yoktur.
+S Yetişkinlerin de sürekli eğitimini sağlayacak önlemlerin alınması hangi ilkedir? | Süreklilik | Planlılık | Eğitim hakkı | Karma eğitim | Genellik ve eşitlik | !Eğitimin hayat boyu sürmesidir.
+S Okul-aile birliklerinin kurulması hangi ilkenin gereğidir? | Okul ile ailenin iş birliği | Her yerde eğitim | Yöneltme | Planlılık | Süreklilik | !Eğitim kurumlarının amacına ulaşması için iş birliği sağlanır.
+# me5 | 3 | 222 İlköğretim ve Eğitim Kanunu
+K Kanunun kabul tarihi | 5 Ocak 1961.
+K Mecburi ilköğretim çağı | 6-14 yaş grubundaki çocuklar (md. 3, 2019 değişikliği). Eski kaynaklarda 6-13 yazar.
+K İlköğretim nasıl yapılır? | Öğrenim çağındaki kız ve erkek çocuklar için mecburi, Devlet okullarında parasızdır (md. 2).
+K Devamı kim sağlar? | Veli, çocuğun okula düzenli devamını sağlamakla yükümlüdür.
+K Çocuk çalıştırma yasağı | İlköğretim çağında olup okula devam etmeyenler, okul saatinde ücretli ya da ücretsiz çalıştırılamaz.
+K İçkili yer ve okul mesafesi | Meyhane, bar gibi yerler okul binalarından en az 100 metre uzakta olmalıdır.
+D İlköğretim, kız ve erkek çocuklar için mecburidir.
+D Veli, çocuğunu mecburi ilköğretim çağında okula kaydettirmek ve devamını sağlamak zorundadır.
+D İlköğretim kurumları dört yıllık ilkokul ile dört yıllık ortaokuldan oluşur.
+Y Yürürlükteki metne göre mecburi ilköğretim çağı 6-13 yaştır. | 6-13 ifadesi 2012-2019 arasındaydı; 2019'da 6-14 yaş oldu.
+Y Devlet ilkokullarında öğrenim ücretlidir. | Devlet okullarında parasızdır.
+Y Devamsız öğrencinin okula gönderilmesinden yalnızca öğretmen sorumludur. | Yükümlülük öncelikle velidedir; okul yönetimi, muhtar ve mülki amirler de yardımcı olur.
+S Yürürlükteki 222 sayılı Kanun'a göre mecburi ilköğretim çağı hangi yaş grubudur? | 6-14 | 6-13 | 7-14 | 5-13 | 7-15 | !2019'daki değişiklikle bu şekli almıştır.
+S 222 sayılı Kanun hangi yıl kabul edilmiştir? | 1961 | 1924 | 1973 | 1997 | 2012 | !1973 ise 1739 sayılı Kanun'un yılıdır.
+S 222 sayılı Kanun'a göre öğrencinin okula düzenli devamından öncelikle kim yükümlüdür? | Velisi | Muhtar | Öğretmen | Kaymakam | Okul servisi | !Diğerleri devamın sağlanmasına yardım eder.
+S İlköğretimin 4 yıllık ilkokul ve 4 yıllık ortaokul olarak yeniden düzenlenmesini sağlayan kanun hangisidir? | 6287 | 7528 | 657 | 430 | 5580 | !2012'de kabul edildi. 430, Tevhid-i Tedrisat Kanunu'dur.
+S Okul çağında olup okula gitmeyen çocuğu okul saatinde atölyesinde çalıştıran kişi için ne söylenebilir? | Kanun'a aykırı davranmıştır | Ücret verirse sorun yoktur | Velinin izni yeterlidir | Muhtar izni yeterlidir | Yalnız yazın yasaktır | !Ücretli ya da ücretsiz çalıştırma yasaktır.
+# me6 | 3 | 7528 Öğretmenlik Mesleği Kanunu
+K Kabul ve yayım tarihi | 10 Ekim 2024'te kabul edildi, 18 Ekim 2024'te Resmî Gazete'de yayımlandı.
+K Millî Eğitim Akademisi | Öğretmen adaylarına hazırlık eğitimi veren, Bakanlığa bağlı kurum.
+K Hazırlık eğitimi süresi | Dört dönem. Mezun olunan programa göre üç dönem olarak uygulanabilir.
+K Kariyer basamakları | Öğretmen, uzman öğretmen, başöğretmen.
+K Uzman öğretmenlik için hizmet süresi | Öğretmenlikte en az 10 yıl. Başöğretmenlik için uzman öğretmenlikte en az 10 yıl.
+K Şiddete karşı koruma (md. 33) | Öğretmene karşı görevi nedeniyle işlenen yaralama, tehdit, hakaret, direnme suçlarında ceza yarı oranında artırılır, hapis ertelenmez.
+D Hazırlık eğitimi teorik ve uygulamalı olarak verilir.
+D Şiddete karşı koruma, özel öğretim kurumlarındaki öğretmenleri de kapsar.
+D Hazırlık eğitimini başaranlar önce sözleşmeli öğretmen olarak görevlendirilir.
+Y Uzman öğretmen olmak için öğretmenlikte beş yıl yeterlidir. | En az on yıl hizmet gerekir.
+Y Öğretmenlik mesleği iki kariyer basamağından oluşur. | Üç basamak vardır: öğretmen, uzman öğretmen, başöğretmen.
+Y Öğretmene karşı görevi nedeniyle işlenen kasten yaralamada hapis cezası ertelenebilir. | Bu suçlarda hapis cezasının ertelenmesi hükümleri uygulanmaz.
+S 7528 sayılı Kanun'a göre hazırlık eğitimini hangi kurum verir? | Millî Eğitim Akademisi | YÖK | ÖSYM | Talim ve Terbiye Kurulu | İl millî eğitim müdürlükleri | !Bakanlığa bağlı Akademi verir.
+S Öğretmene karşı görevi nedeniyle işlenen tehdit suçunda ceza ne kadar artırılır? | Yarı oranında | Üçte bir | Dörtte bir | İki kat | Artırılmaz | !Md. 33'teki koruma hükmüdür.
+S Hazırlık eğitimi kural olarak kaç dönemdir? | 4 | 2 | 1 | 6 | 8 | !Mezun olunan programa göre üç dönem uygulanabilir.
+S Kariyer basamaklarının doğru sırası hangisidir? | Öğretmen, uzman öğretmen, başöğretmen | Öğretmen, başöğretmen, uzman öğretmen | Uzman öğretmen, öğretmen, başöğretmen | Stajyer, uzman, müdür | Öğretmen, müdür, başöğretmen | !Kanun üç basamak sayar.
+S 7528 sayılı Kanun hangi yıl yürürlüğe girmiştir? | 2024 | 2022 | 2020 | 2018 | 2026 | !18 Ekim 2024'te yayımlandı. 2022, önceki 7354 sayılı Kanun'un yılıdır.
+# so1 | 2 | Sözcükte anlam
+K Gerçek, mecaz, terim anlam | Gerçek: ilk akla gelen. Mecaz: gerçeğinden bütünüyle uzak. Terim: bir alana özgü.
+K Yan anlam | Temel anlamla ilgisi sürerken kazanılan yeni anlam: masanın gözü, şişenin ağzı.
+K Eş sesli ile çok anlamlı farkı | Eş seslide anlamlar arasında ilgi yoktur (yüz: surat, sayı); çok anlamlıda ilgi vardır.
+K Somutlaştırma | Soyut kavramı somut bir sözcükle anlatma: “Umutları kırıldı.”
+K Nicel ve nitel anlam | Nicel ölçülebilir (yüksek bina); nitel ölçülemez, nasıl olduğunu bildirir (güzel bina).
+K Ad aktarması | Benzetme amacı olmadan bir sözü ilgili başka sözün yerine kullanma: “Sobayı yaktı.”
+D “Sert bir eleştiri” sözünde “sert” mecaz anlamlıdır.
+D “Perde” sözcüğü tiyatroda terim anlamı kazanabilir.
+D “Siyah” ile “kara” eş anlamlıdır.
+Y “Gelmek” sözcüğünün karşıt anlamlısı “gelmemek”tir. | Olumsuzu karşıtı değildir; karşıtı “gitmek”tir.
+Y “Kapının kolu” sözünde “kol” mecaz anlamlıdır. | Benzerlik ilgisiyle kazanılmış yan anlamdır.
+Y “Ağır valiz” sözünde “ağır” nitel anlamlıdır. | Tartılabilir, yani nicel anlamlıdır.
+S “Kuru” sözcüğü hangisinde mecaz anlamda kullanılmıştır? | Kuru bir teşekkürle yetindi. | Kuru yaprakları topladı. | Kuru çamaşırları katladı. | Bavula kuru meyve koydu. | Kuru toprak suyu çekti. | !“Kuru teşekkür” içtenlikten yoksun demektir.
+S “Tiyatronun ikinci perdesinde ışıklar söndü.” cümlesindeki “perde” hangi anlamdadır? | Terim | Mecaz | Eş anlam | Nicel | Argo | !Tiyatro alanına özgü, oyunun bölümü anlamındadır.
+S “Bütün sınıf bu habere sevindi.” cümlesinde hangi anlam olayı vardır? | Ad aktarması | Somutlaştırma | Deyim aktarması | Kinaye | Güzel adlandırma | !Sınıf denerek içindeki öğrenciler anlatılmıştır.
+S “İnce” sözcüğü hangisinde “düşünceli, nazik” anlamındadır? | Bana çiçek göndermesi ince bir davranıştı. | İnce bir dal kırıldı. | İnce ipi iğneden geçirdi. | Unu ince elekten geçirdi. | İnce bir kazak giydi. | !Diğerlerinde fiziksel özellik belirtir.
+S “Göz hapsine almak” sözüyle aynı anlama en yakın olan hangisidir? | Sürekli izlemek | Görmezden gelmek | Cezalandırmak | Beğenmek | Kıskanmak | !Bir kimseyi gözden ayırmadan izlemektir.
+# so2 | 2 | Deyim, atasözü, söz sanatları
+K Deyim ile atasözü farkı | Deyim bir durumu anlatır, yargı ve öğüt taşımaz; atasözü genel kural ve öğüt verir.
+K Teşbih ve istiare | Teşbihte benzeyen ve benzetilen birlikte; istiarede yalnız biri söylenir.
+K Teşhis ve intak | Teşhis insan dışındakine insan özelliği verme; intak onu konuşturma.
+K Kinaye ve tariz | Kinaye hem gerçek hem mecaz, asıl mecaz; tariz söylenenin tersini kastederek iğneleme.
+K Tevriye | İki gerçek anlamı olan sözcüğün uzak anlamını kastetme.
+K Hüsnütalil | Bir olayın nedenini gerçek dışı, güzel bir nedene bağlama.
+D “Etekleri zil çalmak” çok sevinmek anlamında bir deyimdir.
+D İntak bulunan yerde teşhis de vardır.
+D Tezat, karşıt kavramları bir arada kullanma sanatıdır.
+Y “Damlaya damlaya göl olur.” bir deyimdir. | Genel yargı ve öğüt taşıdığı için atasözüdür.
+Y “Burun kıvırmak” hastalanmak demektir. | Beğenmemek, küçümsemek demektir.
+Y Mübalağa, bilinen bir şeyi bilmez görünmektir. | Bu tecahülüariftir; mübalağa abartmadır.
+S “Bir ah çeksem dağı taşı eritir” dizesindeki söz sanatı hangisidir? | Mübalağa | Tezat | Kinaye | Tevriye | Telmih | !Ahın dağı eritmesi abartmadır.
+S “Rüzgâr, ağaçların kulağına sırlar fısıldıyordu.” cümlesindeki sanat hangisidir? | Teşhis | Tariz | Tevriye | Hüsnütalil | Tezat | !Rüzgâra insan özelliği verilmiştir.
+S “Ayağını yorganına göre uzat.” atasözü neyi öğütler? | Gelire göre harcamayı | Erken yatmayı | Çalışkan olmayı | Dostluğu | Sabretmeyi | !Tutumlu ve ölçülü olmayı anlatır.
+S “Güzel şeyler düşünelim diye / Yemyeşil oluvermiş ağaçlar” dizelerindeki sanat hangisidir? | Hüsnütalil | Teşbih | Tezat | Tariz | Mübalağa | !Doğal olay, güzel bir nedene bağlanmıştır.
+S “Ağzı kulaklarına varmak” deyimiyle anlamca en yakın olan hangisidir? | Etekleri zil çalmak | Küplere binmek | Burnundan solumak | Kılı kırk yarmak | Dil dökmek | !İkisi de çok sevinmeyi anlatır.
+# so3 | 2 | Cümlede anlam
+K Öznel ve nesnel yargı | Nesnel kanıtlanabilir; öznel kişisel beğeni ve görüş içerir.
+K Neden-sonuç ve amaç-sonuç | Nedende eylem gerçekleşmiştir (-dığı için); amaçta henüz hedeflenir (-mek için, diye).
+K Koşul cümlesi | Bir yargının gerçekleşmesi başka duruma bağlıdır: “Çalışırsan başarırsın.”
+K Örtülü anlam | Doğrudan söylenmeyen ama cümleden çıkan anlam: “Bu yıl da kazandı.” → Önceden de kazanmıştı.
+K Doğrudan ve dolaylı anlatım | Doğrudan sözü olduğu gibi; dolaylı sözü değiştirerek aktarma.
+K Üslup ve içerik cümlesi | Üslup nasıl anlatıldığını (dil, anlatım); içerik ne anlatıldığını (konu, tema) bildirir.
+D “Sınavı kazanmak için çok çalıştı.” cümlesi amaç-sonuç bildirir.
+D “Ankara, Türkiye'nin başkentidir.” nesnel bir yargıdır.
+D “O bile geldi.” cümlesinden onun gelmesinin beklenmediği anlaşılır.
+Y “Yağmur yağdığı için maç ertelendi.” amaç-sonuç cümlesidir. | Neden-sonuç cümlesidir; ertelemenin nedeni yağmurdur.
+Y “Yazarın en etkileyici romanı budur.” nesnel bir yargıdır. | “En etkileyici” kişisel beğenidir; özneldir.
+Y “Annem, eve erken gelmemi söyledi.” doğrudan anlatımdır. | Söz değiştirilerek aktarıldığı için dolaylıdır.
+S Hangisinde neden-sonuç ilişkisi vardır? | Hastalandığından okula gelemedi. | Dinlenmek için köye gitti. | Erken kalkarsan yetişirsin. | Seni görmek üzere geldi. | Kitabı okuyup bana verdi. | !Gelememesinin nedeni hastalanmasıdır.
+S Hangisi nesnel bir yargıdır? | Roman 1950'de yayımlanmıştır. | Roman çok sürükleyicidir. | Yazarın dili büyüleyicidir. | Bu, yılın en güzel filmidir. | Şiirleri insanı duygulandırıyor. | !Yayım yılı kanıtlanabilir.
+S “Yalın bir dil, kısa cümleler ve günlük konuşma havası...” ifadesi yazarın hangi yönünü anlatır? | Üslubunu | Konularını | Yaşamını | Ana fikrini | Okur kitlesini | !Dil ve anlatım özellikleri üsluptur.
+S “Toplantıya yalnızca Ayşe geç kaldı.” cümlesinden kesin olarak ne çıkarılır? | Diğerleri geç kalmamıştır. | Ayşe hep geç kalır. | Toplantı ertelenmiştir. | Ayşe özür dilemiştir. | Toplantı uzun sürmüştür. | !“Yalnızca” geç kalanın tek kişi olduğunu bildirir.
+S “Bu kitabı daha önce okumalıydım.” cümlesinde hangi duygu ağır basar? | Hayıflanma | Küçümseme | Beğenmeme | Öneri | Tahmin | !Yapılmamış işe duyulan üzüntü hayıflanmadır.
+# so4 | 2 | Anlatımın oluşması
+K Dört anlatım biçimi | Öyküleme (olay), betimleme (resim çizme), açıklama (bilgi verme), tartışma (düşünceyi değiştirme).
+K Düşünceyi geliştirme yolları | Tanımlama, örneklendirme, karşılaştırma, tanık gösterme, benzetme, sayısal verilerden yararlanma.
+K Tanık gösterme | Düşünceyi desteklemek için uzman bir kişinin sözünü aktarma.
+K Akıcılık ve duruluk | Akıcılık kolay okunma; duruluk gereksiz sözcük bulunmaması.
+K Yapısal anlatım bozuklukları | Özne-yüklem uyumsuzluğu, öge eksikliği, tamlama ve ek yanlışları.
+K Anlamsal anlatım bozuklukları | Gereksiz sözcük, çelişen sözcükler, yanlış yerde ya da yanlış anlamda sözcük kullanımı.
+D Öyküleyici anlatımda olay ve zaman akışı vardır.
+D “Yaklaşık tam beş yıl” sözünde çelişen sözcükler kullanılmıştır.
+D “Karşılıklı mektuplaştılar.” cümlesinde gereksiz sözcük vardır.
+Y Tartışmacı anlatımın amacı yalnızca bilgi vermektir. | Amacı okurun düşüncesini değiştirmektir; bilgi vermek açıklamanın amacıdır.
+Y “Herkes geldi ama toplantıya katılmadı.” cümlesinde bozukluk yoktur. | İkinci yargının öznesi eksiktir: “ama hiç kimse toplantıya katılmadı”.
+Y Betimlemede ağır basan öge olay akışıdır. | Betimleme görüntü çizer; olay akışı öykülemede ağır basar.
+S “Ona çok güvenir ve severdi.” cümlesindeki anlatım bozukluğunun nedeni nedir? | Nesne eksikliği | Gereksiz sözcük | Çelişen sözcükler | Yanlış yerde sözcük | Özne eksikliği | !“Severdi” için “onu” gerekir: “Ona güvenir, onu severdi.”
+S Hangisinde gereksiz sözcük kullanılmıştır? | Geriye iade edilen kitaplar burada. | Kitapları dün geri verdi. | Kardeşi okulu bitirdi. | Yarın yola çıkıyoruz. | Bu konuyu sonra konuşalım. | !“İade” zaten geri vermedir.
+S “Edebiyat nedir? Duygu ve düşüncelerin dille güzel ve etkili anlatılmasıdır.” sözünde hangi yol kullanılmıştır? | Tanımlama | Tanık gösterme | Karşılaştırma | Benzetme | Örneklendirme | !“Nedir” sorusuna verilen yanıt tanımdır.
+S “Gıcırdayan kapıdan sarı ışıklı, dar tavanlı, küf kokan bir odaya giriliyordu.” cümlesinde hangi anlatım biçimi ağır basar? | Betimleme | Tartışma | Açıklama | Tanıtma | Kanıtlama | !Duyulara seslenen ayrıntılarla görüntü çizilmiştir.
+S “Bu ilaç hastalığın iyileşmesine neden oldu.” cümlesindeki bozukluk nedir? | Sözcüğün yanlış anlamda kullanılması | Özne eksikliği | Tamlama yanlışı | Nesne eksikliği | Mantık sıralaması | !“Neden olmak” olumsuz durumda kullanılır; “iyileşmesini sağladı” olmalıdır.
+# so5 | 2 | Paragrafta anlam
+K Konu ve ana düşünce | Konu: ne anlatılıyor? Ana düşünce: niçin anlatılıyor, ne demek isteniyor?
+K Yardımcı düşünce sorusu | “Değinilmemiştir / çıkarılamaz” sorularında seçenekleri tek tek metinde ara.
+K Giriş cümlesinin özelliği | Kendinden öncesine bağlanmaz: “bu, çünkü, oysa, ayrıca” gibi sözlerle başlamaz.
+K Akışı bozan cümle | Konunun başka yönüne geçen cümledir. Çıkarınca metin daha iyi bağlanır.
+K Paragraf ikiye bölünürse | İkinci paragraf, konunun başka bir yönünün başladığı cümleden başlar.
+K Paragraf sorusunda ilk adım | Önce soru kökünü oku; olumsuz köke dikkat et, sonra metni oku.
+D Ana düşünce, paragrafın başında, ortasında ya da sonunda olabilir.
+D Yanıtı kendi bilgimize göre değil, metne göre veririz.
+D “Oysa” bağlacı, kendinden önceki yargıyla karşıtlık kurar.
+Y Başlık, yalnızca bir ayrıntıyı yansıtmalıdır. | Metnin konusunu ve ana düşüncesini bütünüyle yansıtmalıdır.
+Y “Kesin olarak çıkarılabilir” sorusunda olası yorumlar da doğru sayılır. | Yalnızca metnin desteklediği yargı seçilir.
+Y Giriş cümlesi “Bu nedenle” diye başlayabilir. | Bu söz önceki bir yargıya bağlanır; giriş cümlesi olamaz.
+S “İyi bir okur, kitabı bitirince değişen kişidir. Sayfaları tüketmek değil, onlarla düşünmek önemlidir.” Bu parçanın ana düşüncesi nedir? | Okumanın değeri düşündürmesindedir. | Çok kitap okumak gerekir. | Kitaplar pahalıdır. | Hızlı okumak yararlıdır. | Her kitap herkese uygundur. | !Tüketmek değil düşünmek ve değişmek vurgulanmıştır.
+S (I) Arılar bitkilerin tozlaşmasını sağlar. (II) Tozlaşma olmadan birçok meyve oluşmaz. (III) Bal, kahvaltıların vazgeçilmezidir. (IV) Bu yüzden arıların azalması tarımı etkiler. (V) Üreticiler de arıları korumaya çalışır. Akışı bozan cümle hangisidir? | III | I | II | IV | V | !Konu tozlaşma ve tarımdır; III balın tüketimine geçer.
+S “Kent büyüdükçe ağaçlar azaldı, betonlar çoğaldı. Yazlar daha bunaltıcı geçiyor; ----.” Boşluğa hangisi gelmelidir? | çünkü gölge veren, havayı serinleten yeşil alanlar kalmadı | çünkü kentte çok sinema var | oysa kışlar yağmurlu geçiyordu | ayrıca ulaşım ucuzladı | bu yüzden ağaçlar çoğaldı | !Bunaltıcı yazların nedeni ağaçların azalmasıyla açıklanır.
+S “Eleştirmen yargıç değildir. Yapıtı okura açan, gözden kaçanı gösteren bir yol arkadaşıdır.” Yazara göre eleştirmenin işi nedir? | Yapıtın anlaşılmasına yardım etmek | Yapıtı cezalandırmak | Yazarı ünlü yapmak | Satışı artırmak | Yazım yanlışlarını düzeltmek | !“Okura açan” ve “yol arkadaşı” sözleri bunu gösterir.
+S “Çocukken oynadığımız sokak bugün bir otopark. Ne ip atlayan var ne top peşinde koşan.” Bu sözleri söyleyenin duygusu hangisidir? | Özlem | Öfke | Umut | Kıskançlık | Şaşkınlık | !Geçmişte kalan sokağa özlem sezilir.
+# so6 | 2 | Sözel mantık
+K İlk adım | Kişi, gün, yer gibi ögeleri belirle; bir tablo ya da sıra çiz.
+K Kesin ve koşullu bilgi | Önce kesin bilgiyi yerleştir (“Ali 3. sırada”), sonra bağlantılı olanları.
+K “Kesinlikle doğru” sorusu | Bütün olası yerleşimlerde doğru olmalıdır.
+K “Olabilir” sorusu | Tek bir uygun yerleşimde doğru olması yeter.
+K “Hemen önce” ile “önce” farkı | Hemen önce bitişiktir; yalnızca önce ise arada başkaları olabilir.
+K Birden çok olasılık varsa | Her durum için ayrı tablo çiz, kurala uymayanı ele.
+D Tabloda “olamaz” bilgisini de işaretlemek çözümü hızlandırır.
+D Bir seçeneği çürütmek için kurallara uyan tek bir karşı örnek yeterlidir.
+D “A, B'den önce; B, C'den önce” ise A, C'den öncedir.
+Y “Bazı öğretmenler ressamdır.” cümlesinden bütün ressamların öğretmen olduğu çıkar. | Böyle bir sonuç çıkmaz; yalnızca en az bir kişi ikisidir.
+Y “Yağmur yağarsa yer ıslanır.” doğruysa, yer ıslaksa kesin yağmur yağmıştır. | Yer başka nedenle de ıslanmış olabilir.
+Y Soruda verilmeyen bilgi, günlük yaşama bakılarak tamamlanabilir. | Yalnızca verilen kurallar kullanılır.
+S Ali, Banu, Can ve Derya sıraya giriyor. Can 1. sırada, Derya Ali'nin hemen arkasında, Banu sonda. Ali kaçıncı sıradadır? | 2 | 1 | 3 | 4 | Belirlenemez | !Sıra Can, Ali, Derya, Banu olur.
+S Beş arkadaş pazartesiden cumaya birer gün nöbet tutuyor. Ece çarşamba; Filiz Ece'den önce; Gül Filiz'den hemen sonra. Filiz hangi gün tutar? | Pazartesi | Salı | Çarşamba | Perşembe | Cuma | !Filiz salı olsa Gül çarşambaya gelirdi, orası doludur.
+S “Bütün kediler hayvandır. Pamuk bir kedidir.” Kesin olarak ne söylenir? | Pamuk bir hayvandır. | Bütün hayvanlar kedidir. | Pamuk beyazdır. | Her hayvan Pamuk'tur. | Kediler evde yaşar. | !Geçerli tek sonuç budur.
+S K, L, M, N kısadan uzuna sıralanacak. L, K'den uzun; M, L'den uzun; N, K'den kısa. En uzun kimdir? | M | K | L | N | Belirlenemez | !Sıra N < K < L < M olur.
+S Üç kutudan yalnız birinde ödül var. 1: “Ödül bende.” 2: “Ödül bende değil.” 3: “Ödül 1'de değil.” Yalnız bir yazı doğruysa ödül hangisindedir? | 2 | 1 | 3 | Hiçbirinde | Belirlenemez | !Ödül 2'deyse yalnız 3. yazı doğrudur. 1'deyse iki, 3'teyse iki yazı doğru olur.
+# sa1 | 1 | Sayılar ve basamaklar
+K Rakam ve sayı kümeleri | Rakamlar 0-9. Doğal sayılar 0, 1, 2...; sayma sayıları 1'den başlar.
+K Basamak değeri | Rakam × basamağın değeri. 482'de 8'in basamak değeri 80'dir.
+K İki basamaklı AB sayısı | 10A + B. AB + BA = 11(A + B), AB − BA = 9(A − B).
+K Tek ve çift kuralları | T + T = Ç, T + Ç = T, T × T = T; çarpanlardan biri çiftse çarpım çifttir.
+K Ardışık sayı toplamı | Terim sayısı = (son − ilk)/artış + 1. Toplam = terim sayısı × (ilk + son)/2.
+K Asal sayı | 1 ve kendisinden başka pozitif böleni olmayan, 1'den büyük sayı. En küçüğü 2'dir.
+D 2, çift olan tek asal sayıdır.
+D 1'den 20'ye kadar olan sayıların toplamı 210'dur.
+D İki tek sayının toplamı her zaman çifttir.
+Y 1 asal sayıdır. | Asal sayılar 1'den büyüktür; 1 asal değildir.
+Y Sıfır tek sayıdır. | Sıfır çifttir.
+Y −8, −5'ten büyüktür. | Sayı doğrusunda daha solda olduğu için küçüktür.
+S AB iki basamaklı sayısı, rakamları toplamının 4 katıdır. B, A'dan 3 büyükse AB kaçtır? | 36 | 25 | 47 | 14 | 63 | !10A + B = 4A + 4B → B = 2A; B = A + 3 → A = 3, B = 6.
+S Rakamları farklı üç basamaklı en küçük tek sayı kaçtır? | 103 | 101 | 111 | 123 | 105 | !101'de rakam tekrarı vardır, sonraki uygun sayı 103'tür.
+S Ardışık üç çift sayının toplamı 72 ise en büyüğü kaçtır? | 26 | 24 | 22 | 28 | 30 | !Ortanca 72 ÷ 3 = 24, en büyük 26.
+S 12 − 3 × (5 − 7) işleminin sonucu kaçtır? | 18 | 6 | −18 | 30 | −6 | !Parantez −2; 3 × (−2) = −6; 12 + 6 = 18.
+S a ve b pozitif tam sayı, a × b = 24 ise a + b en az kaçtır? | 10 | 11 | 14 | 25 | 9 | !Birbirine en yakın çarpanlar 4 ve 6'dır.
+# sa2 | 1 | Bölünebilme, EBOB-EKOK
+K 3 ve 9 ile bölünebilme | Rakamları toplamı 3'ün (9'un) katı olmalı.
+K 4 ve 8 ile bölünebilme | Son iki basamak 4'ün, son üç basamak 8'in katı olmalı.
+K 11 ile bölünebilme | Rakamlar sağdan +, − diye işaretlenip toplanır; sonuç 11'in katı olmalı.
+K EBOB ne zaman kullanılır? | Bütünü eş ve en büyük parçalara ayırırken: çuval, bidon, ağaç aralığı.
+K EKOK ne zaman kullanılır? | Parçadan bütüne giderken ya da birlikte tekrar ederken: ziller, nöbetler.
+K EBOB × EKOK | İki pozitif sayının çarpımına eşittir.
+D 6 ile bölünen sayı hem 2 hem 3 ile bölünür.
+D Aralarında asal iki sayının EBOB'u 1'dir.
+D 7.236 sayısı 9 ile tam bölünür.
+Y Son rakamı 3 olan her sayı 3 ile bölünür. | Rakamlar toplamına bakılır; 13 bölünmez.
+Y 12 ile 18'in EKOK'u 216'dır. | EKOK 36'dır; 216 sayıların çarpımıdır.
+Y Aralarında asal sayıların ikisi de asal olmalıdır. | 8 ve 9 asal değildir ama aralarında asaldır.
+S 24 ve 36'nın EBOB'u kaçtır? | 12 | 6 | 72 | 4 | 24 | !24 = 2³·3, 36 = 2²·3² → 2²·3 = 12.
+S İki zil 12 ve 18 dakikada bir çalıyor. 09.00'da birlikte çalarlarsa ilk ne zaman yine birlikte çalarlar? | 09.36 | 09.30 | 10.12 | 09.54 | 09.18 | !EKOK(12, 18) = 36 dakika.
+S 5A2 üç basamaklı sayısı 3 ile bölünebiliyorsa A kaç farklı değer alır? | 3 | 4 | 2 | 1 | 5 | !7 + A üçün katı: A = 2, 5, 8.
+S 48 kg pirinç ve 60 kg bulgur karıştırılmadan eşit büyüklükte torbalara konacak. En az kaç torba gerekir? | 9 | 12 | 10 | 8 | 18 | !EBOB = 12 kg; 48/12 + 60/12 = 4 + 5 = 9.
+S Bir sayı 5 ve 6'ya bölününce 2 kalanını veriyor. 2'den büyük en küçük sayı kaçtır? | 32 | 30 | 62 | 28 | 17 | !EKOK(5, 6) + 2 = 32.
+# sa3 | 1 | Kesirler, üslü ve köklü sayılar
+K Kesirlerde bölme | Birinci kesir aynen, ikinci ters çevrilip çarpılır.
+K Üslü sayılarda çarpma ve bölme | Tabanlar aynıysa çarpmada üsler toplanır, bölmede çıkarılır.
+K Üssün üssü ve negatif üs | (aᵐ)ⁿ = aᵐⁿ, a⁻ⁿ = 1/aⁿ, a⁰ = 1 (a ≠ 0).
+K Kökten çıkarma | √(a²b) = a√b (a ≥ 0). √72 = 6√2.
+K Paydayı rasyonel yapma | a/√b için pay ve payda √b ile çarpılır.
+K Devirli ondalık | 0,333... = 3/9 = 1/3.
+D 2³ × 2⁴ = 2⁷
+D √50 = 5√2
+D 3/4, 0,75'e eşittir.
+Y √9 + √16 = √25 | 3 + 4 = 7'dir; √25 = 5'tir.
+Y (−2)⁴ = −16 | Çift kuvvet pozitiftir: 16.
+Y Paydalar farklıyken paylar toplanır, paydalar toplanır. | Önce paydalar eşitlenir, sonra yalnız paylar toplanır.
+S 1/2 + 1/3 ÷ 2/3 işleminin sonucu kaçtır? | 1 | 5/4 | 5/6 | 2/3 | 3/2 | !Önce bölme: 1/3 × 3/2 = 1/2; 1/2 + 1/2 = 1.
+S √12 + √27 − √3 ifadesi neye eşittir? | 4√3 | 5√3 | 6 | 3√3 | 2√3 | !2√3 + 3√3 − √3 = 4√3.
+S 3ˣ = 81 ise 2ˣ kaçtır? | 16 | 8 | 32 | 4 | 12 | !81 = 3⁴, x = 4, 2⁴ = 16.
+S Hangi kesir en büyüktür? | 7/8 | 3/4 | 5/6 | 2/3 | 4/5 | !Bütüne en az eksiği kalan 7/8'dir (1/8).
+S (2⁵ × 4²) ÷ 8² işleminin sonucu kaçtır? | 8 | 4 | 16 | 2 | 32 | !2⁵ × 2⁴ ÷ 2⁶ = 2³ = 8.
+# sa4 | 1 | Oran-orantı ve denklemler
+K Doğru orantı | Biri artarken öteki aynı oranda artar: a/b = k. Çapraz çarpılır.
+K Ters orantı | Biri artarken öteki azalır: a × b = k. Düz çarpılır.
+K Aritmetik ortalama | Toplam ÷ sayı adedi.
+K Birinci dereceden denklem | Bilinmeyen bir yana, sayılar öbür yana; geçen terim işaret değiştirir.
+K İki bilinmeyenli denklem | Yok etme: Bir bilinmeyenin katsayılarını eşitle, topla ya da çıkar.
+K Eşitsizlikte dikkat | Negatif sayıyla çarpar ya da bölerken yön değişir.
+D a/b = 3/4 ise a = 3k, b = 4k yazılabilir.
+D İşçi sayısı ile işin bitme süresi ters orantılıdır.
+D 2x + 6 = 0 denkleminin çözümü −3'tür.
+Y Hız ile aynı yolu alma süresi doğru orantılıdır. | Ters orantılıdır; hız artınca süre kısalır.
+Y −2x < 8 ise x < −4 olur. | −2'ye bölünce yön değişir: x > −4.
+Y İki sayının oranı 2/3 ise sayılar kesin 2 ve 3'tür. | 4 ve 6 gibi katları da olabilir.
+S x/3 = y/5 ve x + y = 40 ise y kaçtır? | 25 | 15 | 20 | 24 | 30 | !3k + 5k = 40, k = 5, y = 25.
+S 6 işçi bir işi 10 günde bitirirse aynı işi 4 işçi kaç günde bitirir? | 15 | 12 | 8 | 20 | 7 | !Ters orantı: 6 × 10 = 4 × x.
+S 3x − 5 = x + 9 ise x kaçtır? | 7 | 2 | 14 | 4 | 5 | !2x = 14.
+S x + y = 12 ve x − y = 4 ise x × y kaçtır? | 32 | 48 | 35 | 27 | 16 | !x = 8, y = 4.
+S 5 sayının ortalaması 14'tür. 20 eklenince yeni ortalama kaçtır? | 15 | 17 | 16 | 14 | 18 | !(70 + 20) ÷ 6 = 15.
+# sa5 | 1 | Problemler
+K Yaş problemleri | İki kişinin yaş farkı hiç değişmez.
+K İşçi problemi | a günde bitiren bir günde işin 1/a'sını yapar. Birlikte: 1/a + 1/b.
+K Yol-hız-zaman | Yol = hız × zaman. Karşılıklı harekette hızlar toplanır, aynı yönde çıkarılır.
+K Yüzde | A'nın %x'i = A × x/100. %20 zam: × 1,20; %20 indirim: × 0,80.
+K Karışım | Yüzde = madde ÷ toplam karışım × 100.
+K Kâr-zarar | Satış = alış + kâr. Yüzde kâr, alış fiyatı üzerinden hesaplanır.
+D %20 zam ardından %20 indirim, fiyatı başlangıcın altına düşürür.
+D 90 km/sa hızla giden araç 2 saatte 180 km alır.
+D İki kişinin yaşları toplamı her yıl 2 artar.
+Y İşi 3 ve 6 günde bitiren iki kişi, birlikte 4,5 günde bitirir. | 1/3 + 1/6 = 1/2; birlikte 2 günde bitirirler.
+Y %10 ve ardından %10 zam, toplam %20 zamdır. | 1,1 × 1,1 = 1,21; toplam %21 zamdır.
+Y Gidişte 60, dönüşte 40 km/sa hızla aynı yolu alan aracın ortalama hızı 50'dir. | 2·60·40 / 100 = 48 km/sa'tir.
+S Bir baba 40, oğlu 10 yaşında. Kaç yıl sonra babanın yaşı oğlunun 3 katı olur? | 5 | 10 | 4 | 6 | 8 | !40 + x = 3(10 + x) → x = 5.
+S 200 TL'lik ürüne %25 zam, sonra %10 indirim yapılırsa fiyat kaç TL olur? | 225 | 230 | 215 | 250 | 235 | !200 × 1,25 = 250; 250 × 0,9 = 225.
+S Aralarında 300 km olan iki araç 70 ve 80 km/sa hızla birbirine doğru gelirse kaç saatte karşılaşır? | 2 | 3 | 2,5 | 1,5 | 4 | !300 ÷ 150 = 2.
+S 30 kişilik sınıfta kızlar erkeklerin 2 katıdır. Kaç kız vardır? | 20 | 10 | 15 | 18 | 24 | !3 pay = 30; kızlar 2 pay = 20.
+S %20 tuzlu 40 gram suya 10 gram saf su eklenirse tuz oranı yüzde kaç olur? | 16 | 10 | 15 | 18 | 25 | !Tuz 8 gram, toplam 50 gram; 8/50 = %16.
+# sa6 | 1 | Grafik ve tablo yorumlama
+K Daire grafiğinde açı | Bütün 360°. Açı = parça/bütün × 360. %25 = 90°.
+K Çizgi grafiği ne için uygun? | Zaman içindeki değişimi göstermek için.
+K Sütun grafiği ne için uygun? | Farklı grupların miktarını karşılaştırmak için.
+K Yüzde değişim | (yeni − eski) ÷ eski × 100.
+K Grafikte önce neye bakılır? | Başlık, eksenlerin adı, birim ve başlangıç değeri.
+K Oran ile miktar farkı | Yüzdeler farklı bütünlere aitse miktar karşılaştırması yapılamaz.
+D Daire grafiğinde %10'luk dilim 36 derecedir.
+D Çizgi grafiğinde en dik yükseliş, en hızlı artışı gösterir.
+D Satış 50'den 75'e çıkarsa artış %50'dir.
+Y Satış 100'den 80'e, sonra 100'e çıkarsa iki yüzde değişim de eşittir. | Düşüş %20, artış 20/80 = %25'tir.
+Y A'nın %40'ı, B'nin %30'undan her zaman büyüktür. | A ve B'nin büyüklüğüne bağlıdır.
+Y Daire grafiği tek başına verilirse kesin miktarlar bilinir. | Yalnızca oranlar bilinir; bütünün miktarı da gerekir.
+S Daire grafiğinde 72° ile gösterilen grup, 200 kişinin kaçıdır? | 40 | 72 | 36 | 50 | 20 | !72/360 = 1/5; 200 ÷ 5 = 40.
+S Ocak 40, şubat 60, mart 50 satış yapılmıştır. Aylık ortalama satış kaçtır? | 50 | 45 | 55 | 60 | 48 | !150 ÷ 3 = 50.
+S Bir mağazada satışlar pazartesi 20, salı 25, çarşamba 15, perşembe 30'dur. Bir önceki güne göre en büyük artış hangi gündür? | Perşembe | Salı | Çarşamba | Pazartesi | Hiçbiri | !Perşembe 15 artmış, salı 5 artmıştır.
+S A sınıfında 25 kişinin %40'ı, B sınıfında 30 kişinin %50'si gözlüklü. Toplam gözlüklü sayısı kaçtır? | 25 | 45 | 20 | 27 | 15 | !10 + 15 = 25.
+S Nüfusu 2024'te 8.000, 2025'te 9.200 olan ilçenin artış oranı yüzde kaçtır? | 15 | 12 | 13 | 20 | 10 | !1.200 ÷ 8.000 = 0,15.
+# sa7 | 1 | Sayısal mantık
+K Örüntüde ilk bakılacak | Ardışık farklar; sonra oranlar, sonra farkların farkı.
+K İşlem tanımlı sorular | a ★ b kuralını olduğu gibi uygula; parantezi önce yap.
+K Kare ve küp sayılar | 1, 4, 9, 16, 25, 36... ve 1, 8, 27, 64, 125...
+K Şifre ve tablo soruları | Önce tek olasılığı kalan kutuyu bul, sonra yayıl.
+K Terazi soruları | Eşitliği denklem gibi yaz; aynı şeyi iki taraftan çıkarabilirsin.
+K Fibonacci dizisi | Her terim önceki ikisinin toplamı: 1, 1, 2, 3, 5, 8, 13...
+D 2, 6, 18, 54 dizisinde sonraki terim 162'dir.
+D Sihirli karede her satır, sütun ve köşegenin toplamı eşittir.
+D 1, 4, 9, 16 dizisinin sonraki terimi 25'tir.
+Y 3, 5, 9, 17 dizisinde sonraki terim 25'tir. | Farklar 2, 4, 8; sonraki 16 → 33.
+Y a ★ b = 2a + b ise 3 ★ 4 ile 4 ★ 3 eşittir. | 10 ve 11'dir; işlem değişmeli değildir.
+Y Bir örüntüde ilk iki terim kuralı kesin belirler. | 2, 4 → 6 da olabilir 8 de; daha çok terim gerekir.
+S 5, 8, 14, 23, 35, ? dizisinde soru işareti yerine ne gelir? | 50 | 47 | 49 | 52 | 45 | !Farklar 3, 6, 9, 12, 15 → 35 + 15 = 50.
+S a ★ b = a² − b ise 5 ★ (3 ★ 2) kaçtır? | 18 | 20 | 16 | 32 | 23 | !3 ★ 2 = 7; 25 − 7 = 18.
+S 1'den 9'a kadar rakamlarla kurulan 3×3 sihirli karede her satırın toplamı kaçtır? | 15 | 12 | 18 | 45 | 9 | !Toplam 45, üç satır: 45 ÷ 3 = 15.
+S 2 elma = 3 armut, 1 armut = 4 erik ise 4 elma kaç erik eder? | 24 | 12 | 16 | 20 | 48 | !4 elma = 6 armut = 24 erik.
+S Bir hücre her dakika ikiye bölünür. Kap 20. dakikada dolarsa yarısı kaçıncı dakikada dolar? | 19 | 10 | 15 | 18 | 5 | !Bir önceki dakika bir sonrakinin yarısıdır.
+`;
 const START='2026-12-24',LAST='2027-05-07',EXAM='2027-05-08';
 const $=i=>document.getElementById(i);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
@@ -418,6 +1217,48 @@ const hab=(d,i)=>!!doc('d-'+d).h?.[i];
 const missed=()=>{const t=today();return A.filter(o=>o.s.h&&!o.x.done&&o.e<t)};
 const cfg=()=>({a:67,b:95,...doc('y')});
 
+/* Konu çalışma: kayıt q-<konu> belgesinde, tür başına { sıra: 1 bildi, 0 bilemedi } */
+const TP=[];
+for(const l of BANKA.trim().split('\n')){
+ const p=l.slice(2).split(' | ').map(x=>x.trim());
+ if(l[0]==='#'){TP.push({id:p[0],k:+p[1],n:p[2],K:[],D:[],S:[]});continue}
+ const t=TP.at(-1);
+ if(l[0]==='K')t.K.push({q:p[0],a:p[1]});
+ else if(l[0]==='S')t.S.push({q:p[0],o:p.slice(1,6),e:p[6].slice(1)});
+ else t.D.push({q:p[0],ok:l[0]==='D',e:p[1]||''});
+}
+const TB=Object.fromEntries(TP.map(t=>[t.id,t])),TN=Object.fromEntries(TP.map(t=>[t.n,t.id]));
+const SET=[[/^Maarif Modeli/,'eb11'],[/^Cümlede anlam \+/,'so3 so4'],[/^Sözcük, deyim/,'so1 so2'],[/^Grafik ve tablo/,'sa6'],[/^Sayılar, böl/,'sa1 sa2 sa3'],[/mantık setleri/,'sa7 so6'],[/^Paragraf \+/,'so5 so6'],[/: Osmanlı, /,'ta3 ta4'],[/: Atatürk ilkeleri, /,'ta5 ta6'],[/: iklim, /,'co3 co5 co6 co7'],[/: konum, /,'co1 co2 co4'],[/^Tarih ve coğrafya/,TP.filter(t=>t.k===4||t.k===5).map(t=>t.id).join(' ')]];
+const kv=(t,y,i)=>doc('q-'+t)[y]?.[i];
+const TY=['K','D','S'],knows=(t,ys=TY)=>ys.reduce((n,y)=>n+TB[t][y].filter((_,i)=>kv(t,y,i)===1).length,0);
+const weak=()=>TP.flatMap(t=>['D','S'].flatMap(y=>t[y].map((_,i)=>[t.id,y,i]))).filter(([t,y,i])=>kv(t,y,i)===0);
+// Oturumun konuları. Tekrar günlerinde o haftanın ya da bilemediklerinin konuları gelir.
+function topics(s){
+ if(s.k===6||s.k===8)return[];
+ const n=s.t.replace(/ \(40 soru.*$/,''),r=SET.find(x=>x[0].test(n));
+ if(TN[n])return[TN[n]];
+ if(r)return r[1].split(' ');
+ if(n.includes('bu haftanın')){const L=[...new Set(SES.filter(o=>o.k<6&&weekOf(o.d)===weekOf(s.d)).flatMap(topics))].filter(t=>!n.includes('EB')||TB[t].k===0);if(L.length)return L}
+ if(s.k<6&&!n.includes('yanlış'))return TP.filter(t=>t.k===s.k).map(t=>t.id);
+ const ok=t=>s.k===7||TB[t].k===s.k,w=[...new Set(weak().map(x=>x[0]))].filter(ok);
+ return w.length?w:[...new Set(SES.filter(o=>o.kind==='Konu'&&o.d<=s.d).map(o=>TN[o.t]))].filter(ok);
+}
+const mix=L=>L.map(x=>[Math.random(),x]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);
+// Bilinmeyenler önce, konular arasında eşit dağılsın
+const pick=(ts,y,n)=>mix(ts.flatMap(t=>mix(TB[t][y].map((_,i)=>[t,y,i])).sort((a,b)=>(kv(...a)===1)-(kv(...b)===1)).map((x,r)=>({x,r:r+(kv(...x)===1?99:0)})))).sort((a,b)=>a.r-b.r).slice(0,n).map(o=>o.x);
+const cnt=(ts,y)=>Math.min(ts.length>1?(y==='S'?10:12):99,ts.reduce((n,t)=>n+TB[t][y].length,0));
+const TYN={K:'Bilgi kartları',D:'Doğru / yanlış',S:'Mini deneme'};
+const pk=(ts,id,nm='')=>`<div class="pk">${TY.map(y=>`<button id="k${y}-${id}" data-a="quiz" data-v="${y}|${ts.join(' ')}|${esc(nm)}">${TYN[y]}<small>${ts.length>1?cnt(ts,y)+(y==='K'?' kart':' soru'):knows(ts[0],[y])+' / '+TB[ts[0]][y].length}</small></button>`).join('')}</div>`;
+// Q: {m tür, n ad, L [konu, tür, sıra, şık düzeni], i, A yanıtlar, f çevrildi, end, from}
+let Q=mem.get('ags-soru');if(Q&&!Q.L?.every(x=>TB[x[0]]?.[x[1]]?.[x[2]]))Q=null;
+const saveQ=()=>mem.set('ags-soru',Q);
+const mark1=([t,y,i],v)=>put('q-'+t,{[y]:{[i]:v}},1500);
+const right=j=>{const[t,y,i]=Q.L[j],a=Q.A[j],x=TB[t][y][i];return a==null?null:y==='S'?a===0:a===x.ok};
+function begin(m,n,L){
+ if(!L.length)return;
+ Q={m,n,L:L.map(x=>x[1]==='S'?[...x.slice(0,3),mix([0,1,2,3,4])]:x.slice(0,3)),i:0,A:[],from:tab==='soru'?Q?.from:tab};saveQ();$('ts').hidden=true;go('soru');
+}
+
 /* Ekran */
 let tab='bugun',sel=clamp(today()),wk=weekOf(sel),pv='hafta',openE=0,yf={s:'',q:'',o:'acik'},editM='';
 let draft=mem.get('ags-draft')||{},T=mem.get('ags-timer'),dur=mem.get('ags-dur')||0,dl=null,NT={min:10,...mem.get('ags-notif')},pt;
@@ -441,12 +1282,43 @@ function card({s,x,e}){
  <label for="n-${s.id}">Not<textarea id="n-${s.id}" data-n="${s.id}" rows="2" placeholder="Kaynak, sayfa, takıldığın yer">${esc(x.note)}</textarea></label>
  <div class="acts">${s.h&&!x.done?`<button class="sub" id="go-${s.id}" data-a="start" data-v="${s.id}">Süreyi başlat</button><select id="du-${s.id}" data-du aria-label="Süre">${[0,50,25].map(m=>`<option value="${m}" ${m===dur?'selected':''}>${m?m+' dk':s.h+' saat'}</option>`).join('')}</select>`:''}
  ${s.no?`<button class="btn" id="ex-${s.id}" data-a="exam" data-v="${s.no}">Sonucu gir</button>`:''}</div>
+ ${(ts=>ts.length?`<div><p style="margin-bottom:6px">${ts.length>1?`Bu oturumun ${ts.length} konusundan karışık çalış`:'Bu konuyu pekiştir'}</p>${pk(ts,s.id,ts.length>1?s.t.replace(/ \(40 soru.*$/,''):'')}</div>`:'')(topics(s))}
  ${x.done?'':`<details><summary>Başka güne taşı</summary><div class="mv"><input type="date" id="mv-${s.id}" aria-label="Yeni gün" min="${START}" max="${LAST}" value="${e}"><button class="btn" id="mb-${s.id}" data-a="move" data-v="${s.id}">Taşı</button>${mv?`<button class="btn" id="mr-${s.id}" data-a="back" data-v="${s.id}">Eski gününe al</button>`:''}</div></details>`}
  </article>`;
 }
 const habits=d=>`<div class="hab">${HAB.map((h,i)=>`<button id="h-${d}-${i}" data-a="hab" data-v="${d}|${i}" aria-pressed="${hab(d,i)}"><span class="o"></span>${h}</button>`).join('')}</div>`;
 
+const seg2=()=>`<div class="seg">${[['calis','Konular'],['yanlislar','Yanlış defteri']].map(([v,l])=>`<button id="sg-${v}" data-a="tab" data-v="${v}" aria-pressed="${tab===v}">${l}</button>`).join('')}</div>`;
+let openK='';
+
 const VIEW={
+ calis(){
+  const w=weak().length,tot=TP.reduce((n,t)=>n+t.K.length+t.D.length+t.S.length,0),kn=TP.reduce((n,t)=>n+knows(t.id),0);
+  return`<div class="bar"><h2>Konu çalış</h2>${seg2()}<p>${kn?`${tot} kart ve sorunun ${kn} tanesini öğrendin.`:`${TP.length} konuda ${tot} kart ve soru var.`}</p></div>
+  <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px"><button class="pri" id="kx" data-a="mixed">Karışık mini deneme, 20 soru</button>${w?`<button class="btn" id="kw" data-a="weak">Bilemediklerimi çöz (${w})</button>`:''}${Q&&!Q.end?`<button class="btn" id="kr" data-a="tab" data-v="soru">Yarım kalana dön</button>`:''}</div>
+  <div class="two" style="gap:26px 20px">${[0,1,2,3,4,5].map(k=>`<section class="kl" ${st(k)}><div>${chip(k)}</div>${k===3?'<p class="mut" style="font-size:15px">Kanunlar değişebilir. Sınavdan önce mevzuat.gov.tr’deki güncel metne bak.</p>':''}${TP.filter(t=>t.k===k).map(t=>`<details data-k="${t.id}" ${openK===t.id?'open':''}><summary id="ks-${t.id}"><span>${esc(t.n)}</span><small>${knows(t.id)} / ${t.K.length+t.D.length+t.S.length}</small></summary>${pk([t.id],t.id)}</details>`).join('')}</section>`).join('')}</div>`;
+ },
+ soru(){
+  const n=Q.L.length,ttl=Q.n||TB[Q.L[0][0]].n;
+  if(Q.end){
+   const R=Q.L.map((_,j)=>right(j)),d=R.filter(x=>x===true).length,y=R.filter(x=>x===false).length,b=n-d-y;
+   const li=j=>{const[t,ty,i]=Q.L[j],x=TB[t][ty][i],a=Q.A[j];return`<div class="li" ${st(TB[t].k)}><div>${chip(TB[t].k)}<b style="margin-top:6px">${esc(x.q)}</b>${ty==='S'?`${a&&a>0?`<p>Senin yanıtın: ${esc(x.o[a])}</p>`:a==null?'<p>Boş bıraktın.</p>':''}<p><strong>Doğru yanıt: ${esc(x.o[0])}</strong></p>`:`<p><strong>Bu ifade ${x.ok?'doğru':'yanlış'}.</strong></p>`}${x.e?`<p class="mut">${esc(x.e)}</p>`:''}</div></div>`},idx=v=>R.map((x,j)=>[x,j]).filter(x=>v?x[0]===true:x[0]!==true).map(x=>x[1]);
+   return`<div class="qz"><div class="bar" style="margin:0"><h2>${Q.m==='K'?'Kartlar bitti':Q.m==='S'?'Mini deneme sonucu':'Sonuç'}</h2><p>${esc(ttl)}</p></div>
+   ${Q.m==='K'?`<p>${n} kartın hepsini bildin${Q.re?`; ${Q.re} kez tekrar istedin`:''}.</p>`:`<div class="fig" style="grid-template-columns:repeat(3,minmax(0,1fr))"><div><b>${d}</b><span>doğru</span></div><div><b>${y}</b><span>yanlış</span></div><div><b>${b}</b><span>boş</span></div></div>`}
+   <div style="display:flex;flex-wrap:wrap;gap:8px">${y+b&&Q.m!=='K'?`<button class="pri" id="qn" data-a="qnote" ${Q.nt?'disabled style="opacity:.6"':''}>${Q.nt?'Deftere eklendi':'Yanlış defterine ekle'}</button>`:''}<button class="${y+b&&Q.m!=='K'?'btn':'pri'}" id="qx" data-a="qclose">Kapat</button><button class="btn" id="qr" data-a="qagain">Baştan çöz</button></div>
+   ${Q.m==='K'?'':`<div class="list">${idx(0).map(li).join('')}</div>${d?`<details><summary>Doğru yaptıkların (${d})</summary><div class="list">${idx(1).map(li).join('')}</div></details>`:''}`}</div>`;
+  }
+  const[t,ty,i,o]=Q.L[Q.i],x=TB[t][ty][i],a=Q.A[Q.i],k=TB[t].k,last=Q.i===n-1;
+  const top=`<div class="bar" style="margin:0"><h2 style="font-size:28px">${esc(ttl)}</h2><button class="btn" id="qx" data-a="qclose">Kapat</button></div><div class="pb"><span>${TYN[Q.m]||'Bilemediklerim'}</span><em>${Q.i+1} / ${n}</em><div><i style="width:${(Q.i+(a!=null?1:0))/n*100}%"></i></div></div>`;
+  const lab=Q.n?`<span class="chip" style="white-space:normal">${esc(TB[t].n)}</span>`:'';
+  let h;
+  if(ty==='K')h=`<button class="qb" id="qf" data-a="qflip" aria-expanded="${!!Q.f}">${lab}<span class="q">${esc(x.q)}</span>${Q.f?`<span class="a">${esc(x.a)}</span>`:'<span class="mut">Cevabı görmek için dokun</span>'}</button>${Q.f?'<div class="pair"><button class="btn" id="q0" data-a="qcard" data-v="0">Tekrar göster</button><button class="sub" id="q1" data-a="qcard" data-v="1">Biliyorum</button></div>':''}`;
+  else if(ty==='D')h=`<div class="qb">${lab}<p class="q">${esc(x.q)}</p></div>${a==null?'<div class="pair"><button class="sub" id="q1" data-a="qans" data-v="1">Doğru</button><button class="sub" id="q0" data-a="qans" data-v="0">Yanlış</button></div>':''}`;
+  else h=`<div class="qb">${lab}<p class="q">${esc(x.q)}</p></div><div class="op">${o.map((p,j)=>`<button id="qo-${j}" data-a="qans" data-v="${p}" aria-pressed="${a===p}" ${Q.m!=='S'&&a!=null?'disabled':''}><b>${'ABCDE'[j]}</b><span>${esc(x.o[p])}</span></button>`).join('')}</div>`;
+  if(Q.m==='S'){const bos=n-Q.L.filter((_,j)=>Q.A[j]!=null).length;h+=`<div class="pair"><button class="btn" id="qp" data-a="qgo" data-v="-1" ${Q.i?'':'disabled style="opacity:.4"'}>Önceki</button><button class="${last||a!=null?'sub':'btn'}" id="qs" data-a="qgo" data-v="1">${last?'Denemeyi bitir'+(bos?` (${bos} boş)`:''):a!=null?'Sonraki':'Boş geç'}</button></div>`}
+  else if(ty!=='K'&&a!=null){const ok=right(Q.i);h+=`<div class="vd ${ok?'':'no'}" role="status"><b>${ok?'Bildin.':'Bilemedin.'} ${ty==='S'?(ok?'':'Doğru yanıt: '+esc(x.o[0])):`Bu ifade ${x.ok?'doğru':'yanlış'}.`}</b>${esc(x.e)}</div><button class="sub" id="qs" data-a="qgo" data-v="1">${last?'Sonucu gör':'Sonraki'}</button>`}
+  return`<div class="qz" ${st(k)}>${top}${h}</div>`;
+ },
  bugun(){
   const t=today(),d=sel,os=onDay(d),ms=missed(),n=diff(t,START);
   const lead=n>0?(n===1?'Program yarın başlıyor. ':`Program ${n} gün sonra başlıyor. `):'';
@@ -492,7 +1364,7 @@ const VIEW={
   const open=ms.filter(m=>!m.ok).length;
   const L=ms.filter(m=>(yf.o==='hepsi'||!!m.ok===(yf.o==='tamam'))&&(yf.s===''||m.k==yf.s)&&(!q||(m.t+' '+m.n).toLocaleLowerCase('tr').includes(q)));
   const opt=(v)=>EXS.map(k=>`<option value="${k}" ${String(k)===String(v)?'selected':''}>${SUB[k][0]}</option>`).join('');
-  return`<div class="bar"><h2>Yanlış defteri</h2><p>${ms.length?`${open} açık, ${ms.length-open} öğrenilmiş konu.`:'Yanlış yaptığın soruyu yaz, öğrenince işaretle. Pazar tekrarında buradan çalışırsın.'}</p></div>
+  return`<div class="bar"><h2>Yanlış defteri</h2>${seg2()}<p>${ms.length?`${open} açık, ${ms.length-open} öğrenilmiş konu.`:'Yanlış yaptığın soruyu yaz, öğrenince işaretle. Pazar tekrarında buradan çalışırsın.'}</p></div>
   <div class="two" style="align-items:start"><form class="box" id="mf"><label for="fk">Ders<select id="fk">${opt(draft.k??0)}</select></label><label for="ft">Konu<input id="ft" maxlength="140" value="${esc(draft.t)}" placeholder="Örneğin: EBOB-EKOK"></label><label for="fn">Neyi yanlış yaptım, doğrusu ne?<textarea id="fn" rows="4">${esc(draft.n)}</textarea></label><div class="acts"><button class="pri">${editM?'Kaydet':'Deftere ekle'}</button> ${editM?'<button type="button" class="btn" id="mc" data-a="mcancel">Vazgeç</button>':''}</div></form>
   <div><div class="two" style="margin-bottom:12px;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px"><select id="yo" aria-label="Durum">${[['acik','Açık olanlar'],['tamam','Öğrendiklerim'],['hepsi','Hepsi']].map(([v,l])=>`<option value="${v}" ${yf.o===v?'selected':''}>${l}</option>`).join('')}</select><select id="ys" aria-label="Ders süz"><option value="">Tüm dersler</option>${opt(yf.s)}</select><input id="yq" type="search" placeholder="Defterde ara" aria-label="Defterde ara" value="${esc(yf.q)}" style="grid-column:1/-1"></div>
   <div class="list" id="ml">${L.map(m=>{const k=SUB[m.k]?m.k:0;return`<div class="li" ${st(k)}><div>${chip(k)}<b style="margin-top:6px">${esc(m.t)}</b>${m.n?`<p>${esc(m.n)}</p>`:''}</div><button class="${m.ok?'btn':'sub'}" id="ok-${m.i}" data-a="mok" data-v="${m.i}">${m.ok?'Tekrar aç':'Öğrendim'}</button><button class="btn" id="ed-${m.i}" data-a="medit" data-v="${m.i}">Düzenle</button><button class="btn" id="dl-${m.i}" data-a="mdel" data-v="${m.i}">Sil</button></div>`}).join('')||`<p class="mut">${ms.length?'Bu süzgece uyan kayıt yok.':'Defter henüz boş.'}</p>`}</div></div></div>`;
@@ -563,7 +1435,7 @@ function render(){
  document.body.dataset.tab=tab;document.documentElement.style.setProperty('--m',mon(tab==='plan'&&pv==='hafta'?clamp(add('2026-12-21',(wk-1)*7)):tab==='bugun'?sel:clamp(t))[4]);
  $('sub').textContent='24 Aralık 2026 – 8 Mayıs 2027';
  $('cd').innerHTML=n>0?`<b>${n}</b>gün kaldı`:n===0?'<b>AGS</b>bugün':'<b>Bitti</b>geçmiş olsun';
- for(const a of document.querySelectorAll('nav a'))a.hash==='#'+tab?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');
+ for(const a of document.querySelectorAll('nav a'))a.hash==='#'+({yanlislar:'calis',soru:'calis'}[tab]||tab)?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');
  V.innerHTML=VIEW[tab]();
  if(tab==='bugun')road();live();
  if(f)$(f)?.focus({preventScroll:true});
@@ -624,7 +1496,7 @@ const DR=/^\d{4}-\d\d-\d\d$/;
 async function loadBackup(f){
  try{
   const j=JSON.parse(await f.text());if(j.app!=='ags-ajanda'||!isO(j.docs))throw 0;
-  const L=Object.entries(j.docs).filter(([i,d])=>isO(d)&&/^(d-\d{4}-\d\d-\d\d|w-\d+|e-\d+|m-[a-z0-9]+|y)$/.test(i));
+  const L=Object.entries(j.docs).filter(([i,d])=>isO(d)&&/^(d-\d{4}-\d\d-\d\d|w-\d+|e-\d+|m-[a-z0-9]+|q-[a-z]+\d+|y)$/.test(i));
   for(const[i,d]of L){for(const k in isO(d.s)?d.s:{})if(d.s[k]?.to&&!(DR.test(d.s[k].to)&&d.s[k].to>=START&&d.s[k].to<=LAST))d.s[k].to=null;put(i,d)}
   render();toast('Yedek yüklendi.');
  }catch{toast('Bu dosya bir ajanda yedeği değil.')}
@@ -632,6 +1504,31 @@ async function loadBackup(f){
 
 const go=t=>{if(location.hash==='#'+t){tab=t;render();scrollTo(0,0)}else location.hash=t};
 const ACT={
+ tab(v){go(v)},
+ quiz(v){const[y,ts,n]=v.split('|'),T=ts.split(' ');begin(y,n,pick(T,y,cnt(T,y)))},
+ mixed(){begin('S','Karışık mini deneme',[7,4,4,2,2,1].flatMap((n,k)=>pick(mix(TP.filter(t=>t.k===k).map(t=>t.id)),'S',n)))},
+ weak(){begin('Y','Bilemediklerim',mix(weak()).slice(0,20))},
+ qflip(){Q.f=!Q.f;saveQ();render()},
+ qcard(v){
+  const x=Q.L[Q.i];Q.f=false;
+  if(+v){if(!Q.no?.includes(x[0]+x[2]))mark1(x,1);Q.A[Q.i]=1;if(Q.i===Q.L.length-1)Q.end=1;else Q.i++}
+  else{mark1(x,0);Q.re=(Q.re||0)+1;(Q.no??=[]).push(x[0]+x[2]);Q.L.splice(Q.i,1);Q.L.push(x)}
+  saveQ();render();scrollTo(0,0);$('qf')?.focus({preventScroll:true});
+ },
+ qans(v){
+  const x=Q.L[Q.i];if(Q.m!=='S'&&Q.A[Q.i]!=null)return;
+  Q.A[Q.i]=x[1]==='D'?v==='1':Q.m==='S'&&Q.A[Q.i]===+v?null:+v;
+  if(Q.m!=='S')mark1(x,right(Q.i)?1:0);
+  saveQ();render();if(Q.m!=='S')$('qs').focus({preventScroll:true});$('qs').scrollIntoView({block:'nearest'});
+ },
+ qgo(v){
+  if(+v>0&&Q.i===Q.L.length-1){Q.end=1;if(Q.m==='S')Q.L.forEach((x,j)=>{const r=right(j);if(r!=null)mark1(x,r?1:0)})}
+  else Q.i=Math.max(0,Q.i+ +v);
+  saveQ();render();scrollTo(0,0);
+ },
+ qnote(){Q.L.forEach(([t,y,i],j)=>{if(right(j)===true)return;const x=TB[t][y][i];put(`m-${t}${y.toLowerCase()}${i}`,{k:TB[t].k,t:TB[t].n,n:x.q+'\n'+(y==='S'?'Doğru yanıt: '+x.o[0]:`Bu ifade ${x.ok?'doğru':'yanlış'}.`)+(x.e?'\n'+x.e:''),ok:false,del:false,at:Date.now()})});Q.nt=1;saveQ();render();toast('Yanlış defterine eklendi.')},
+ qagain(){begin(Q.m,Q.n,mix(Q.L))},
+ qclose(){const f=Q.from||'calis';if(Q.end||!Q.A.some(a=>a!=null)&&!Q.re)Q=null;saveQ();go(f)},
  tick(v){const s=BY[v],o=sd(s).done;setS(s,{done:o?null:Date.now()});window.ajanda?.tap();if(!o&&T?.id===v){T=null;saveT();drawT()}render()},
  hab(v){const[d,i]=v.split('|');put('d-'+d,{h:{[i]:!hab(d,i)}});render()},
  day(v){sel=clamp(add(sel,+v));render()},
@@ -681,8 +1578,8 @@ V.addEventListener('input',e=>{
  else if(/^f[ktn]$/.test(el.id)){draft={k:+$('fk').value,t:$('ft').value,n:$('fn').value};if(!editM)mem.set('ags-draft',draft)}
  else if(/^y[osq]$/.test(el.id)){yf={o:$('yo').value,s:$('ys').value,q:$('yq').value};const p=el.selectionStart;render();if(el.id==='yq')$('yq').setSelectionRange(p,p)}
 });
-V.addEventListener('toggle',e=>{const n=+e.target.dataset?.e;if(n)openE=e.target.open?n:openE===n?0:openE},true);
-const route=()=>{const h=location.hash.slice(1);tab=VIEW[h]?h:'bugun';render();scrollTo(0,0)};
+V.addEventListener('toggle',e=>{const kk=e.target.dataset?.k;if(kk)openK=e.target.open?kk:openK===kk?'':openK;const n=+e.target.dataset?.e;if(n)openE=e.target.open?n:openE===n?0:openE},true);
+const route=()=>{const h=location.hash.slice(1);tab=h==='soru'&&!Q?'calis':VIEW[h]?h:'bugun';render();scrollTo(0,0)};
 addEventListener('hashchange',route);
 let rw=innerWidth;addEventListener('resize',()=>{if(innerWidth!==rw){rw=innerWidth;tab==='bugun'?road():live()}});
 // Gün dönümü ve "şimdi" bilgisi
