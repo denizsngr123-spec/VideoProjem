@@ -58,6 +58,7 @@ h2.sec{margin:34px 0 12px}
 .bar p{flex-basis:100%;color:var(--soft);font-weight:600}
 .btn{background:var(--fill)}
 .pri{background:var(--m);color:#fff}
+.lnk{display:inline-flex;align-items:center;min-height:44px;margin-top:12px;padding:0 14px;border-radius:12px;font-weight:700;text-decoration:none}
 .sub{background:var(--c);color:#fff}
 .ic{width:44px;padding:0;font-size:22px;background:var(--fill)}
 .ic:disabled{opacity:.35;cursor:default}
@@ -449,7 +450,7 @@ const VIEW={
  bugun(){
   const t=today(),d=sel,os=onDay(d),ms=missed(),n=diff(t,START);
   const lead=n>0?(n===1?'Program yarın başlıyor. ':`Program ${n} gün sonra başlıyor. `):'';
-  return`${window.ajanda&&NT.on==null?`<div class="li" style="margin-bottom:16px"><div><b>Oturumlardan önce haber vereyim mi?</b><small>Telefonun internetsizken de bildirir.</small></div><button class="pri" id="na" data-a="notif">Bildirimleri aç</button><button class="btn" id="nb" data-a="nonotif">Şimdi değil</button></div>`:''}<div class="bar"><h2>${dm(d)} ${DAY[pd(d).getDay()]}</h2>
+  return`${window.ajandaWeb?.install?`<div class="box" style="margin-bottom:16px"><h3>Ana ekranına ekle</h3><ol style="margin:0;padding-left:22px"><li>Safari'de Paylaş simgesine dokun. Görmüyorsan önce ••• menüsünü aç.</li><li>“Ana Ekrana Ekle”yi seç.</li><li>“Web Uygulaması Olarak Aç” açık kalsın, “Ekle”ye dokun.</li></ol><p class="mut" style="margin-top:8px">Sonra hep ana ekrandaki simgeden gir; kayıtların orada tutulur.</p></div>`:''}${window.ajanda&&NT.on==null?`<div class="li" style="margin-bottom:16px"><div><b>Oturumlardan önce haber vereyim mi?</b><small>Telefonun internetsizken de bildirir.</small></div><button class="pri" id="na" data-a="notif">Bildirimleri aç</button><button class="btn" id="nb" data-a="nonotif">Şimdi değil</button></div>`:''}<div class="bar"><h2>${dm(d)} ${DAY[pd(d).getDay()]}</h2>
   <button class="ic" id="dp" data-a="day" data-v="-1" aria-label="Önceki gün" ${d<=START?'disabled':''}>‹</button><button class="ic" id="dn" data-a="day" data-v="1" aria-label="Sonraki gün" ${d>=EXAM?'disabled':''}>›</button>
   ${d!==clamp(t)?`<button class="btn" id="d0" data-a="goday" data-v="${clamp(t)}">${n>0?'İlk gün':'Bugün'}</button>`:''}
   <p>${lead}${d===EXAM?'':`Hafta ${weekOf(d)} / 20, ${phase(d)}`}</p></div>
@@ -506,7 +507,7 @@ const VIEW={
   <div class="fig"><div><b>${h}</b><span>/ ${HRS} saat</span></div><div><b>${done.length}</b><span>/ ${WORK.length} oturum</span></div><div><b>${sr}</b><span>gün üst üste</span></div><div><b>${done.filter(o=>o.s.no).length}</b><span>/ 21 deneme</span></div></div>
   <div class="two" style="margin-top:30px"><div class="box"><h3>Derslere göre saat</h3>${SUB.slice(0,8).map(([n],k)=>{const a=WORK.filter(s=>s.k===k).reduce((x,s)=>x+s.h,0),b=done.filter(o=>o.s.k===k).reduce((x,o)=>x+o.s.h,0);return`<div class="pb" ${st(k)}><span>${n}</span><em>${b} / ${a}</em><div><i style="width:${b/a*100}%"></i></div></div>`}).join('')}</div>
   <div style="display:grid;gap:14px;align-content:start"><div class="box"><h3>Alışkanlıklar</h3>${HAB.map((n,i)=>{let c=0;for(let j=0;j<135;j++)c+=hab(add(START,j),i);return`<div class="pb" style="--c:var(--m)"><span>${n}</span><em>${c} / ${past} gün</em><div><i style="width:${past?Math.min(100,c/past*100):0}%"></i></div></div>`}).join('')}</div>
-  <div class="box"><h3>Telefon hatırlatıcısı</h3>${window.ajanda?`<button class="sw" id="nt" data-a="notif" aria-pressed="${!!NT.on}">Oturumdan önce bildir<i></i></button>${NT.on?`<label for="nm" style="margin-top:8px">Ne kadar önce<select id="nm">${[5,10,30].map(m=>`<option value="${m}" ${m===NT.min?'selected':''}>${m} dakika</option>`).join('')}</select></label>`:''}`:`<p>Kalan oturumları takvimine ekle; her oturumdan 10 dakika önce haber versin.</p><button class="pri" id="ics" data-a="ics" style="margin-top:12px">Takvim dosyasını indir</button>`}</div>
+  <div class="box"><h3>Telefon hatırlatıcısı</h3>${window.ajanda?`<button class="sw" id="nt" data-a="notif" aria-pressed="${!!NT.on}">Oturumdan önce bildir<i></i></button>${NT.on?`<label for="nm" style="margin-top:8px">Ne kadar önce<select id="nm">${[5,10,30].map(m=>`<option value="${m}" ${m===NT.min?'selected':''}>${m} dakika</option>`).join('')}</select></label>`:''}`:`<p>${window.ajandaWeb?'Oturumları':'Kalan oturumları'} takvimine ekle; her oturumdan 10 dakika önce haber versin.</p>${window.ajandaWeb?`<a class="pri lnk" id="ics" href="ags-program.ics" target="_blank" rel="noopener">Takvime ekle</a><p class="mut" style="margin-top:10px;font-size:15px">Açılan listede “Tümünü Ekle”ye dokun. Bir kez eklemen yeterli.</p>`:`<button class="pri" id="ics" data-a="ics" style="margin-top:12px">Takvim dosyasını indir</button>`}`}</div>
   <div class="box"><h3>Kayıtlar</h3><p class="mut" id="stat">${status}</p><div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:12px"><button class="btn" id="bk" data-a="backup">Yedek al</button><button class="btn" id="br" data-a="restore">Yedeği yükle</button></div><input type="file" id="bf" accept=".json,application/json" hidden></div></div></div>
   <h2 class="sec">Konu listesi</h2><div class="top2">${[0,1,2,3,4,5].map(k=>`<div class="tp" ${st(k)}>${chip(k)}${Object.entries(tp[k]).map(([n,p])=>{const nx=p.find(s=>!on(s))||p.at(-1);return`<button data-a="goday" id="tp-${nx.id}" data-v="${eff(nx)}" aria-label="${esc(n)}, ${p.filter(on).length}/${p.length} bölüm tamam">${esc(n)}<span class="pip">${p.map(s=>`<i class="${on(s)?'on':''}"></i>`).join('')}</span></button>`}).join('')}</div>`).join('')}</div>`;
  }
@@ -598,6 +599,7 @@ function ics(){
  const enc=new TextEncoder();
  return L.map(l=>{let o='',n=0;for(const c of l){const b=enc.encode(c).length;if(n+b>74){o+='\r\n ';n=1}o+=c;n+=b}return o}).join('\r\n')+'\r\n';
 }
+window.ajandaIcs=ics;
 const saveIcs=()=>saveFile('ags-calisma-programi.ics',ics(),'text/calendar','Dosyayı açıp takvimine ekle.');
 
 /* Telefon uygulamasında bildirimler: iOS en çok 64 bekleyen bildirime izin verdiği için sıradaki 60 oturum kurulur, her açılışta yenilenir */
@@ -612,6 +614,7 @@ window.ajandaOpen=d=>{if(d>=START&&d<=EXAM)sel=d;go('bugun')};
 async function saveFile(name,data,type,ok){
  try{
   if(window.ajanda){await window.ajanda.share(name,data);return}
+  if(window.ajandaWeb&&await window.ajandaWeb.share(name,data,type))return;
   if(!window.claude?.use){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([data],{type}));a.download=name;a.click();return}
   if(!dl)return toast('Bu görünümde dosya indirilemiyor. Sayfayı tarayıcıda aç.');
   await dl.save({filename:name,data});toast(ok);

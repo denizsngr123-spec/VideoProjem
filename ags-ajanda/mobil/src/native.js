@@ -64,6 +64,20 @@ if (Capacitor.isNativePlatform()) {
     for (const key of KEYS) { const { value } = await Preferences.get({ key }); if (value) { localStorage.setItem(key, value); found ||= key === KEYS[0]; } }
     if (found) location.reload();
   })().catch(e => console.warn(e));
-} else if ('serviceWorker' in navigator && location.protocol === 'https:') {
-  navigator.serviceWorker.register('sw.js');
+} else {
+  // Site sürümü: iPhone'da ana ekrana eklenerek uygulama gibi açılır.
+  const ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (/Mac/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
+  const installed = navigator.standalone === true || matchMedia('(display-mode: standalone)').matches;
+  window.ajandaWeb = {
+    install: ios && !installed,
+    // iPhone'da dosya, paylaşım sayfasından "Dosyalar'a Kaydet" ile saklanır; paylaşılamıyorsa false döner ve normal indirme denenir.
+    async share(name, data, type) {
+      const files = [new File([data], name, { type })];
+      if (!ios || !navigator.canShare?.({ files })) return false;
+      try { await navigator.share({ files }); } catch (e) { if (e.name !== 'AbortError') return false; }
+      return true;
+    },
+  };
+  if (installed) navigator.storage?.persist?.();
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(e => console.warn(e));
 }

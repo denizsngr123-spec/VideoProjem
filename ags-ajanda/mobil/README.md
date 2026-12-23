@@ -15,6 +15,12 @@ Node 24 veya üstü gerekir: `npm install && npm run sync`
 
 `../index.html` her değiştiğinde `npm run sync` yeniden çalıştırılır.
 
+## iPhone ana ekranı (Mac ve Apple hesabı gerekmez)
+
+`npm run site` depo kökündeki `docs/` klasörünü üretir. GitHub'da *Settings > Pages* bölümünde bu dal ve `/docs` klasörü seçilince site yayınlanır. iPhone'da Safari ile açılıp ana ekrana eklenir; internetsiz çalışır.
+
+Bu sürüm kendisi bildirim gönderemez, hatırlatmalar `ags-program.ics` ile takvime eklenir (program değişirse `node assets/takvim.mjs`).
+
 ## Android
 
 - **Elden kurulum:** JDK 21 ve Android SDK ile `npm run apk`. Dosya `android/app/build/outputs/apk/debug/app-debug.apk`.

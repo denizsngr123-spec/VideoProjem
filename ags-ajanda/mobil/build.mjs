@@ -1,6 +1,8 @@
 // ../index.html dosyasından telefon için www/ klasörünü üretir (yazı tipleri dahil, internetsiz çalışır).
 import { build } from 'esbuild';
-import { cp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
+import { cp, mkdir, readdir, readFile, rm, writeFile } from 'node:fs/promises';
+import { createHash } from 'node:crypto';
+import { join, relative } from 'node:path';
 
 await rm('www', { recursive: true, force: true });
 await mkdir('www/fonts', { recursive: true });
@@ -20,10 +22,22 @@ let html = await readFile('../index.html', 'utf8');
 html = swap(html, 'content="width=device-width,initial-scale=1"', 'content="width=device-width,initial-scale=1,viewport-fit=cover"');
 html = swap(html, html.match(/<link rel="stylesheet" href="https:\/\/fonts[^>]+>/)[0], `<link rel="stylesheet" href="fonts.css">
 <link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-192.png">
-<meta name="theme-color" content="#1f6fe0"><meta name="apple-mobile-web-app-title" content="AGS Ajanda">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="AGS Ajanda">
 <script src="native.js"></script>`);
 await writeFile('www/index.html', html);
-await cp('src/sw.js', 'www/sw.js');
 await cp('src/manifest.webmanifest', 'www/manifest.webmanifest');
 await cp('assets/web', 'www', { recursive: true });
-console.log('www hazır');
+
+// Çevrimdışı kopya: dosyalardan biri değişince sürüm de değişir ve telefon yenisini alır.
+const files = (await readdir('www', { recursive: true, withFileTypes: true })).filter(f => f.isFile()).map(f => relative('www', join(f.parentPath, f.name))).sort();
+const hash = createHash('sha256').update(await readFile('src/sw.js'));
+for (const f of files) hash.update(f).update(await readFile(join('www', f)));
+await writeFile('www/sw.js', swap(await readFile('src/sw.js', 'utf8'), '/*DOSYALAR*/', `const V = '${hash.digest('hex').slice(0, 12)}', F = ${JSON.stringify(['./', ...files.filter(f => f !== 'index.html')])};`));
+
+// --site: GitHub Pages'in yayınladığı klasör
+if (process.argv.includes('--site')) {
+  await rm('../../docs', { recursive: true, force: true });
+  await cp('www', '../../docs', { recursive: true });
+  await writeFile('../../docs/.nojekyll', '');
+}
+console.log('hazır');
