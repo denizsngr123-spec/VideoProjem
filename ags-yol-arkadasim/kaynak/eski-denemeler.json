@@ -1,0 +1,3731 @@
+[
+{
+"t": "Eğitimin temelleri",
+"c": "#e8553f",
+"q": [
+[
+"Gerçeğin fikirler dünyasında olduğunu savunan felsefi akım hangisidir?",
+"İdealizm",
+[
+"Realizm",
+"Pragmatizm",
+"Varoluşçuluk",
+"Pozitivizm"
+],
+"İdealizme (Platon) göre gerçek, değişmeyen fikirlerdir; madde onun gölgesidir."
+],
+[
+"\"Gerçek, bizden bağımsız olarak var olan maddi dünyadır; bilgi gözlem ve bilimsel yöntemle elde edilir.\" görüşü hangi akıma aittir?",
+"Realizm",
+[
+"İdealizm",
+"Varoluşçuluk",
+"Pragmatizm",
+"Yeniden kurmacılık"
+],
+"Realizm (Aristoteles) dış dünyanın nesnel gerçekliğini kabul eder."
+],
+[
+"\"Bir bilginin doğruluğu, işe yarayıp yaramamasına göre belirlenir.\" görüşü hangi akımı yansıtır?",
+"Pragmatizm",
+[
+"İdealizm",
+"Realizm",
+"Daimicilik",
+"Esasicilik"
+],
+"Pragmatizme göre bilgi deneyimle sınanır; işe yarayan doğrudur."
+],
+[
+"\"Varoluş özden önce gelir; insan kendini seçimleriyle oluşturur.\" görüşü hangi akıma aittir?",
+"Varoluşçuluk",
+[
+"Realizm",
+"Pragmatizm",
+"İdealizm",
+"Esasicilik"
+],
+"Varoluşçuluk (Sartre) bireyin özgürlüğünü ve sorumluluğunu vurgular."
+],
+[
+"Okulun görevinin değişmeyen evrensel gerçekleri büyük eserler aracılığıyla öğretmek olduğunu savunan eğitim felsefesi hangisidir?",
+"Daimicilik",
+[
+"İlerlemecilik",
+"Yeniden kurmacılık",
+"Varoluşçu eğitim",
+"Pragmatizm"
+],
+"Daimicilik (Hutchins) klasik eserleri ve ebedî gerçekleri esas alır."
+],
+[
+"Okulun temel görevinin kültürel mirası ve temel bilgi-becerileri aktarmak olduğunu savunan eğitim felsefesi hangisidir?",
+"Esasicilik",
+[
+"İlerlemecilik",
+"Varoluşçu eğitim",
+"Yeniden kurmacılık",
+"Romantik natüralizm"
+],
+"Esasicilik (Bagley) temel bilgi ve beceriler ile kültürel mirası öne çıkarır."
+],
+[
+"Öğrencinin ilgi ve ihtiyaçlarını merkeze alan, \"yaparak yaşayarak öğrenme\"yi savunan eğitim felsefesi hangisidir?",
+"İlerlemecilik",
+[
+"Daimicilik",
+"Esasicilik",
+"İdealizm",
+"Realizm"
+],
+"İlerlemecilik (Dewey) öğrenci merkezli ve deneyime dayalı bir eğitim anlayışıdır."
+],
+[
+"\"Okul, toplumu değiştirmek ve daha adil bir düzen kurmak için bir araç olmalıdır.\" görüşü hangi eğitim felsefesine aittir?",
+"Yeniden kurmacılık",
+[
+"Daimicilik",
+"Esasicilik",
+"İdealizm",
+"Realizm"
+],
+"Yeniden kurmacılık (Brameld) okulu toplumsal değişimin aracı olarak görür."
+],
+[
+"Aşağıdaki eğitim felsefelerinden hangisi öğretmen ve konu merkezli geleneksel anlayışlar arasındadır?",
+"Esasicilik",
+[
+"İlerlemecilik",
+"Yeniden kurmacılık",
+"Varoluşçu eğitim",
+"Pragmatist eğitim"
+],
+"Daimicilik ve esasicilik geleneksel, öğretmen ve konu merkezli felsefelerdir."
+],
+[
+"Eğitimin toplumun devamını sağladığını, bireyleri toplumsallaştırıp kültürü aktardığını savunan toplumsal kuram hangisidir?",
+"İşlevselci kuram",
+[
+"Çatışma kuramı",
+"Sembolik etkileşimcilik",
+"Eleştirel pedagoji",
+"Varoluşçuluk"
+],
+"İşlevselci kuram (Durkheim) okulun toplumsal düzeni sürdürme işlevini vurgular."
+],
+[
+"\"Okul, toplumdaki sınıfsal eşitsizlikleri yeniden üretir.\" görüşü hangi kurama aittir?",
+"Çatışma kuramı",
+[
+"İşlevselci kuram",
+"Sembolik etkileşimcilik",
+"Beşeri sermaye kuramı",
+"Bilgi işleme kuramı"
+],
+"Çatışma kuramı okulun var olan eşitsizlikleri sürdürdüğünü savunur."
+],
+[
+"Öğretmenin bir öğrenciden yüksek başarı beklemesinin o öğrencinin başarısını artırması hangi kavramla açıklanır?",
+"Pygmalion etkisi",
+[
+"Hale etkisi",
+"Hawthorne etkisi",
+"Dolaylı pekiştirme",
+"Örtük program"
+],
+"Beklentinin davranışı şekillendirmesi Pygmalion etkisidir; sembolik etkileşimcilikle ilişkilidir."
+],
+[
+"Eğitimi, bireyin verimliliğini ve kazancını artıran bir yatırım olarak gören yaklaşım hangisidir?",
+"Beşeri sermaye kuramı",
+[
+"Çatışma kuramı",
+"Sembolik etkileşimcilik",
+"Daimicilik",
+"Varoluşçuluk"
+],
+"Beşeri sermaye kuramı (Schultz) eğitimi bir yatırım olarak ele alır."
+],
+[
+"Bir yetişkinin kişisel keyfi için resim kursuna gitmesi eğitimin hangi ekonomik boyutuna örnektir?",
+"Tüketim",
+[
+"Yatırım",
+"Beşeri sermaye",
+"Üretim",
+"Verimlilik"
+],
+"Bireyin anlık doyumu için alınan eğitim tüketim olarak değerlendirilir."
+],
+[
+"Tevhid-i Tedrisat Kanunu hangi tarihte kabul edilmiştir?",
+"3 Mart 1924",
+[
+"29 Ekim 1923",
+"1 Kasım 1928",
+"17 Nisan 1940",
+"14 Haziran 1973"
+],
+"Tevhid-i Tedrisat, halifeliğin kaldırıldığı gün olan 3 Mart 1924'te kabul edildi."
+],
+[
+"Tevhid-i Tedrisat Kanunu'nun temel amacı nedir?",
+"Bütün eğitim kurumlarını tek bir çatı altında toplamak",
+[
+"Zorunlu eğitimi sekiz yıla çıkarmak",
+"Latin harflerini kabul etmek",
+"Köylerde öğretmen yetiştirmek",
+"Yükseköğretimi yeniden düzenlemek"
+],
+"Kanunla bütün eğitim kurumları Maarif Vekâletine bağlandı ve öğretim birliği sağlandı."
+],
+[
+"Cumhuriyetin ilk yıllarında Türk eğitim sistemi hakkında rapor hazırlaması için davet edilen Amerikalı eğitimci kimdir?",
+"John Dewey",
+[
+"Edward Thorndike",
+"Ralph Tyler",
+"Jerome Bruner",
+"Benjamin Bloom"
+],
+"John Dewey 1924'te Türkiye'ye gelerek eğitim sistemi hakkında rapor hazırladı."
+],
+[
+"Yeni Türk alfabesinin kabul edildiği inkılap hangi yıl gerçekleşmiştir?",
+"1928",
+[
+"1924",
+"1926",
+"1934",
+"1940"
+],
+"Harf İnkılabı 1 Kasım 1928'de kabul edildi."
+],
+[
+"Yetişkinlere yeni harflerle okuma yazma öğretmek amacıyla açılan kurumlar hangileridir?",
+"Millet Mektepleri",
+[
+"Köy Enstitüleri",
+"Halkevleri",
+"Darülfünun",
+"Darülmuallimin"
+],
+"Millet Mektepleri 1929'da yetişkin okuryazarlığı için açıldı."
+],
+[
+"Köyden öğrenci alıp onları köye öğretmen olarak yetiştirmeyi amaçlayan kurumlar hangi yıl kurulmuştur?",
+"1940",
+[
+"1924",
+"1929",
+"1950",
+"1961"
+],
+"Köy Enstitüleri 17 Nisan 1940'ta kuruldu."
+],
+[
+"Türk millî eğitiminin amaçlarını ve temel ilkelerini belirleyen kanun hangisidir?",
+"1739 sayılı Millî Eğitim Temel Kanunu",
+[
+"222 sayılı İlköğretim ve Eğitim Kanunu",
+"430 sayılı Tevhid-i Tedrisat Kanunu",
+"2547 sayılı Yükseköğretim Kanunu",
+"7528 sayılı Öğretmenlik Mesleği Kanunu"
+],
+"1739 sayılı Kanun (1973) amaçları, ilkeleri ve sistemin yapısını düzenler."
+],
+[
+"Türkiye'de 12 yıllık zorunlu eğitime (4+4+4) hangi yıl geçilmiştir?",
+"2012",
+[
+"1997",
+"2005",
+"2017",
+"2024"
+],
+"2012'de kademeli 12 yıllık zorunlu eğitime geçildi."
+],
+[
+"Türkiye'de 8 yıllık kesintisiz zorunlu eğitime hangi yıl geçilmiştir?",
+"1997",
+[
+"1973",
+"1983",
+"2002",
+"2012"
+],
+"1997'de ilköğretim 8 yıllık kesintisiz ve zorunlu hâle getirildi."
+],
+[
+"Eğitimin \"politik temeli\" ile en çok ilişkili ifade hangisidir?",
+"Devletin eğitim politikalarını belirlemesi ve eğitimi denetlemesi",
+[
+"Öğrencinin bilişsel gelişim dönemleri",
+"Bireyin öğrenme stilleri",
+"Okul binasının fiziksel düzeni",
+"Ders kitabının görsel tasarımı"
+],
+"Politik temel, devlet ile eğitim arasındaki ilişkiyi ve eğitim politikalarını kapsar."
+],
+[
+"Eğitimin bireyin daha üst bir sosyoekonomik konuma geçmesini sağlaması hangi kavramla açıklanır?",
+"Toplumsal hareketlilik",
+[
+"Toplumsal tabakalaşma",
+"Kültürel gecikme",
+"Kültürlenme",
+"Asimilasyon"
+],
+"Eğitim, dikey toplumsal hareketliliğin en önemli araçlarından biridir."
+],
+[
+"Maddi kültürün manevi kültürden daha hızlı değişmesinin yol açtığı uyumsuzluğa ne ad verilir?",
+"Kültürel gecikme",
+[
+"Kültürlenme",
+"Kültür değişmesi",
+"Kültürel yayılma",
+"Kültürel miras"
+],
+"Teknoloji hızla değişirken değerler ve kurumların geride kalması kültürel gecikmedir (Ogburn)."
+],
+[
+"Bireyin içinde doğduğu toplumun kültürünü öğrenmesi sürecine ne ad verilir?",
+"Kültürlenme",
+[
+"Kültürleşme",
+"Kültürel gecikme",
+"Asimilasyon",
+"Kültürel yayılma"
+],
+"Kişinin kendi toplumunun kültürünü edinmesi kültürlenmedir; farklı kültürlerin etkileşimi kültürleşmedir."
+],
+[
+"İdealizme göre eğitimde öğretmenin rolü en iyi hangisiyle açıklanır?",
+"Öğrenciye örnek olan, bilgiyi aktaran otorite",
+[
+"Öğrencinin yalnızca rehberi",
+"Toplumu değiştiren bir eylemci",
+"Öğrenciyle eşit bir araştırmacı",
+"Yalnızca sınav uygulayan kişi"
+],
+"İdealizmde öğretmen bilgili ve örnek bir otoritedir; eğitim öğretmen merkezlidir."
+],
+[
+"Aşağıdakilerden hangisi ilerlemeci bir sınıfta beklenen uygulamadır?",
+"Öğrencilerin gerçek bir sorunu proje yoluyla çözmesi",
+[
+"Klasik eserlerin ezberlenmesi",
+"Öğretmenin konuyu yalnızca anlatması",
+"Sabit bir müfredatın değişmeden uygulanması",
+"Öğrencilerin sessizce not tutması"
+],
+"İlerlemecilikte öğrenme, problem çözme ve deneyim yoluyla gerçekleşir."
+],
+[
+"Durkheim'e göre eğitimin temel işlevi nedir?",
+"Yeni kuşakları toplumsallaştırmak",
+[
+"Sınıfsal eşitsizlikleri derinleştirmek",
+"Bireyi toplumdan bağımsızlaştırmak",
+"Yalnızca mesleki beceri kazandırmak",
+"Dini öğretimi yaygınlaştırmak"
+],
+"Durkheim eğitimi yeni kuşakların toplumsallaştırılması olarak tanımlar."
+]
+]
+},
+{
+"t": "Öğretim yöntem ve teknikleri",
+"c": "#2196f3",
+"q": [
+[
+"Öğretmen önce genel kuralı verip ardından örneklerle açıklıyorsa hangi stratejiyi kullanmaktadır?",
+"Sunuş yoluyla öğretim",
+[
+"Buluş yoluyla öğretim",
+"Araştırma-inceleme yoluyla öğretim",
+"Tam öğrenme",
+"Programlı öğretim"
+],
+"Kuraldan örneğe gidiş (tümdengelim) sunuş yoluyla öğretimin özelliğidir."
+],
+[
+"Sunuş yoluyla öğretim stratejisi hangi kuramcıyla özdeşleşmiştir?",
+"David Ausubel",
+[
+"Jerome Bruner",
+"John Dewey",
+"Benjamin Bloom",
+"Robert Gagné"
+],
+"Ausubel anlamlı öğrenme ve ön örgütleyiciler kavramlarıyla sunuş yoluyla öğretimi geliştirmiştir."
+],
+[
+"Öğrencilerin örnekleri inceleyerek genellemeye kendilerinin ulaştığı strateji hangisidir?",
+"Buluş yoluyla öğretim",
+[
+"Sunuş yoluyla öğretim",
+"Anlatım yöntemi",
+"Doğrudan öğretim",
+"Gösterip yaptırma"
+],
+"Örnekten kurala gidiş (tümevarım) buluş yoluyla öğretimdir (Bruner)."
+],
+[
+"Araştırma-inceleme yoluyla öğretim stratejisi hangi düşünürün görüşlerine dayanır?",
+"John Dewey",
+[
+"David Ausubel",
+"Jean Piaget",
+"Lev Vygotsky",
+"Ivan Pavlov"
+],
+"Dewey'in problem çözme ve bilimsel yöntem anlayışı bu stratejinin temelidir."
+],
+[
+"Sunuş yoluyla öğretimde yeni konuyu öğrencinin önceki bilgileriyle ilişkilendiren genel çerçeveye ne ad verilir?",
+"Ön örgütleyici",
+[
+"İleri organizatör testi",
+"Kavram haritası",
+"Rubrik",
+"Ünite planı"
+],
+"Ausubel'in ön örgütleyicisi, yeni bilginin bağlanacağı zihinsel çerçeveyi sunar."
+],
+[
+"Kavramların genelden özele doğru sıralanışı hangisidir?",
+"Model, strateji, yöntem, teknik",
+[
+"Teknik, yöntem, strateji, model",
+"Strateji, model, teknik, yöntem",
+"Yöntem, model, strateji, teknik",
+"Model, yöntem, teknik, strateji"
+],
+"Model en geniş çerçeve, teknik ise en dar uygulamadır."
+],
+[
+"Kısa sürede eleştiri yapmadan çok sayıda fikir üretmeyi amaçlayan teknik hangisidir?",
+"Beyin fırtınası",
+[
+"Münazara",
+"Akvaryum",
+"Balık kılçığı",
+"Örnek olay"
+],
+"Beyin fırtınasında fikirlerin niteliği değil niceliği önemlidir; eleştiri ertelenir."
+],
+[
+"Altı düşünme şapkası tekniğinde duygu ve sezgileri ifade eden şapka hangi renktir?",
+"Kırmızı",
+[
+"Beyaz",
+"Siyah",
+"Sarı",
+"Mavi"
+],
+"Kırmızı şapka duyguları, sezgileri ve önsezileri temsil eder."
+],
+[
+"Altı düşünme şapkası tekniğinde yalnızca veri ve olgularla düşünmeyi temsil eden şapka hangisidir?",
+"Beyaz",
+[
+"Kırmızı",
+"Yeşil",
+"Sarı",
+"Mavi"
+],
+"Beyaz şapka tarafsız bilgi ve verileri temsil eder."
+],
+[
+"Altı düşünme şapkası tekniğinde riskleri ve olumsuz yönleri değerlendiren şapka hangisidir?",
+"Siyah",
+[
+"Sarı",
+"Yeşil",
+"Beyaz",
+"Kırmızı"
+],
+"Siyah şapka eleştirel bakışı ve olası riskleri temsil eder."
+],
+[
+"Altı düşünme şapkası tekniğinde yaratıcı ve yeni fikirleri temsil eden şapka hangisidir?",
+"Yeşil",
+[
+"Mavi",
+"Siyah",
+"Beyaz",
+"Kırmızı"
+],
+"Yeşil şapka yaratıcılık, alternatif ve yeni fikirlerle ilişkilidir."
+],
+[
+"Altı düşünme şapkası tekniğinde düşünme sürecini yöneten ve özetleyen şapka hangisidir?",
+"Mavi",
+[
+"Yeşil",
+"Sarı",
+"Beyaz",
+"Siyah"
+],
+"Mavi şapka süreci düzenler, sonuçları toparlar."
+],
+[
+"Altı düşünme şapkası tekniğini geliştiren kişi kimdir?",
+"Edward de Bono",
+[
+"Alex Osborn",
+"Benjamin Bloom",
+"Howard Gardner",
+"Kaoru Ishikawa"
+],
+"Altı düşünme şapkası Edward de Bono'nun geliştirdiği bir tekniktir."
+],
+[
+"Bir sorunun nedenlerini ana ve alt nedenler hâlinde görselleştiren teknik hangisidir?",
+"Balık kılçığı",
+[
+"Kavram haritası",
+"Akvaryum",
+"İstasyon",
+"Münazara"
+],
+"Balık kılçığı (Ishikawa) neden-sonuç ilişkilerini görselleştirir."
+],
+[
+"Öğrencilerin iç ve dış halka oluşturduğu, iç halkanın tartıştığı ve dış halkanın gözlediği teknik hangisidir?",
+"Akvaryum (fanus)",
+[
+"Konuşma halkası",
+"İstasyon",
+"Beyin fırtınası",
+"Vızıltı grupları"
+],
+"Akvaryumda iç halka tartışır, dış halka gözlem yapıp geri bildirim verir."
+],
+[
+"Grupların farklı istasyonlarda dönüşümlü çalışarak ortak bir ürün geliştirdiği teknik hangisidir?",
+"İstasyon tekniği",
+[
+"Münazara",
+"Akvaryum",
+"Gösteri",
+"Soru-cevap"
+],
+"İstasyon tekniğinde her grup sırayla bütün istasyonlarda çalışır."
+],
+[
+"Bir konunun iki karşıt grup tarafından savunulduğu ve jürinin karar verdiği teknik hangisidir?",
+"Münazara",
+[
+"Panel",
+"Sempozyum",
+"Forum",
+"Beyin fırtınası"
+],
+"Münazarada iki grup karşıt görüşleri savunur; jüri karar verir."
+],
+[
+"Gerçek ya da gerçeğe yakın bir durumun incelenip çözüm önerilerinin geliştirildiği yöntem hangisidir?",
+"Örnek olay",
+[
+"Gösterip yaptırma",
+"Anlatım",
+"Benzetim",
+"Drama"
+],
+"Örnek olay yöntemi gerçekçi bir durum üzerinde analiz ve karar vermeyi sağlar."
+],
+[
+"Bloom'un yenilenmiş taksonomisinde en üst bilişsel basamak hangisidir?",
+"Yaratma",
+[
+"Değerlendirme",
+"Çözümleme",
+"Uygulama",
+"Anlama"
+],
+"Yenilenmiş taksonomide basamaklar hatırlama, anlama, uygulama, çözümleme, değerlendirme ve yaratmadır."
+],
+[
+"\"Öğrenci, öğrendiği formülü daha önce görmediği bir problemde kullanır.\" davranışı Bloom'un hangi basamağındadır?",
+"Uygulama",
+[
+"Hatırlama",
+"Anlama",
+"Değerlendirme",
+"Yaratma"
+],
+"Bilgiyi yeni bir durumda kullanmak uygulama basamağıdır."
+],
+[
+"\"Öğrenci, iki farklı makaleyi belirlenen ölçütlere göre karşılaştırıp hangisinin daha güvenilir olduğuna karar verir.\" davranışı hangi basamaktadır?",
+"Değerlendirme",
+[
+"Uygulama",
+"Anlama",
+"Hatırlama",
+"Yaratma"
+],
+"Ölçütlere göre yargıda bulunmak değerlendirme basamağıdır."
+],
+[
+"Öğrencinin bir olayın nedenlerini parçalara ayırıp aralarındaki ilişkileri incelemesi Bloom'un hangi basamağıdır?",
+"Çözümleme",
+[
+"Hatırlama",
+"Uygulama",
+"Anlama",
+"Yaratma"
+],
+"Bütünü parçalara ayırıp ilişkileri görmek çözümleme (analiz) basamağıdır."
+],
+[
+"Öğretmenin bir deneyi önce kendisinin yapıp ardından öğrencilere uygulattığı yöntem hangisidir?",
+"Gösterip yaptırma",
+[
+"Anlatım",
+"Örnek olay",
+"Problem çözme",
+"Proje"
+],
+"Gösterip yaptırma yönteminde öğretmen önce gösterir, öğrenci sonra uygular."
+],
+[
+"Öğretmen merkezli olup kısa sürede çok bilgi aktarmaya uygun yöntem hangisidir?",
+"Anlatım",
+[
+"Proje",
+"Problem çözme",
+"Örnek olay",
+"Drama"
+],
+"Anlatım yöntemi öğretmen merkezlidir ve çok bilgiyi kısa sürede aktarır."
+],
+[
+"Öğrencilerin uzun süreli, gerçek yaşamla ilişkili bir ürün ortaya koyduğu yöntem hangisidir?",
+"Proje",
+[
+"Anlatım",
+"Soru-cevap",
+"Gösteri",
+"Benzetim"
+],
+"Proje yöntemi, gerçek yaşamla bağlantılı ürün odaklı uzun süreli çalışmadır."
+],
+[
+"Bir öğretmen \"Önce kuralı söyleyeyim, sonra örnek verelim\" diyorsa akıl yürütme biçimi hangisidir?",
+"Tümdengelim",
+[
+"Tümevarım",
+"Analoji",
+"Deneme-yanılma",
+"Sezgi"
+],
+"Genelden özele (kuraldan örneğe) akıl yürütme tümdengelimdir."
+],
+[
+"Buluş yoluyla öğretimin en çok desteklediği program düzenlemesi hangisidir?",
+"Sarmal program",
+[
+"Doğrusal program",
+"Modüler program",
+"Ders merkezli program",
+"Piramit program"
+],
+"Bruner'in buluş yoluyla öğretimi sarmal program anlayışıyla birlikte anılır."
+],
+[
+"Öğrencilerin bir rolü canlandırarak yaşayarak öğrendiği yöntem hangisidir?",
+"Drama",
+[
+"Anlatım",
+"Soru-cevap",
+"Gösteri",
+"Programlı öğretim"
+],
+"Drama, öğrencinin bir durumu canlandırarak deneyimlemesini sağlar."
+],
+[
+"Aşağıdakilerden hangisi bir öğretim stratejisidir?",
+"Araştırma-inceleme yoluyla öğretim",
+[
+"Beyin fırtınası",
+"Altı düşünme şapkası",
+"Balık kılçığı",
+"Akvaryum"
+],
+"Sunuş, buluş ve araştırma-inceleme stratejidir; diğerleri tekniktir."
+],
+[
+"Soru-cevap yönteminde öğretmenin soru sorduktan sonra öğrencilere düşünme süresi tanımasının temel amacı nedir?",
+"Daha çok öğrencinin nitelikli cevap vermesini sağlamak",
+[
+"Dersi uzatmak",
+"Öğrencileri cezalandırmak",
+"Yalnızca başarılı öğrencilere söz vermek",
+"Konuyu değiştirmek"
+],
+"Bekleme süresi cevapların niteliğini ve katılımı artırır."
+]
+]
+},
+{
+"t": "Sınıf yönetimi",
+"c": "#16a34a",
+"q": [
+[
+"Sorun ortaya çıktıktan sonra müdahale etmeye dayanan sınıf yönetimi yaklaşımı hangisidir?",
+"Tepkisel yaklaşım",
+[
+"Önleyici yaklaşım",
+"Gelişimsel yaklaşım",
+"Bütünsel yaklaşım",
+"Demokratik yaklaşım"
+],
+"Tepkisel yaklaşım istenmeyen davranış oluştuktan sonra harekete geçer."
+],
+[
+"Kuralları yılın başında öğrencilerle birlikte belirleyen öğretmen hangi yaklaşımı benimsemektedir?",
+"Önleyici yaklaşım",
+[
+"Tepkisel yaklaşım",
+"Geleneksel yaklaşım",
+"Otoriter yaklaşım",
+"Cezalandırıcı yaklaşım"
+],
+"Sorun çıkmadan önlem almak önleyici yaklaşımın özüdür."
+],
+[
+"Tahtaya yazı yazarken arkasındaki konuşmayı fark edip öğrencileri uyaran öğretmen Kounin'in hangi kavramını göstermektedir?",
+"Her şeyden haberdar olma",
+[
+"Örtüşme",
+"Akıcılık",
+"Grup uyarısı",
+"Mantıksal sonuç"
+],
+"Öğretmenin sınıfta olan her şeyin farkında olduğunu göstermesi her şeyden haberdar olmadır."
+],
+[
+"Bir grupla ilgilenirken başka bir öğrencinin sorusunu da yanıtlayan öğretmen Kounin'in hangi kavramını uygulamaktadır?",
+"Örtüşme",
+[
+"Her şeyden haberdar olma",
+"Grup uyarısı",
+"İvme",
+"Ben dili"
+],
+"Aynı anda birden çok işi yürütebilme örtüşmedir."
+],
+[
+"Ders akışını gereksiz kesintilerle bozmadan sürdürmek Kounin'e göre hangi kavramla ilgilidir?",
+"Akıcılık ve ivme",
+[
+"Örtüşme",
+"Grup uyarısı",
+"Atılganlık",
+"Mantıksal sonuç"
+],
+"Kounin derste akıcılığı ve ivmeyi korumayı önemli görür."
+],
+[
+"Net kurallar koyan, kuralları tutarlı biçimde uygulayan ve haklarını kararlılıkla savunan öğretmen hangi modeli uygular?",
+"Canter'in atılgan disiplin modeli",
+[
+"Glasser'in seçim kuramı",
+"Dreikurs'un mantıksal sonuçlar modeli",
+"Gordon'un etkili iletişim modeli",
+"Kounin'in grup yönetimi modeli"
+],
+"Atılgan disiplin (Canter) açık kurallar ve tutarlı yaptırımlara dayanır."
+],
+[
+"Öğrencinin davranışını kendisinin seçtiğini ve sonuçlarından sorumlu olduğunu savunan model hangisidir?",
+"Glasser'in seçim kuramı",
+[
+"Canter'in atılgan disiplini",
+"Kounin'in modeli",
+"Skinner'in davranış değiştirme modeli",
+"Gordon'un modeli"
+],
+"Glasser'e göre öğrenci davranışını seçer ve sorumluluğunu taşır."
+],
+[
+"Dreikurs'a göre istenmeyen davranışların altında yatan yanlış amaçlardan biri değildir?",
+"Başarılı olma",
+[
+"Dikkat çekme",
+"Güç gösterme",
+"İntikam alma",
+"Yetersizlik gösterme"
+],
+"Dreikurs'un dört yanlış amacı dikkat çekme, güç gösterme, intikam alma ve yetersizlik göstermedir."
+],
+[
+"Sürekli söz almadan konuşan ve öğretmenin ilgisini isteyen öğrencinin davranışı Dreikurs'a göre hangi yanlış amaçla açıklanır?",
+"Dikkat çekme",
+[
+"Güç gösterme",
+"İntikam alma",
+"Yetersizlik gösterme",
+"Kendini gerçekleştirme"
+],
+"Sürekli ilgi beklemek dikkat çekme amacına işaret eder."
+],
+[
+"\"Yapamam zaten\" diyerek görevi denemeden bırakan öğrenci Dreikurs'a göre hangi yanlış amaçla hareket etmektedir?",
+"Yetersizlik gösterme",
+[
+"Dikkat çekme",
+"Güç gösterme",
+"İntikam alma",
+"Saygı kazanma"
+],
+"Başarısızlıktan kaçmak için yetersiz görünmek bu amacın özelliğidir."
+],
+[
+"Ödevini yapmayan öğrencinin teneffüste ödevini tamamlaması gibi davranışın doğal sonucunu yaşatma hangi modele aittir?",
+"Dreikurs'un mantıksal sonuçlar modeli",
+[
+"Canter'in atılgan disiplini",
+"Kounin'in modeli",
+"Gordon'un modeli",
+"Glasser'in modeli"
+],
+"Davranışla ilişkili sonucu yaşatmak Dreikurs'un mantıksal sonuçlar yaklaşımıdır."
+],
+[
+"\"Ders sırasında konuştuğunda anlatmakta zorlanıyorum ve bu beni üzüyor.\" ifadesi hangisine örnektir?",
+"Ben dili",
+[
+"Sen dili",
+"Grup uyarısı",
+"Mantıksal sonuç",
+"Atılgan disiplin"
+],
+"Davranış, etkisi ve öğretmenin duygusu suçlamadan ifade edilmiştir."
+],
+[
+"\"Sen zaten hiç dinlemiyorsun!\" ifadesi hangi iletişim biçimine örnektir?",
+"Sen dili",
+[
+"Ben dili",
+"Etkin dinleme",
+"Empatik yanıt",
+"Grup uyarısı"
+],
+"Suçlayıcı ve genelleyici ifade sen dilidir."
+],
+[
+"Ben dili ve etkin dinleme kavramları hangi kuramcıyla ilişkilidir?",
+"Thomas Gordon",
+[
+"Jacob Kounin",
+"Lee Canter",
+"William Glasser",
+"Rudolf Dreikurs"
+],
+"Gordon, Öğretmen Etkililik Eğitimi'nde ben dili ve etkin dinlemeyi önerir."
+],
+[
+"Öğrencinin söylediğini anladığını göstermek için onun duygusunu yansıtarak yanıt vermek hangi beceridir?",
+"Etkin dinleme",
+[
+"Sen dili",
+"Grup uyarısı",
+"Örtüşme",
+"Atılganlık"
+],
+"Etkin dinlemede öğretmen öğrencinin mesajını ve duygusunu geri yansıtır."
+],
+[
+"Aşağıdakilerden hangisi sınıf yönetiminin boyutlarından biri değildir?",
+"Ders kitabı basımı",
+[
+"Fiziksel düzen",
+"Zaman yönetimi",
+"Davranış düzenleme",
+"İlişkiler ve iletişim"
+],
+"Ders kitabı basımı sınıf yönetiminin bir boyutu değildir."
+],
+[
+"Grup çalışması yapılacak bir derste sıraların U ya da küme düzenine getirilmesi sınıf yönetiminin hangi boyutuyla ilgilidir?",
+"Fiziksel düzen",
+[
+"Zaman yönetimi",
+"Plan ve program",
+"Davranış düzenleme",
+"Örtük program"
+],
+"Oturma düzeni fiziksel düzen boyutunun konusudur."
+],
+[
+"Ders sürelerinin etkinliklere uygun dağıtılması ve geçişlerde zaman kaybının önlenmesi hangi boyuttur?",
+"Zaman yönetimi",
+[
+"Fiziksel düzen",
+"İlişkiler",
+"Davranış düzenleme",
+"Ölçme"
+],
+"Etkinliklere yeterli süre ayırmak ve kaybı önlemek zaman yönetimidir."
+],
+[
+"Öğretmenin otoriteyi elinde tuttuğu, kuralların tek taraflı belirlendiği yaklaşım hangisidir?",
+"Geleneksel yaklaşım",
+[
+"Gelişimsel yaklaşım",
+"Önleyici yaklaşım",
+"Bütünsel yaklaşım",
+"Demokratik yaklaşım"
+],
+"Geleneksel yaklaşımda kural koyan ve uygulayan öğretmendir."
+],
+[
+"Öğrencinin gelişim özelliklerini dikkate alarak sınıf düzenini kuran yaklaşım hangisidir?",
+"Gelişimsel yaklaşım",
+[
+"Tepkisel yaklaşım",
+"Geleneksel yaklaşım",
+"Otoriter yaklaşım",
+"Cezacı yaklaşım"
+],
+"Gelişimsel yaklaşım öğrencinin yaşına ve gelişim düzeyine uygun düzenlemeyi esas alır."
+],
+[
+"Kounin'in \"grup uyarısı\" kavramı neyi ifade eder?",
+"Bütün öğrencilerin derse katılımını sağlayacak biçimde dikkatlerini canlı tutmayı",
+[
+"Yalnızca kuralı çiğneyen öğrenciyi cezalandırmayı",
+"Sınıfı gruplara ayırmayı",
+"Grup çalışmalarını yasaklamayı",
+"Veliye bilgi vermeyi"
+],
+"Grup uyarısında öğretmen bütün sınıfın dikkatini derse bağlı tutar."
+],
+[
+"Sınıf kurallarıyla ilgili hangisi doğrudur?",
+"Az sayıda, açık ve olumlu ifadelerle yazılmalıdır.",
+[
+"Olabildiğince çok sayıda olmalıdır.",
+"Yalnızca yasaklar biçiminde yazılmalıdır.",
+"Yıl içinde hiç gözden geçirilmemelidir.",
+"Öğrencilere duyurulmamalıdır."
+],
+"Etkili kurallar az, açık, olumlu ifadeli ve tutarlı biçimde uygulanır."
+],
+[
+"Öğretmenin istenmeyen bir davranışa göz teması ya da yakınlaşma gibi sözsüz bir müdahaleyle tepki vermesinin amacı nedir?",
+"Dersi kesmeden davranışı düzeltmek",
+[
+"Öğrenciyi cezalandırmak",
+"Dersi bitirmek",
+"Veliyi çağırmak",
+"Öğrenciyi sınıftan çıkarmak"
+],
+"Sözsüz müdahaleler ders akışını bozmadan davranışı düzeltmeyi amaçlar."
+],
+[
+"İstenmeyen davranış karşısında en önce başvurulması önerilen müdahale hangisidir?",
+"En az düzeydeki müdahale (göz teması, yakınlaşma)",
+[
+"Öğrenciyi sınıftan çıkarmak",
+"Veliyi hemen çağırmak",
+"Disiplin kuruluna sevk",
+"Ders notunu düşürmek"
+],
+"Müdahale en hafiften başlar ve gerekirse kademeli olarak artar."
+],
+[
+"Glasser'e göre öğrencilerin okulda karşılanması gereken temel ihtiyaçlarından biri hangisidir?",
+"Ait olma",
+[
+"Cezalandırılma",
+"Rekabet",
+"Sessizlik",
+"Ezber"
+],
+"Glasser'e göre ait olma, güç, özgürlük ve eğlence gibi ihtiyaçlar karşılanmalıdır."
+],
+[
+"Canter'in modelinde öğretmenin tavrı hangisiyle tanımlanır?",
+"Atılgan",
+[
+"Pasif",
+"Saldırgan",
+"İlgisiz",
+"Kayıtsız"
+],
+"Canter atılgan öğretmenin pasif ve saldırgan öğretmenden ayrıldığını vurgular."
+],
+[
+"Öğretmenin bir öğrenciye \"Lütfen şimdi kitabını aç\" demesi ve isteği kararlı bir ses tonuyla yinelemesi hangi modelin özelliğidir?",
+"Canter'in atılgan disiplini",
+[
+"Gordon'un etkin dinlemesi",
+"Dreikurs'un mantıksal sonuçları",
+"Glasser'in seçim kuramı",
+"Kounin'in örtüşme kavramı"
+],
+"Beklentiyi açık ve kararlı biçimde ifade etmek atılgan disiplinin özelliğidir."
+],
+[
+"Sınıf içi ilişkilerde öğretmenin öğrencilere karşı tutarlı, adil ve saygılı davranması hangi boyutla ilgilidir?",
+"İlişkiler ve iletişim",
+[
+"Fiziksel düzen",
+"Zaman yönetimi",
+"Plan ve program",
+"Ölçme"
+],
+"Öğretmen-öğrenci ilişkileri ve iletişim sınıf yönetiminin temel boyutudur."
+],
+[
+"Bütünsel sınıf yönetimi yaklaşımının temel özelliği nedir?",
+"Sınıf yönetiminin bütün boyutlarını birlikte ele alması",
+[
+"Yalnızca cezaya dayanması",
+"Yalnızca fiziksel düzenle ilgilenmesi",
+"Öğrenciyi süreç dışında tutması",
+"Sorun çıkınca müdahale etmesi"
+],
+"Bütünsel yaklaşım fiziksel, zaman, davranış ve ilişki boyutlarını bir arada düşünür."
+],
+[
+"Ders başlarken öğretmenin günün planını tahtaya yazması sınıf yönetiminde neye katkı sağlar?",
+"Belirsizliği azaltıp öğrencilerin derse yönelmesine",
+[
+"Öğrenci sayısını azaltmaya",
+"Notları yükseltmeye",
+"Ders süresini uzatmaya",
+"Ödevleri kaldırmaya"
+],
+"Plan ve beklentilerin açık olması önleyici sınıf yönetiminin bir parçasıdır."
+],
+[
+"Kounin'in sınıf yönetimi anlayışının temel vurgusu nedir?",
+"Sorunları önleyen etkili grup yönetimi",
+[
+"Ceza sisteminin sertleştirilmesi",
+"Öğrencinin bireysel terapisi",
+"Velinin sürece katılması",
+"Ders kitabı seçimi"
+],
+"Kounin, öğretmenin grup yönetimi becerileriyle sorunların önlenebileceğini savunur."
+],
+[
+"Bir öğrenci sürekli öğretmenle tartışıp otoritesini sınıyorsa Dreikurs'a göre hangi yanlış amaç söz konusudur?",
+"Güç gösterme",
+[
+"Dikkat çekme",
+"Yetersizlik gösterme",
+"İntikam alma",
+"Takdir edilme"
+],
+"Otoriteyle çatışmak güç gösterme amacına işaret eder."
+]
+]
+},
+{
+"t": "Program okuryazarlığı",
+"c": "#f59e0b",
+"q": [
+[
+"Kapsamı en geniş olan program türü hangisidir?",
+"Eğitim programı",
+[
+"Öğretim programı",
+"Ders programı",
+"Ünite planı",
+"Günlük plan"
+],
+"Eğitim programı okulun bütün planlı yaşantılarını kapsar; en geniş olanıdır."
+],
+[
+"Tyler'a göre bir programın dört temel ögesi hangileridir?",
+"Hedef, içerik, eğitim durumları, sınama durumları",
+[
+"Hedef, ölçek, rehberlik, yönetim",
+"İçerik, bina, öğretmen, kitap",
+"Amaç, kurul, müfredat, sınav",
+"Öğrenci, veli, öğretmen, yönetici"
+],
+"Tyler'ın modeli hedef, içerik, öğrenme yaşantıları ve değerlendirme ögelerine dayanır."
+],
+[
+"\"Nasıl öğretilecek?\" sorusuna cevap veren program ögesi hangisidir?",
+"Eğitim durumları",
+[
+"Hedef",
+"İçerik",
+"Sınama durumları",
+"Öğrenci profili"
+],
+"Yöntem, teknik ve etkinlikler eğitim durumları (öğrenme-öğretme süreci) ögesindedir."
+],
+[
+"\"Ne kadar öğrenildi?\" sorusuna cevap veren program ögesi hangisidir?",
+"Sınama durumları",
+[
+"Hedef",
+"İçerik",
+"Eğitim durumları",
+"Kazanım"
+],
+"Değerlendirme, sınama durumları ögesinde yer alır."
+],
+[
+"\"Ne öğretilecek?\" sorusuna cevap veren program ögesi hangisidir?",
+"Hedef / öğrenme çıktısı",
+[
+"Eğitim durumları",
+"Sınama durumları",
+"Ölçme aracı",
+"Ders kitabı"
+],
+"Hedefler, öğrencilere kazandırılacak davranışları belirtir."
+],
+[
+"Bir konunun program boyunca yalnızca bir kez işlendiği içerik düzenleme yaklaşımı hangisidir?",
+"Doğrusal",
+[
+"Sarmal",
+"Modüler",
+"Piramit",
+"Konsantrik"
+],
+"Doğrusal düzenlemede konular birbirini izler ve tekrar edilmez."
+],
+[
+"Aynı konunun farklı sınıflarda giderek derinleşen biçimde yeniden ele alındığı yaklaşım hangisidir?",
+"Sarmal",
+[
+"Doğrusal",
+"Modüler",
+"Basit",
+"Lineer"
+],
+"Sarmal düzenleme (Bruner) konuyu her seferinde daha derin işler."
+],
+[
+"Öğrencinin bağımsız birimleri kendi hızında tamamladığı içerik düzenleme yaklaşımı hangisidir?",
+"Modüler",
+[
+"Sarmal",
+"Doğrusal",
+"Piramit",
+"Konu merkezli"
+],
+"Modüler yaklaşımda içerik bağımsız modüllerden oluşur."
+],
+[
+"Okulda planlanmadan, okul kültürü yoluyla kazanılan tutum ve değerlere ne ad verilir?",
+"Örtük program",
+[
+"Resmî program",
+"İhmal edilen program",
+"Ders dışı program",
+"Ölçülen program"
+],
+"Örtük program planlanmadan kazanılan öğrenmeleri ifade eder."
+],
+[
+"Okulda öğretilmediği için öğrencilerin öğrenemediği konuları ifade eden kavram hangisidir?",
+"İhmal edilen (sıfır) program",
+[
+"Örtük program",
+"Resmî program",
+"Uygulanan program",
+"Ölçülen program"
+],
+"Öğretilmeyen ve bu nedenle öğrenilmeyenler sıfır programı oluşturur."
+],
+[
+"Türkiye Yüzyılı Maarif Modeli'nde \"kazanım\" yerine kullanılan kavram hangisidir?",
+"Öğrenme çıktısı",
+[
+"Hedef davranış",
+"Gösterge",
+"Yeterlik",
+"Erişi"
+],
+"Maarif Modeli'nin programlarında \"öğrenme çıktısı\" ifadesi kullanılır."
+],
+[
+"Tyler'ın program geliştirme modeli hangi tür bir modeldir?",
+"Hedef temelli",
+[
+"Öğrenci temelli",
+"Sorun temelli",
+"Değer temelli",
+"Kurum temelli"
+],
+"Tyler modeli hedeflerden yola çıkar; diğer ögeler hedeflere göre belirlenir."
+],
+[
+"Bir programın uygulanmadan önce küçük bir grupta denenmesine ne ad verilir?",
+"Pilot uygulama",
+[
+"Yaygınlaştırma",
+"Örtük program",
+"Program okuryazarlığı",
+"Ders dışı etkinlik"
+],
+"Pilot uygulama programın geniş ölçekte uygulanmadan önce denenmesidir."
+],
+[
+"Program ögelerinin birbiriyle ilişkisi için hangisi doğrudur?",
+"Ögeler birbirini etkileyen dinamik bir bütündür.",
+[
+"Her öge diğerlerinden bağımsızdır.",
+"Yalnızca içerik önemlidir.",
+"Değerlendirme en son ve ayrı düşünülür.",
+"Hedefler içeriğe göre sonradan yazılır."
+],
+"Hedef, içerik, süreç ve değerlendirme birbirini besleyen bir sistemdir."
+],
+[
+"Konu merkezli program tasarımlarının ortak özelliği nedir?",
+"Bilgi ve disiplin yapısını merkeze almaları",
+[
+"Öğrencinin ilgisini tek ölçüt saymaları",
+"Toplumsal sorunlardan yola çıkmaları",
+"Hiçbir içerik içermemeleri",
+"Yalnızca beceri öğretmeleri"
+],
+"Konu merkezli tasarımlar disiplinlerin bilgi yapısını esas alır."
+],
+[
+"Öğrencinin ilgi, ihtiyaç ve deneyimlerini temel alan program tasarımı hangisidir?",
+"Öğrenci merkezli tasarım",
+[
+"Konu merkezli tasarım",
+"Disiplin merkezli tasarım",
+"Geniş alan tasarımı",
+"Süreç tasarımı"
+],
+"Öğrenci merkezli tasarımlar öğrencinin ilgi ve ihtiyaçlarını esas alır."
+],
+[
+"Toplumun ve yaşamın sorunlarını merkeze alan program tasarımı hangisidir?",
+"Sorun (problem) merkezli tasarım",
+[
+"Konu merkezli tasarım",
+"Disiplin merkezli tasarım",
+"Öğrenci merkezli tasarım",
+"Bilim merkezli tasarım"
+],
+"Problem merkezli tasarım yaşam durumlarını ve toplumsal sorunları temel alır."
+],
+[
+"Öğretmenin öğretim programını okuyup amacını, ögelerini ve uygulamasını doğru anlayabilmesine ne ad verilir?",
+"Program okuryazarlığı",
+[
+"Ölçme okuryazarlığı",
+"Dijital okuryazarlık",
+"Medya okuryazarlığı",
+"Finansal okuryazarlık"
+],
+"Program okuryazarlığı öğretmenin programı yorumlayıp uygulayabilmesidir."
+],
+[
+"Bir öğretim programında öğrencilerin sınıfta yapacağı etkinliklerin yer aldığı bölüm hangi ögeyle ilişkilidir?",
+"Eğitim durumları",
+[
+"Hedefler",
+"Sınama durumları",
+"Ünite başlıkları",
+"Kaynakça"
+],
+"Etkinlikler öğrenme-öğretme sürecine, yani eğitim durumlarına aittir."
+],
+[
+"Sarmal program anlayışını öne süren eğitimci kimdir?",
+"Jerome Bruner",
+[
+"Ralph Tyler",
+"David Ausubel",
+"Hilda Taba",
+"John Dewey"
+],
+"Bruner'e göre her konu her yaşa uygun biçimde ve sarmal olarak öğretilebilir."
+],
+[
+"Program geliştirmede öğretmenlerin modele dahil edilmesini savunan ve tümevarımsal bir model öneren eğitimci kimdir?",
+"Hilda Taba",
+[
+"Ralph Tyler",
+"Benjamin Bloom",
+"Jean Piaget",
+"Edward Thorndike"
+],
+"Taba modeli öğretmenlerin katılımıyla aşağıdan yukarıya program geliştirmeyi önerir."
+],
+[
+"Bir programın amaçlarına ne ölçüde ulaştığının incelenmesine ne ad verilir?",
+"Program değerlendirme",
+[
+"Program tasarımı",
+"İhtiyaç analizi",
+"İçerik seçimi",
+"Ders planı"
+],
+"Program değerlendirme, programın etkililiği hakkında karar vermeyi amaçlar."
+],
+[
+"Program geliştirme sürecinin ilk aşaması genellikle hangisidir?",
+"İhtiyaç analizi",
+[
+"Değerlendirme",
+"Yaygınlaştırma",
+"Pilot uygulama",
+"Ders kitabı basımı"
+],
+"Program geliştirme, birey ve toplumun ihtiyaçlarının belirlenmesiyle başlar."
+],
+[
+"Okulun bahçesinde öğrencilerin sırayla temizlik yapmasının onlara sorumluluk kazandırması hangi program türüyle açıklanabilir?",
+"Örtük program",
+[
+"İhmal edilen program",
+"Ders programı",
+"Resmî ölçme programı",
+"Ünite planı"
+],
+"Planlanmamış biçimde kazanılan değerler örtük programın konusudur."
+],
+[
+"Ders programının kapsadığı alan için hangisi doğrudur?",
+"Bir dersin ünite ve haftalık planlarını kapsar.",
+[
+"Okulun bütün yaşantılarını kapsar.",
+"Bütün dersleri kapsar.",
+"Okul dışı etkinlikleri kapsar.",
+"Yalnızca sınav takvimini kapsar."
+],
+"Ders programı en dar kapsamlı programdır."
+],
+[
+"Hedeflerin taşıması gereken özelliklerden biri hangisidir?",
+"Gözlenebilir ve ölçülebilir olması",
+[
+"Belirsiz olması",
+"Yalnızca öğretmeni tanımlaması",
+"Çok genel olması",
+"Değerlendirmeden bağımsız olması"
+],
+"Hedefler öğrenciye dönük, açık ve ölçülebilir yazılmalıdır."
+],
+[
+"Bir öğretim programında içeriğin \"kolaydan zora\" sıralanması hangi ilkeye dayanır?",
+"İçerik düzenleme (sıralama) ilkesine",
+[
+"Ölçme ilkesine",
+"Yönetim ilkesine",
+"Rehberlik ilkesine",
+"Örtük program ilkesine"
+],
+"İçerik basitten karmaşığa, bilinenden bilinmeyene doğru sıralanır."
+],
+[
+"Maarif Modeli'nde okulun kendi ihtiyaçlarına göre etkinlik planlamasına olanak veren uygulama hangisidir?",
+"Okul temelli planlama",
+[
+"Merkezi sınav",
+"Doğrusal program",
+"Ders kitabı onayı",
+"Yatılılık"
+],
+"Okul temelli planlama, okula yerel ihtiyaçlara göre esneklik tanır."
+],
+[
+"Piramit içerik düzenleme yaklaşımının özelliği nedir?",
+"Geniş bir tabandan başlayıp giderek uzmanlaşma",
+[
+"Konuların hiç tekrar edilmemesi",
+"Bağımsız modüller",
+"Konuların rastgele sıralanması",
+"Yalnızca tek bir konunun öğretilmesi"
+],
+"Piramit yaklaşımında geniş temel bilgiden dar uzmanlık alanına doğru ilerlenir."
+],
+[
+"Öğretim programının resmî olarak onaylanmış ve yazılı hâline ne ad verilir?",
+"Resmî program",
+[
+"Örtük program",
+"İhmal edilen program",
+"Kişisel program",
+"Gizli program"
+],
+"Yazılı ve onaylı program resmî programdır."
+]
+]
+},
+{
+"t": "Ölçme ve değerlendirme",
+"c": "#7b5cff",
+"q": [
+[
+"Gözlem sonuçlarının sayı ya da sembollerle ifade edilmesine ne ad verilir?",
+"Ölçme",
+[
+"Değerlendirme",
+"Yorumlama",
+"Gözlem",
+"Not verme"
+],
+"Ölçme, gözlem sonucunu sayısal olarak ifade etmektir."
+],
+[
+"Ölçme sonuçlarının bir ölçütle karşılaştırılarak karar verilmesine ne ad verilir?",
+"Değerlendirme",
+[
+"Ölçme",
+"Gözlem",
+"Kayıt",
+"Puanlama"
+],
+"Değerlendirme, ölçme sonucunu ölçütle karşılaştırıp yargıya varmaktır."
+],
+[
+"Futbolcuların forma numaraları hangi ölçek türüne örnektir?",
+"Sınıflama",
+[
+"Sıralama",
+"Eşit aralıklı",
+"Oranlı",
+"Mutlak"
+],
+"Forma numarası yalnızca ad verir; büyüklük bildirmez."
+],
+[
+"Bir yarışmadaki birincilik, ikincilik ve üçüncülük dereceleri hangi ölçek türüdür?",
+"Sıralama",
+[
+"Sınıflama",
+"Eşit aralıklı",
+"Oranlı",
+"Mutlak"
+],
+"Dereceler sıra bildirir ama aralıkların eşit olduğunu göstermez."
+],
+[
+"Santigrat derece ile ölçülen sıcaklık hangi ölçek türüdür?",
+"Eşit aralıklı",
+[
+"Sınıflama",
+"Sıralama",
+"Oranlı",
+"Nominal"
+],
+"°C'de aralıklar eşittir ama mutlak sıfır yoktur."
+],
+[
+"Boy, kilo ve süre ölçümleri hangi ölçek türündedir?",
+"Oranlı",
+[
+"Eşit aralıklı",
+"Sıralama",
+"Sınıflama",
+"Nominal"
+],
+"Bu ölçümlerde mutlak sıfır vardır; oran kurulabilir."
+],
+[
+"Mutlak sıfır noktasının bulunduğu tek ölçek türü hangisidir?",
+"Oranlı ölçek",
+[
+"Eşit aralıklı ölçek",
+"Sıralama ölçeği",
+"Sınıflama ölçeği",
+"Likert ölçeği"
+],
+"Oranlı ölçekte sıfır, ölçülen özelliğin yokluğunu gösterir."
+],
+[
+"\"20 °C, 10 °C'nin iki katı sıcaktır.\" ifadesi neden yanlıştır?",
+"Eşit aralıklı ölçekte mutlak sıfır olmadığı için oran kurulamaz.",
+[
+"Sıcaklık sınıflama ölçeğidir.",
+"Sıcaklık sıralama ölçeğidir.",
+"Sıcaklık ölçülemez.",
+"İki sayı da tek sayıdır."
+],
+"Oran kurmak yalnızca oranlı ölçekte anlamlıdır."
+],
+[
+"Bir ölçme aracının ölçmek istediği özelliği doğru ölçmesine ne ad verilir?",
+"Geçerlik",
+[
+"Güvenirlik",
+"Kullanışlılık",
+"Objektiflik",
+"Ayırıcılık"
+],
+"Geçerlik, aracın amaçlanan özelliği ölçme derecesidir."
+],
+[
+"Bir ölçme aracının tutarlı sonuçlar vermesine ve tesadüfi hatalardan arınık olmasına ne ad verilir?",
+"Güvenirlik",
+[
+"Geçerlik",
+"Kapsam",
+"Ayırıcılık",
+"Güçlük"
+],
+"Güvenirlik ölçme sonuçlarının kararlılığı ve tutarlılığıdır."
+],
+[
+"Geçerlik ile güvenirlik arasındaki ilişki için hangisi doğrudur?",
+"Güvenirlik, geçerliğin ön koşuludur.",
+[
+"Geçerlik, güvenirliğin ön koşuludur.",
+"İkisi birbirinden tamamen bağımsızdır.",
+"Güvenilir her test geçerlidir.",
+"Geçerli bir test güvenilir olmayabilir."
+],
+"Güvenilir olmayan bir test geçerli olamaz; ama güvenilir bir test geçersiz olabilir."
+],
+[
+"Aynı test aynı gruba iki hafta arayla uygulanıp sonuçlar karşılaştırılıyorsa hangi güvenirlik türü hesaplanmaktadır?",
+"Test-tekrar test güvenirliği",
+[
+"Kapsam geçerliği",
+"Puanlayıcı güvenirliği",
+"Yapı geçerliği",
+"Ölçüt geçerliği"
+],
+"Zamana karşı kararlılık test-tekrar test yöntemiyle incelenir."
+],
+[
+"Bir sınavın soruların, öğretilen konuları dengeli biçimde temsil etmesi hangi geçerlik türüyle ilgilidir?",
+"Kapsam geçerliği",
+[
+"Yapı geçerliği",
+"Yordama geçerliği",
+"Test-tekrar test güvenirliği",
+"Puanlayıcı güvenirliği"
+],
+"Kapsam geçerliği soruların içeriği temsil etme derecesidir; belirtke tablosuyla sağlanır."
+],
+[
+"Kapsam geçerliğini sağlamak için sınav öncesi hazırlanan tabloya ne ad verilir?",
+"Belirtke tablosu",
+[
+"Frekans tablosu",
+"Rubrik",
+"Kontrol listesi",
+"Madde analizi tablosu"
+],
+"Belirtke tablosu konular ile hedefleri eşleştirerek soruların dağılımını planlar."
+],
+[
+"Öğretim sürecinin başında öğrencilerin hazır bulunuşluğunu belirlemek için yapılan değerlendirme hangisidir?",
+"Tanıma (tanılayıcı) değerlendirme",
+[
+"Biçimlendirme değerlendirmesi",
+"Düzey belirleme değerlendirmesi",
+"Norm dayanaklı değerlendirme",
+"Ürün değerlendirmesi"
+],
+"Süreç başında yapılan tanılayıcı değerlendirme ön bilgileri ortaya koyar."
+],
+[
+"Ünite ortasında not verilmeden yapılan ve eksikleri gidermeyi amaçlayan değerlendirme hangisidir?",
+"Biçimlendirme (izleme) değerlendirmesi",
+[
+"Düzey belirleme değerlendirmesi",
+"Tanıma değerlendirmesi",
+"Yerleştirme değerlendirmesi",
+"Norm dayanaklı değerlendirme"
+],
+"Biçimlendirme değerlendirmesi öğrenmeyi süreç içinde iyileştirmeyi amaçlar."
+],
+[
+"Dönem sonunda öğrencilere not vermek için yapılan sınav hangi değerlendirme türüdür?",
+"Düzey belirleme değerlendirmesi",
+[
+"Biçimlendirme değerlendirmesi",
+"Tanıma değerlendirmesi",
+"İzleme değerlendirmesi",
+"Öz değerlendirme"
+],
+"Süreç sonunda başarı düzeyini belirleyip not vermek düzey belirleme değerlendirmesidir."
+],
+[
+"\"70 puan ve üstü alan herkes geçer.\" ilkesine dayanan değerlendirme türü hangisidir?",
+"Ölçüt dayanaklı (mutlak) değerlendirme",
+[
+"Norm dayanaklı (bağıl) değerlendirme",
+"Tanıma değerlendirmesi",
+"Akran değerlendirmesi",
+"Öz değerlendirme"
+],
+"Önceden belirlenmiş ölçüte göre karar vermek mutlak değerlendirmedir."
+],
+[
+"\"Sınıfın en başarılı yüzde yirmisine A notu verilir.\" ilkesine dayanan değerlendirme türü hangisidir?",
+"Norm dayanaklı (bağıl) değerlendirme",
+[
+"Ölçüt dayanaklı değerlendirme",
+"Biçimlendirme değerlendirmesi",
+"Tanıma değerlendirmesi",
+"Portfolyo değerlendirmesi"
+],
+"Öğrencinin başarısını grubun başarısına göre belirlemek bağıl değerlendirmedir."
+],
+[
+"Bir maddenin güçlük indeksi (p) 0,90 ise bu madde için ne söylenebilir?",
+"Çok kolaydır.",
+[
+"Çok zordur.",
+"Orta güçlüktedir.",
+"Ayırt ediciliği çok yüksektir.",
+"Hatalı yazılmıştır."
+],
+"p, maddeyi doğru cevaplayanların oranıdır; yüksek p kolay madde demektir."
+],
+[
+"Madde ayırıcılık indeksi 0,45 olan bir madde için hangisi söylenebilir?",
+"Çok iyi ayırt edicidir.",
+[
+"Testten çıkarılmalıdır.",
+"Hiç ayırt edici değildir.",
+"Çok kolaydır.",
+"Çok zordur."
+],
+"Ayırıcılık 0,40 ve üzerindeyse madde çok iyi kabul edilir."
+],
+[
+"Bir madde, başarılı öğrencilerden çok başarısız öğrenciler tarafından doğru yanıtlanıyorsa ayırıcılık indeksi nasıldır?",
+"Negatif",
+[
+"1'e eşit",
+"0,40'ın üzerinde",
+"Pozitif ve yüksek",
+"0,50"
+],
+"Ters çalışan maddenin ayırıcılık indeksi negatiftir; madde düzeltilmeli ya da atılmalıdır."
+],
+[
+"Öğrencinin çalışmalarını belli bir süre boyunca bir dosyada toplayarak gelişimini gösteren değerlendirme aracı hangisidir?",
+"Portfolyo (ürün dosyası)",
+[
+"Çoktan seçmeli test",
+"Doğru-yanlış testi",
+"Eşleştirme testi",
+"Kısa cevaplı test"
+],
+"Portfolyo öğrencinin süreç içindeki gelişimini gösteren bir araçtır."
+],
+[
+"Bir performans görevini ölçütlere ve düzeylere göre puanlamak için kullanılan araç hangisidir?",
+"Dereceli puanlama anahtarı (rubrik)",
+[
+"Belirtke tablosu",
+"Frekans tablosu",
+"Sosyometri",
+"Anekdot kaydı"
+],
+"Rubrik, performansın farklı düzeylerini tanımlayan puanlama aracıdır."
+],
+[
+"Puanlayıcı öznelliğinin en fazla olduğu madde türü hangisidir?",
+"Uzun cevaplı yazılı yoklama",
+[
+"Çoktan seçmeli",
+"Doğru-yanlış",
+"Eşleştirme",
+"Kısa cevaplı"
+],
+"Uzun cevaplı sorularda puanlama puanlayıcıya göre değişebilir; güvenirlik düşebilir."
+],
+[
+"Şans başarısının en yüksek olduğu madde türü hangisidir?",
+"Doğru-yanlış",
+[
+"Çoktan seçmeli (5 seçenekli)",
+"Kısa cevaplı",
+"Uzun cevaplı",
+"Eşleştirme"
+],
+"İki seçenekli doğru-yanlış maddelerinde şansla doğru cevap olasılığı %50'dir."
+],
+[
+"Bir öğrencinin kendi çalışmasını belirli ölçütlerle değerlendirmesine ne ad verilir?",
+"Öz değerlendirme",
+[
+"Akran değerlendirmesi",
+"Bağıl değerlendirme",
+"Tanıma değerlendirmesi",
+"Norm değerlendirmesi"
+],
+"Öğrencinin kendi öğrenmesini değerlendirmesi öz değerlendirmedir."
+],
+[
+"Hedef tahtasında okların birbirine çok yakın ama merkezden uzak bir noktada toplanması ne anlama gelir?",
+"Güvenilir ama geçerli değil",
+[
+"Geçerli ama güvenilir değil",
+"Hem geçerli hem güvenilir",
+"Ne geçerli ne güvenilir",
+"Kullanışlı"
+],
+"Tutarlı ölçüm güvenirliği, merkezden sapma geçersizliği gösterir."
+],
+[
+"Bir testin farklı puanlayıcılar tarafından puanlandığında benzer sonuçlar vermesi hangi kavramla ilgilidir?",
+"Puanlayıcı güvenirliği (objektiflik)",
+[
+"Kapsam geçerliği",
+"Yordama geçerliği",
+"Madde güçlüğü",
+"Belirtke tablosu"
+],
+"Puanlayıcılar arası tutarlılık puanlama güvenirliğini gösterir."
+],
+[
+"Bir testin, öğrencilerin ileride göstereceği başarıyı doğru tahmin etmesi hangi geçerlik türüdür?",
+"Yordama geçerliği",
+[
+"Kapsam geçerliği",
+"Görünüş geçerliği",
+"Test-tekrar test güvenirliği",
+"İç tutarlılık"
+],
+"Yordama (tahmin) geçerliği ölçüt geçerliğinin bir türüdür."
+],
+[
+"Bir ölçme aracının uygulanmasının, puanlanmasının ve yorumlanmasının kolay ve ekonomik olmasına ne ad verilir?",
+"Kullanışlılık",
+[
+"Geçerlik",
+"Güvenirlik",
+"Ayırıcılık",
+"Kapsam"
+],
+"Kullanışlılık, aracın pratik ve ekonomik olmasıdır."
+]
+]
+},
+{
+"t": "Öğrenme psikolojisi",
+"c": "#0ea5a4",
+"q": [
+[
+"Öğrenme en doğru biçimde nasıl tanımlanır?",
+"Yaşantı yoluyla davranışta oluşan kalıcı değişiklik",
+[
+"Büyümeyle oluşan her değişiklik",
+"İlaç etkisiyle oluşan değişiklik",
+"Yorgunluğa bağlı geçici değişiklik",
+"Doğuştan gelen refleksler"
+],
+"Öğrenme yaşantı ürünüdür ve kalıcıdır; olgunlaşma, ilaç ya da yorgunluk etkisi öğrenme değildir."
+],
+[
+"Pavlov'un deneyinde yiyecek, köpeğin salyasını hiçbir öğrenme olmadan akıttığı için nedir?",
+"Koşulsuz uyarıcı",
+[
+"Koşullu uyarıcı",
+"Nötr uyarıcı",
+"Koşullu tepki",
+"Pekiştireç"
+],
+"Doğal olarak tepki doğuran uyarıcı koşulsuz uyarıcıdır."
+],
+[
+"Pavlov'un deneyinde yiyecekle eşleştirildikten sonra tek başına salya akıtan zil sesi nedir?",
+"Koşullu uyarıcı",
+[
+"Koşulsuz uyarıcı",
+"Nötr tepki",
+"Koşulsuz tepki",
+"Olumsuz pekiştireç"
+],
+"Eşleşme sonrası tepki doğuran nötr uyarıcı koşullu uyarıcıya dönüşür."
+],
+[
+"Zil sesine koşullanan köpeğin benzer bir çan sesine de salya akıtması hangi kavramla açıklanır?",
+"Uyarıcı genellemesi",
+[
+"Ayırt etme",
+"Sönme",
+"Kendiliğinden geri gelme",
+"Şekil verme"
+],
+"Benzer uyarıcılara aynı tepkiyi vermek genellemedir."
+],
+[
+"Koşullu uyarıcı koşulsuz uyarıcı olmadan sürekli verilirse koşullu tepkinin azalıp kaybolmasına ne ad verilir?",
+"Sönme",
+[
+"Genelleme",
+"Ayırt etme",
+"Pekiştirme",
+"Kayıt"
+],
+"Eşleşme kesilince tepkinin zayıflaması sönmedir."
+],
+[
+"Sönmüş bir koşullu tepkinin bir süre sonra kendiliğinden yeniden ortaya çıkmasına ne ad verilir?",
+"Kendiliğinden geri gelme",
+[
+"Genelleme",
+"Ayırt etme",
+"İleriye ket vurma",
+"Kavrayış"
+],
+"Dinlenme sonrası tepkinin geri dönmesi kendiliğinden geri gelmedir."
+],
+[
+"Davranışın ardından hoşa giden bir uyaranın verilmesiyle davranışın artması nedir?",
+"Olumlu pekiştirme",
+[
+"Olumsuz pekiştirme",
+"I. tip ceza",
+"II. tip ceza",
+"Sönme"
+],
+"Hoşa gideni eklemek ve davranışı artırmak olumlu pekiştirmedir."
+],
+[
+"Ödevlerini düzenli yapan öğrencinin hafta sonu ek ödevinin kaldırılması nedir?",
+"Olumsuz pekiştirme",
+[
+"Olumlu pekiştirme",
+"I. tip ceza",
+"II. tip ceza",
+"Sönme"
+],
+"Hoşa gitmeyen uyaranı kaldırıp davranışı artırmak olumsuz pekiştirmedir."
+],
+[
+"Derste konuşan öğrencinin teneffüs süresinin kısaltılması nedir?",
+"II. tip (olumsuz) ceza",
+[
+"I. tip (olumlu) ceza",
+"Olumsuz pekiştirme",
+"Olumlu pekiştirme",
+"Sönme"
+],
+"Hoşa gideni (teneffüs) almak ve davranışı azaltmak II. tip cezadır."
+],
+[
+"Kopya çeken öğrenciye ek ödev verilmesi nedir?",
+"I. tip (olumlu) ceza",
+[
+"II. tip ceza",
+"Olumsuz pekiştirme",
+"Olumlu pekiştirme",
+"Genelleme"
+],
+"Hoşa gitmeyeni (ek ödev) eklemek ve davranışı azaltmak I. tip cezadır."
+],
+[
+"Pekiştirme ile ceza arasındaki temel fark nedir?",
+"Pekiştirme davranışı artırır, ceza azaltır.",
+[
+"Pekiştirme her zaman ödüldür, ceza her zaman uyarıdır.",
+"Pekiştirme yalnızca olumsuzdur.",
+"Ceza davranışı artırır.",
+"İkisinin etkisi aynıdır."
+],
+"Pekiştirmenin amacı davranışı artırmak, cezanın amacı azaltmaktır."
+],
+[
+"Sönmeye en dirençli davranışı oluşturan pekiştirme tarifesi hangisidir?",
+"Değişken oranlı",
+[
+"Sabit oranlı",
+"Sabit aralıklı",
+"Değişken aralıklı",
+"Sürekli pekiştirme"
+],
+"Ne zaman pekiştireç geleceği bilinmediği için değişken oranlı tarife sönmeye en dirençlidir."
+],
+[
+"Şans oyunlarının bağımlılık yaratması hangi pekiştirme tarifesiyle açıklanır?",
+"Değişken oranlı",
+[
+"Sabit aralıklı",
+"Sabit oranlı",
+"Sürekli",
+"Değişken aralıklı"
+],
+"Ödül belirsiz sayıda denemeden sonra gelir: değişken oranlı tarife."
+],
+[
+"Her ay sonunda maaş alınması hangi pekiştirme tarifesine örnektir?",
+"Sabit aralıklı",
+[
+"Sabit oranlı",
+"Değişken oranlı",
+"Değişken aralıklı",
+"Sürekli"
+],
+"Belli bir süre geçince gelen pekiştireç sabit aralıklı tarifedir."
+],
+[
+"Öğretmenin habersiz kısa sınavlar yapması öğrencilerin düzenli çalışmasını hangi tarifeyle sağlar?",
+"Değişken aralıklı",
+[
+"Sabit aralıklı",
+"Sabit oranlı",
+"Değişken oranlı",
+"Sürekli"
+],
+"Belirsiz zamanlarda gelen değerlendirme değişken aralıklı tarifedir."
+],
+[
+"Edimsel koşullanma kuramının en önemli temsilcisi kimdir?",
+"B. F. Skinner",
+[
+"Ivan Pavlov",
+"Albert Bandura",
+"Jean Piaget",
+"Wolfgang Köhler"
+],
+"Skinner davranışın sonuçlarıyla şekillendiğini gösteren edimsel koşullanmayı geliştirdi."
+],
+[
+"Hedef davranışa yaklaşan her adımın pekiştirilerek karmaşık bir davranışın kazandırılmasına ne ad verilir?",
+"Şekil verme (biçimlendirme)",
+[
+"Sönme",
+"Genelleme",
+"Model alma",
+"Kavrayış"
+],
+"Ardışık yaklaşmaların pekiştirilmesi şekil vermedir."
+],
+[
+"Bandura'ya göre model almanın ilk süreci hangisidir?",
+"Dikkat",
+[
+"Hatırda tutma",
+"Uygulama",
+"Güdülenme",
+"Pekiştirme"
+],
+"Model alma dikkat, hatırda tutma, uygulama ve güdülenme süreçleriyle gerçekleşir."
+],
+[
+"Arkadaşının düzenli defteri için ödüllendirildiğini gören öğrencinin defterini özenle tutmaya başlaması nedir?",
+"Dolaylı pekiştirme",
+[
+"Olumsuz pekiştirme",
+"Klasik koşullanma",
+"Sönme",
+"Kavrayış"
+],
+"Başkasının ödüllendirilmesini görmek davranışı artırır: dolaylı pekiştirme."
+],
+[
+"Bireyin bir görevi başarıyla yapabileceğine olan inancına ne ad verilir?",
+"Öz yeterlik",
+[
+"Öz saygı",
+"Benlik kavramı",
+"Dışsal güdü",
+"Öğrenilmiş çaresizlik"
+],
+"Öz yeterlik Bandura'nın sosyal bilişsel kuramındaki temel kavramdır."
+],
+[
+"Davranış, birey ve çevrenin birbirini karşılıklı olarak etkilediğini savunan kavram hangisidir?",
+"Karşılıklı belirleyicilik",
+[
+"Klasik koşullanma",
+"Şekil verme",
+"Sönme",
+"Ayırt etme"
+],
+"Bandura'ya göre birey, davranış ve çevre karşılıklı etkileşim içindedir."
+],
+[
+"Bilgi işleme kuramına göre bilginin ilk girdiği bellek hangisidir?",
+"Duyusal kayıt",
+[
+"Kısa süreli bellek",
+"Uzun süreli bellek",
+"Epizodik bellek",
+"Örtük bellek"
+],
+"Uyarıcılar önce çok kısa süreli duyusal kayda girer."
+],
+[
+"Kapasitesi sınırlı olan ve bilginin üzerinde işlem yapıldığı bellek hangisidir?",
+"Kısa süreli (çalışan) bellek",
+[
+"Duyusal kayıt",
+"Uzun süreli bellek",
+"Anısal bellek",
+"İşlemsel bellek"
+],
+"Kısa süreli bellek yaklaşık 7±2 birimle sınırlıdır."
+],
+[
+"Bilginin duyusal kayıttan kısa süreli belleğe geçmesini sağlayan süreç hangisidir?",
+"Dikkat",
+[
+"Kodlama",
+"Geri getirme",
+"Unutma",
+"Sönme"
+],
+"Dikkat edilen uyarıcılar kısa süreli belleğe aktarılır."
+],
+[
+"Bilginin kısa süreli bellekten uzun süreli belleğe aktarılmasını sağlayan süreç hangisidir?",
+"Kodlama",
+[
+"Dikkat",
+"Algı",
+"Sönme",
+"Genelleme"
+],
+"Anlamlandırma ve ilişkilendirme ile bilgi uzun süreli belleğe kodlanır."
+],
+[
+"Öğrencinin telefon numarasını unutmamak için tekrar tekrar söylemesi hangi stratejidir?",
+"Tekrar",
+[
+"Kodlama",
+"Örgütleme",
+"Anlamlandırma",
+"Kavrayış"
+],
+"Tekrar, bilgiyi kısa süreli bellekte tutmanın yoludur."
+],
+[
+"Bir problemin çözümünün aniden fark edilmesine ne ad verilir?",
+"Kavrayış (içgörü)",
+[
+"Deneme-yanılma",
+"Sönme",
+"Klasik koşullanma",
+"Şekil verme"
+],
+"Gestalt kuramında çözümün ani olarak fark edilmesi kavrayıştır (Köhler)."
+],
+[
+"Yeni bilginin öğrencinin var olan bilgileriyle ilişkilendirilerek öğrenilmesine ne ad verilir?",
+"Anlamlı öğrenme",
+[
+"Ezber öğrenme",
+"Klasik koşullanma",
+"Sönme",
+"Kendiliğinden geri gelme"
+],
+"Ausubel'e göre anlamlı öğrenme yeni bilginin ön bilgiyle bağ kurmasıdır."
+],
+[
+"Önceki öğrenmenin yeni bir öğrenmeyi kolaylaştırmasına ne ad verilir?",
+"Olumlu transfer",
+[
+"Olumsuz transfer",
+"Geriye ket vurma",
+"İleriye ket vurma",
+"Sönme"
+],
+"Bir öğrenmenin diğerini kolaylaştırması olumlu transferdir."
+],
+[
+"Yeni öğrenilen bilginin eski bilgilerin hatırlanmasını zorlaştırmasına ne ad verilir?",
+"Geriye ket vurma",
+[
+"İleriye ket vurma",
+"Olumlu transfer",
+"Kavrayış",
+"Genelleme"
+],
+"Yeni öğrenme eskisini bozuyorsa geriye ket vurma söz konusudur."
+]
+]
+},
+{
+"t": "Gelişim psikolojisi",
+"c": "#ec4899",
+"q": [
+[
+"Gelişimin baştan ayağa doğru ilerlemesi hangi ilkeyle açıklanır?",
+"Sefalokaudal ilke",
+[
+"Proksimodistal ilke",
+"Genelden özele ilke",
+"Kritik dönem ilkesi",
+"Bireysel farklılık ilkesi"
+],
+"Bebek önce başını, sonra gövdesini, en son bacaklarını kontrol eder."
+],
+[
+"Bebeğin önce kollarını, sonra parmaklarını kontrol etmesi hangi ilkeyle açıklanır?",
+"İçten dışa (proksimodistal) ilke",
+[
+"Baştan ayağa ilke",
+"Kritik dönem ilkesi",
+"Olgunlaşma ilkesi",
+"Genelden özele ilke"
+],
+"Gelişim vücudun merkezinden uçlara doğru ilerler."
+],
+[
+"Piaget'ye göre nesne sürekliliği hangi dönemde kazanılır?",
+"Duyusal-motor dönem",
+[
+"İşlem öncesi dönem",
+"Somut işlemler dönemi",
+"Soyut işlemler dönemi",
+"Ergenlik dönemi"
+],
+"0–2 yaş arası duyusal-motor dönemde bebek göremediği nesnenin var olduğunu kavrar."
+],
+[
+"Dört yaşındaki çocuğun aynı miktardaki suyun ince uzun bardakta daha fazla olduğunu düşünmesi neyin göstergesidir?",
+"Korunumun henüz kazanılmamış olması",
+[
+"Nesne sürekliliğinin olmaması",
+"Soyut düşünmenin başlaması",
+"Tersine çevirebilmenin kazanılması",
+"Hipotez kurabilme"
+],
+"İşlem öncesi dönemde çocuk görünüşe göre karar verir; korunum yoktur."
+],
+[
+"\"Ay benimle birlikte yürüyor.\" diyen çocuğun düşüncesi hangi kavramla açıklanır?",
+"Benmerkezcilik",
+[
+"Korunum",
+"Tersine çevirebilme",
+"Sınıflama",
+"Hipotetik düşünme"
+],
+"Çocuğun olayları kendi bakış açısından yorumlaması benmerkezciliktir."
+],
+[
+"Çocuğun oyuncak bebeğinin üşüdüğünü düşünmesi hangi kavrama örnektir?",
+"Canlılık (animizm)",
+[
+"Korunum",
+"Nesne sürekliliği",
+"Sınıflama",
+"Ayrıştırma"
+],
+"Cansız varlıklara canlı özellikleri yüklemek animizmdir."
+],
+[
+"Piaget'ye göre korunum, tersine çevirebilme ve sınıflama hangi dönemde kazanılır?",
+"Somut işlemler dönemi",
+[
+"İşlem öncesi dönem",
+"Duyusal-motor dönem",
+"Soyut işlemler dönemi",
+"Yetişkinlik"
+],
+"7–11 yaş arası somut işlemler döneminde mantıksal işlemler somut nesnelerle yapılır."
+],
+[
+"Hipotez kurup sistematik olarak sınayabilme Piaget'ye göre hangi dönemin özelliğidir?",
+"Soyut işlemler dönemi",
+[
+"Somut işlemler dönemi",
+"İşlem öncesi dönem",
+"Duyusal-motor dönem",
+"Gizil dönem"
+],
+"11 yaş sonrası soyut işlemler döneminde hipotetik-tümdengelimsel düşünme gelişir."
+],
+[
+"Yeni bir bilgiyi var olan şemaya katarak anlamlandırmaya Piaget ne ad verir?",
+"Özümseme",
+[
+"Uyma",
+"Dengeleme",
+"İskele",
+"Yakınsal gelişim"
+],
+"Var olan şemaya yeni bilgiyi katmak özümsemedir."
+],
+[
+"Var olan şemanın yeni bilgiye göre değiştirilmesine Piaget ne ad verir?",
+"Uyma",
+[
+"Özümseme",
+"Dengeleme",
+"Korunum",
+"Benmerkezcilik"
+],
+"Şemanın değiştirilmesi ya da yeni şema oluşturulması uymadır."
+],
+[
+"Vygotsky'ye göre çocuğun tek başına yapabildiği ile yardımla yapabildiği arasındaki alana ne ad verilir?",
+"Yakınsal gelişim alanı",
+[
+"Kritik dönem",
+"Hazır bulunuşluk",
+"Dengeleme",
+"Özerklik"
+],
+"Öğretim en etkili biçimde yakınsal gelişim alanında gerçekleşir."
+],
+[
+"Öğretmenin öğrenciye başlangıçta çok destek verip öğrenci ustalaştıkça desteği azaltmasına ne ad verilir?",
+"İskele kurma",
+[
+"Özümseme",
+"Şekil verme",
+"Sönme",
+"Ben dili"
+],
+"İskele (scaffolding) geçici ve giderek azalan destek demektir."
+],
+[
+"Vygotsky'ye göre gelişimde en belirleyici etken hangisidir?",
+"Sosyal etkileşim ve dil",
+[
+"Yalnızca kalıtım",
+"Yalnızca olgunlaşma",
+"Ceza ve ödül",
+"Klasik koşullanma"
+],
+"Vygotsky gelişimin sosyal ve kültürel bağlamda gerçekleştiğini savunur."
+],
+[
+"Erikson'a göre 0–1 yaş arasındaki psikososyal çatışma hangisidir?",
+"Güvene karşı güvensizlik",
+[
+"Özerkliğe karşı utanç ve şüphe",
+"Girişimciliğe karşı suçluluk",
+"Çalışkanlığa karşı aşağılık",
+"Kimliğe karşı rol karmaşası"
+],
+"Bebeğin temel ihtiyaçları tutarlı karşılanırsa güven duygusu gelişir."
+],
+[
+"Erikson'a göre ilkokul çağındaki (6–12 yaş) psikososyal çatışma hangisidir?",
+"Çalışkanlığa karşı aşağılık duygusu",
+[
+"Kimliğe karşı rol karmaşası",
+"Girişimciliğe karşı suçluluk",
+"Güvene karşı güvensizlik",
+"Yakınlığa karşı yalıtılmışlık"
+],
+"Okul çağında başarı deneyimleri çalışkanlık duygusunu geliştirir."
+],
+[
+"\"Ben kimim, ne olacağım?\" sorularıyla meşgul olan ergen Erikson'a göre hangi dönemdedir?",
+"Kimliğe karşı rol karmaşası",
+[
+"Çalışkanlığa karşı aşağılık",
+"Yakınlığa karşı yalıtılmışlık",
+"Üretkenliğe karşı durgunluk",
+"Özerkliğe karşı utanç"
+],
+"Ergenlikte temel görev tutarlı bir kimlik oluşturmaktır."
+],
+[
+"Kendi kendine giyinmek isteyen iki yaşındaki çocuk Erikson'a göre hangi dönemdedir?",
+"Özerkliğe karşı utanç ve şüphe",
+[
+"Güvene karşı güvensizlik",
+"Girişimciliğe karşı suçluluk",
+"Çalışkanlığa karşı aşağılık",
+"Kimliğe karşı rol karmaşası"
+],
+"1–3 yaşta çocuk bağımsız davranmak ister; desteklenirse özerklik gelişir."
+],
+[
+"Erikson'a göre okul öncesi dönemdeki (3–6 yaş) psikososyal çatışma hangisidir?",
+"Girişimciliğe karşı suçluluk",
+[
+"Özerkliğe karşı utanç",
+"Çalışkanlığa karşı aşağılık",
+"Güvene karşı güvensizlik",
+"Kimliğe karşı rol karmaşası"
+],
+"Çocuk yeni etkinlikler başlatmak ister; engellenirse suçluluk duyar."
+],
+[
+"Erikson'a göre yaşlılık dönemindeki psikososyal çatışma hangisidir?",
+"Benlik bütünlüğüne karşı umutsuzluk",
+[
+"Üretkenliğe karşı durgunluk",
+"Yakınlığa karşı yalıtılmışlık",
+"Kimliğe karşı rol karmaşası",
+"Güvene karşı güvensizlik"
+],
+"Yaşamını anlamlı bulan birey benlik bütünlüğüne ulaşır."
+],
+[
+"Kohlberg'e göre cezadan kaçınmak için kurallara uyan çocuk hangi evrededir?",
+"Ceza ve itaat",
+[
+"Saf çıkar",
+"İyi çocuk",
+"Kanun ve düzen",
+"Sosyal sözleşme"
+],
+"Gelenek öncesi düzeyin ilk evresinde doğru, cezalandırılmayan davranıştır."
+],
+[
+"\"Bana iyilik yaparsa ben de ona yaparım.\" düşüncesi Kohlberg'e göre hangi evrededir?",
+"Saf çıkar (karşılıklı çıkar)",
+[
+"Ceza ve itaat",
+"İyi çocuk",
+"Kanun ve düzen",
+"Evrensel etik ilkeler"
+],
+"Al-ver ilişkisine dayalı ahlak gelenek öncesi düzeyin ikinci evresidir."
+],
+[
+"Başkalarının onayını kazanmak için \"iyi çocuk\" olmaya çalışan birey Kohlberg'e göre hangi evrededir?",
+"İyi çocuk (kişiler arası uyum)",
+[
+"Kanun ve düzen",
+"Saf çıkar",
+"Sosyal sözleşme",
+"Ceza ve itaat"
+],
+"Geleneksel düzeyin ilk evresinde onay kazanmak önemlidir."
+],
+[
+"\"Herkes kurallara uymazsa toplum düzeni bozulur.\" düşüncesi Kohlberg'e göre hangi evrededir?",
+"Kanun ve düzen",
+[
+"İyi çocuk",
+"Saf çıkar",
+"Evrensel etik ilkeler",
+"Ceza ve itaat"
+],
+"Toplumsal düzeni korumak için kurallara uymak geleneksel düzeyin dördüncü evresidir."
+],
+[
+"Yasaların toplumun ortak yararı için değiştirilebileceğini düşünen birey Kohlberg'e göre hangi evrededir?",
+"Sosyal sözleşme",
+[
+"Kanun ve düzen",
+"İyi çocuk",
+"Saf çıkar",
+"Ceza ve itaat"
+],
+"Gelenek sonrası düzeyde kurallar toplumsal sözleşme olarak görülür."
+],
+[
+"Freud'a göre cinsel enerjinin bastırıldığı ve çocuğun okul, arkadaşlık gibi etkinliklere yöneldiği dönem hangisidir?",
+"Gizil dönem",
+[
+"Oral dönem",
+"Anal dönem",
+"Fallik dönem",
+"Genital dönem"
+],
+"Yaklaşık 6–12 yaş arası gizil dönemdir."
+],
+[
+"Bir özelliğin kazanılması için en uygun zaman dilimine ne ad verilir?",
+"Kritik dönem",
+[
+"Hazır bulunuşluk",
+"Olgunlaşma",
+"Yakınsal gelişim",
+"Dengeleme"
+],
+"Kritik dönemde belirli bir gelişim en kolay gerçekleşir."
+],
+[
+"Bireyin yeni bir öğrenme için gerekli bilişsel, duyuşsal ve fiziksel yeterliğe sahip olmasına ne ad verilir?",
+"Hazır bulunuşluk",
+[
+"Kritik dönem",
+"Olgunlaşma",
+"Benmerkezcilik",
+"Özerklik"
+],
+"Hazır bulunuşluk, yeni öğrenmeye başlamak için gereken ön koşulları kapsar."
+],
+[
+"Kalıtımın belirlediği, öğrenmeden bağımsız biyolojik değişimlere ne ad verilir?",
+"Olgunlaşma",
+[
+"Öğrenme",
+"Gelişim görevi",
+"Sosyalleşme",
+"Kültürlenme"
+],
+"Olgunlaşma, organizmanın doğal büyüme süreciyle ilgilidir."
+],
+[
+"Bir sınıftaki öğrencilerin aynı yaşta olmalarına rağmen farklı hızlarda gelişmesi hangi gelişim ilkesini gösterir?",
+"Bireysel farklılıklar",
+[
+"Sefalokaudal ilke",
+"Proksimodistal ilke",
+"Kritik dönem",
+"Sürekliliğin olmaması"
+],
+"Gelişim herkeste aynı sırayla ama farklı hızla ilerler."
+],
+[
+"Piaget'ye göre bilişsel gelişim dönemlerinin sırası için hangisi doğrudur?",
+"Duyusal-motor, işlem öncesi, somut işlemler, soyut işlemler",
+[
+"İşlem öncesi, duyusal-motor, soyut işlemler, somut işlemler",
+"Somut işlemler, işlem öncesi, duyusal-motor, soyut işlemler",
+"Duyusal-motor, somut işlemler, işlem öncesi, soyut işlemler",
+"Soyut işlemler, somut işlemler, işlem öncesi, duyusal-motor"
+],
+"Dönemler değişmez bir sırayla ilerler."
+]
+]
+},
+{
+"t": "Rehberlik",
+"c": "#6366f1",
+"q": [
+[
+"Rehberliğin en doğru tanımı hangisidir?",
+"Bireyin kendini tanıması ve gizil güçlerini geliştirmesi için yapılan sistemli ve profesyonel yardım",
+[
+"Öğrenciye ne yapması gerektiğini söyleme",
+"Yalnızca sorunlu öğrencilere verilen ceza",
+"Sınav sonuçlarını açıklama",
+"Disiplin kurulunun işlemleri"
+],
+"Rehberlik yol göstermedir; karar bireye aittir."
+],
+[
+"Rehberlik hizmetlerinden yararlanmanın bireyin isteğine bağlı olması hangi ilkedir?",
+"Gönüllülük",
+[
+"Gizlilik",
+"Süreklilik",
+"Herkes için olma",
+"İş birliği"
+],
+"Rehberlik zorla değil bireyin isteğiyle yapılır."
+],
+[
+"Danışmanın danışanla ilgili bilgileri izinsiz paylaşmaması hangi ilkedir?",
+"Gizlilik",
+[
+"Gönüllülük",
+"Süreklilik",
+"Bireye saygı",
+"Herkes için olma"
+],
+"Gizlilik temel ilkedir; ancak danışanın ya da başkasının hayati tehlikesi gibi sınırları vardır."
+],
+[
+"Rehberlik hizmetlerinin yalnızca sorunlu öğrencilere değil bütün öğrencilere yönelik olması hangi ilkedir?",
+"Herkes için olma",
+[
+"Gizlilik",
+"Gönüllülük",
+"Süreklilik",
+"Bireysellik"
+],
+"Rehberlik bütün bireylere yöneliktir."
+],
+[
+"Öğrencinin ders çalışma alışkanlıkları ve okul başarısıyla ilgili rehberlik hangi alandadır?",
+"Eğitsel rehberlik",
+[
+"Mesleki rehberlik",
+"Kişisel-sosyal rehberlik",
+"Krize müdahale",
+"Sevk"
+],
+"Akademik başarı ve okula uyum eğitsel rehberliğin konusudur."
+],
+[
+"Öğrencinin ilgi ve yeteneklerine uygun meslek seçmesine yardım hangi rehberlik alanıdır?",
+"Mesleki rehberlik",
+[
+"Eğitsel rehberlik",
+"Kişisel-sosyal rehberlik",
+"Krize müdahale",
+"Konsültasyon"
+],
+"Meslek seçimi ve kariyer planlama mesleki rehberliğin konusudur."
+],
+[
+"Arkadaş ilişkilerinde zorlanan öğrenciye verilen destek hangi rehberlik alanıdır?",
+"Kişisel-sosyal rehberlik",
+[
+"Eğitsel rehberlik",
+"Mesleki rehberlik",
+"Yerleştirme",
+"İzleme"
+],
+"Kişisel uyum ve sosyal ilişkiler kişisel-sosyal rehberliğin konusudur."
+],
+[
+"Sorun ortaya çıkmadan önce öğrencileri bilgilendiren seminerler rehberliğin hangi işlevidir?",
+"Önleyici",
+[
+"İyileştirici",
+"Krize müdahale",
+"Sevk",
+"İzleme"
+],
+"Sorun oluşmadan önlem almak önleyici işlevdir."
+],
+[
+"Bireyin güçlü yönlerini daha da geliştirmeye yönelik çalışmalar rehberliğin hangi işlevidir?",
+"Geliştirici",
+[
+"Önleyici",
+"İyileştirici",
+"Krize müdahale",
+"Sevk"
+],
+"Geliştirici işlev bireyin potansiyelini en üst düzeye çıkarmayı amaçlar."
+],
+[
+"Ortaya çıkmış bir sorunun çözümüne yönelik yardım rehberliğin hangi işlevidir?",
+"İyileştirici (çare bulucu)",
+[
+"Önleyici",
+"Geliştirici",
+"Yerleştirme",
+"Bilgi verme"
+],
+"Var olan sorunu gidermeye çalışmak iyileştirici işlevdir."
+],
+[
+"Okulda deprem ya da kayıp gibi ani bir olay sonrası yapılan psikolojik destek hangi işlevdir?",
+"Krize müdahale",
+[
+"Önleyici",
+"Geliştirici",
+"Yöneltme",
+"Bilgi verme"
+],
+"Ani ve travmatik durumlarda verilen destek krize müdahaledir."
+],
+[
+"Okulda çözülemeyen bir sorun nedeniyle öğrencinin Rehberlik ve Araştırma Merkezine yönlendirilmesi hangi hizmettir?",
+"Sevk",
+[
+"Yerleştirme",
+"İzleme",
+"Konsültasyon",
+"Bilgi verme"
+],
+"Okul dışındaki uzman kuruma yönlendirme sevktir."
+],
+[
+"Öğrencinin ilgisine uygun bir kulübe ya da programa yerleştirilmesi hangi hizmettir?",
+"Yöneltme ve yerleştirme",
+[
+"Sevk",
+"Konsültasyon",
+"Krize müdahale",
+"Araştırma"
+],
+"Okul içindeki uygun etkinlik ya da programa yerleştirme bu hizmettir."
+],
+[
+"Rehber öğretmenin bir öğrenci hakkında sınıf öğretmeni ve veliye danışmanlık yapması hangi hizmettir?",
+"Konsültasyon (müşavirlik)",
+[
+"Sevk",
+"Bireyi tanıma",
+"İzleme",
+"Yerleştirme"
+],
+"Öğrenciyle ilgili kişilere uzman desteği vermek konsültasyondur."
+],
+[
+"Rehberlik hizmeti alan öğrencinin sonraki gelişiminin takip edilmesi hangi hizmettir?",
+"İzleme",
+[
+"Sevk",
+"Yerleştirme",
+"Bilgi verme",
+"Konsültasyon"
+],
+"Verilen hizmetin etkisini ve öğrencinin durumunu takip etmek izlemedir."
+],
+[
+"Grup içindeki ilişkileri, sevilen ve dışlanan bireyleri belirlemeye yarayan teknik hangisidir?",
+"Sosyometri",
+[
+"Anekdot kaydı",
+"Otobiyografi",
+"Kimdir bu?",
+"Zeka testi"
+],
+"Sosyometri grup içi ilişkileri ve sosyal yapıyı gösterir."
+],
+[
+"Öğretmenin bir öğrencinin dikkat çeken davranışını olduğu gibi, yorum katmadan kaydetmesine ne ad verilir?",
+"Anekdot kaydı",
+[
+"Sosyometri",
+"Otobiyografi",
+"Envanter",
+"Derecelendirme ölçeği"
+],
+"Anekdot kaydı gözlenen davranışın nesnel olarak yazılmasıdır."
+],
+[
+"Öğrencilere verilen özelliklere hangi arkadaşlarının uyduğunu yazdıran teknik hangisidir?",
+"Kimdir bu?",
+[
+"Sosyometri",
+"Otobiyografi",
+"Anekdot kaydı",
+"Problem tarama listesi"
+],
+"Kimdir bu tekniği akranların birbirini nasıl algıladığını gösterir."
+],
+[
+"Aşağıdakilerden hangisi test dışı bir bireyi tanıma tekniğidir?",
+"Otobiyografi",
+[
+"Yetenek testi",
+"Başarı testi",
+"Zeka testi",
+"Kişilik testi"
+],
+"Otobiyografi, gözlem, sosyometri ve görüşme test dışı tekniklerdir."
+],
+[
+"Danışan merkezli yaklaşımı geliştiren ve koşulsuz kabulü vurgulayan kuramcı kimdir?",
+"Carl Rogers",
+[
+"Albert Ellis",
+"John Holland",
+"Donald Super",
+"Sigmund Freud"
+],
+"Rogers koşulsuz kabul, empati ve tutarlılığı temel koşullar olarak görür."
+],
+[
+"Bireyin olaylardan değil olaylarla ilgili düşüncelerinden etkilendiğini savunan ABC modeli kime aittir?",
+"Albert Ellis",
+[
+"Carl Rogers",
+"John Holland",
+"Erik Erikson",
+"B. F. Skinner"
+],
+"Ellis'in akılcı duygusal davranışçı yaklaşımı ABC modeline dayanır."
+],
+[
+"Altı mesleki kişilik tipi (gerçekçi, araştırmacı, sanatçı, sosyal, girişimci, geleneksel) tanımlayan kuramcı kimdir?",
+"John Holland",
+[
+"Donald Super",
+"Carl Rogers",
+"Eli Ginzberg",
+"Albert Ellis"
+],
+"Holland'a göre birey kişilik tipine uygun meslekte daha başarılı ve doyumlu olur."
+],
+[
+"Mesleki gelişimin yaşam boyu evrelerle sürdüğünü savunan kuramcı kimdir?",
+"Donald Super",
+[
+"John Holland",
+"Carl Rogers",
+"Albert Ellis",
+"Jean Piaget"
+],
+"Super mesleki gelişimi büyüme, araştırma, yerleşme, sürdürme ve çözülme evreleriyle açıklar."
+],
+[
+"Rogers'a göre danışmanın danışanı yargılamadan olduğu gibi kabul etmesine ne ad verilir?",
+"Koşulsuz kabul",
+[
+"Empati",
+"Yüzleştirme",
+"Yorumlama",
+"Yönlendirme"
+],
+"Koşulsuz olumlu kabul danışan merkezli yaklaşımın temelidir."
+],
+[
+"Danışmanın danışanın duygularını onun gözünden anlayabilmesine ne ad verilir?",
+"Empati",
+[
+"Sempati",
+"Koşulsuz kabul",
+"Yansıtma",
+"Özetleme"
+],
+"Empati, kendini karşısındakinin yerine koyarak onu anlamaktır."
+],
+[
+"Öğrencilere meslekler, okullar ve olanaklar hakkında bilgi sağlanması hangi hizmettir?",
+"Bilgi verme",
+[
+"Sevk",
+"Konsültasyon",
+"İzleme",
+"Psikolojik danışma"
+],
+"Eğitsel ve mesleki seçimler için bilgi sağlamak bilgi verme hizmetidir."
+],
+[
+"Psikolojik danışma ile rehberlik arasındaki ilişki için hangisi doğrudur?",
+"Psikolojik danışma, rehberlik hizmetlerinin merkezinde yer alan bir hizmettir.",
+[
+"İkisi tamamen aynıdır.",
+"Rehberlik, psikolojik danışmanın bir alt türüdür.",
+"Psikolojik danışmayı her öğretmen yapar.",
+"Psikolojik danışma yalnızca grupla yapılır."
+],
+"Psikolojik danışma uzman tarafından yapılan, rehberliğin çekirdek hizmetidir."
+],
+[
+"Sınıf öğretmeninin rehberlik hizmetlerindeki rolü için hangisi doğrudur?",
+"Öğrencileri tanıyıp gerektiğinde rehber öğretmene yönlendirir.",
+[
+"Psikolojik danışma yapar.",
+"Psikolojik test uygular ve yorumlar.",
+"Öğrenciyi doğrudan hastaneye sevk eder.",
+"Rehberlik hizmetlerinde hiçbir rol almaz."
+],
+"Sınıf öğretmeni rehberliğin önemli bir paydaşıdır ama uzman hizmetlerini yapmaz."
+],
+[
+"Rehberlikte \"bireye saygı\" ilkesi ne anlama gelir?",
+"Bireyin kendi kararlarını verme hakkına saygı duyulması",
+[
+"Danışmanın kararı danışan adına vermesi",
+"Bilgilerin herkesle paylaşılması",
+"Yalnızca başarılı öğrencilere hizmet verilmesi",
+"Rehberliğin zorunlu tutulması"
+],
+"Rehberlik bireye karar vermesinde yardım eder; kararı onun yerine vermez."
+],
+[
+"Rehberlik hizmetlerinin okula başlamadan mezuniyete kadar kesintisiz sürmesi hangi ilkedir?",
+"Süreklilik",
+[
+"Gönüllülük",
+"Gizlilik",
+"Bireye saygı",
+"Herkes için olma"
+],
+"Rehberlik belli bir anla sınırlı değildir; öğrencinin eğitim yaşamı boyunca sürer."
+]
+]
+},
+{
+"t": "Eğitim ve öğretim teknolojileri",
+"c": "#b45309",
+"q": [
+[
+"Dale'in yaşantı konisinin en altında hangi yaşantılar yer alır?",
+"Doğrudan amaçlı yaşantılar",
+[
+"Sözel semboller",
+"Görsel semboller",
+"Filmler",
+"Sergiler"
+],
+"Koninin tabanı en somut ve kalıcı olan doğrudan yaşantılardır."
+],
+[
+"Dale'in yaşantı konisinde en soyut yaşantılar hangileridir?",
+"Sözel semboller",
+[
+"Doğrudan amaçlı yaşantılar",
+"Model ve benzetimler",
+"Gösteriler",
+"Dramatizasyon"
+],
+"Koninin tepesinde en soyut olan sözel semboller yer alır."
+],
+[
+"Dale'in konisine göre aşağıdakilerden hangisi en kalıcı öğrenmeyi sağlar?",
+"Öğrencinin deneyi kendisinin yapması",
+[
+"Öğretmenin konuyu anlatması",
+"Öğrencinin ders kitabını okuması",
+"Öğrencinin bir grafik incelemesi",
+"Öğrencinin bir film izlemesi"
+],
+"Yaparak yaşayarak öğrenme en somut ve kalıcı yaşantıdır."
+],
+[
+"ADDIE öğretim tasarım modelinin ilk aşaması hangisidir?",
+"Analiz",
+[
+"Tasarım",
+"Geliştirme",
+"Uygulama",
+"Değerlendirme"
+],
+"ADDIE: Analiz, Tasarım, Geliştirme, Uygulama, Değerlendirme."
+],
+[
+"ADDIE modelinde öğretim materyallerinin üretildiği aşama hangisidir?",
+"Geliştirme",
+[
+"Analiz",
+"Tasarım",
+"Uygulama",
+"Değerlendirme"
+],
+"Materyallerin hazırlanması geliştirme aşamasında yapılır."
+],
+[
+"ADDIE modelinde hedeflerin yazıldığı ve öğretim stratejilerinin belirlendiği aşama hangisidir?",
+"Tasarım",
+[
+"Analiz",
+"Geliştirme",
+"Uygulama",
+"Değerlendirme"
+],
+"Tasarım aşamasında hedefler ve strateji planlanır."
+],
+[
+"Materyal ve ortam seçimine odaklanan, adları baş harflerinden oluşan öğretim tasarım modeli hangisidir?",
+"ASSURE",
+[
+"ADDIE",
+"SAMR",
+"TPACK",
+"ARCS"
+],
+"ASSURE modeli öğrenci analizi, hedef, yöntem-materyal seçimi, kullanım, katılım ve değerlendirmeyi kapsar."
+],
+[
+"SAMR modelinde kâğıt yerine aynı görevin dijital belgeyle yapılması hangi düzeydir?",
+"Yerine koyma",
+[
+"Geliştirme",
+"Değiştirme",
+"Yeniden tanımlama",
+"Dönüştürme"
+],
+"İşlevsel bir değişiklik olmadan aracın değişmesi yerine koymadır."
+],
+[
+"SAMR modelinde teknolojisiz mümkün olmayan yeni görevlerin tasarlanması hangi düzeydir?",
+"Yeniden tanımlama",
+[
+"Yerine koyma",
+"Geliştirme",
+"Değiştirme",
+"İyileştirme"
+],
+"En üst düzey, teknolojinin yeni öğrenme görevlerini mümkün kılmasıdır."
+],
+[
+"SAMR modelinin ilk iki basamağı hangi grupta yer alır?",
+"İyileştirme",
+[
+"Dönüştürme",
+"Yeniden tanımlama",
+"Tasarım",
+"Analiz"
+],
+"Yerine koyma ve geliştirme iyileştirme; değiştirme ve yeniden tanımlama dönüştürme grubundadır."
+],
+[
+"TPACK modeli hangi üç bilgi alanının kesişimini ifade eder?",
+"Teknoloji, pedagoji, alan bilgisi",
+[
+"Teknoloji, psikoloji, kültür",
+"Tasarım, program, kitap",
+"Ölçme, değerlendirme, rehberlik",
+"Pedagoji, yönetim, mevzuat"
+],
+"TPACK, teknolojik pedagojik alan bilgisini ifade eder (Mishra ve Koehler)."
+],
+[
+"Mayer'in çoklu ortam ilkesine göre hangisi daha etkili öğrenme sağlar?",
+"Kelime ve görselin birlikte sunulması",
+[
+"Yalnızca metin sunulması",
+"Yalnızca müzik kullanılması",
+"Görselin metinden ayrı sayfada verilmesi",
+"Gereksiz ayrıntıların eklenmesi"
+],
+"Sözel ve görsel bilgi birlikte sunulduğunda öğrenme artar."
+],
+[
+"Mayer'in yakınlık ilkesine göre ilgili metin ve görsel nasıl sunulmalıdır?",
+"Birbirine yakın",
+[
+"Ayrı sayfalarda",
+"Farklı derslerde",
+"Yalnızca sözlü",
+"Rastgele"
+],
+"İlgili metin ve görselin yan yana olması bilişsel yükü azaltır."
+],
+[
+"Mayer'e göre ilginç ama konuyla ilgisiz ayrıntıların sunumdan çıkarılması hangi ilkedir?",
+"Tutarlılık (gereksiz bilgiyi çıkarma)",
+[
+"Çoklu ortam",
+"Yakınlık",
+"Kişiselleştirme",
+"İşaretleme"
+],
+"Gereksiz ayrıntılar bilişsel yükü artırır; çıkarılmalıdır."
+],
+[
+"Öğrencilerin konuyu evde video ile öğrenip sınıfta uygulama yaptığı model hangisidir?",
+"Ters yüz sınıf",
+[
+"Geleneksel sınıf",
+"Uzaktan eğitim",
+"Programlı öğretim",
+"Gösteri"
+],
+"Ters yüz sınıfta konu anlatımı evde, uygulama sınıfta yapılır."
+],
+[
+"Yüz yüze ve çevrim içi öğrenmenin birlikte kullanıldığı model hangisidir?",
+"Harmanlanmış öğrenme",
+[
+"Senkron öğrenme",
+"Asenkron öğrenme",
+"Programlı öğretim",
+"Bireysel öğretim"
+],
+"Harmanlanmış öğrenme iki ortamı birleştirir."
+],
+[
+"Öğretmen ve öğrencinin aynı anda çevrim içi olduğu canlı ders hangi tür etkileşimdir?",
+"Eşzamanlı (senkron)",
+[
+"Eşzamansız (asenkron)",
+"Harmanlanmış",
+"Ters yüz",
+"Programlı"
+],
+"Aynı anda gerçekleşen çevrim içi etkileşim senkrondur."
+],
+[
+"Öğrencinin kayıtlı videoları istediği zaman izlediği öğrenme biçimi hangisidir?",
+"Eşzamansız (asenkron)",
+[
+"Eşzamanlı (senkron)",
+"Yüz yüze",
+"Gösteri",
+"Drama"
+],
+"Zamandan bağımsız öğrenme asenkrondur."
+],
+[
+"Öğretim teknolojisinin en kapsamlı tanımı hangisidir?",
+"Öğrenmeyi kolaylaştırmak için süreç ve kaynakların tasarlanması, kullanılması ve değerlendirilmesi",
+[
+"Yalnızca bilgisayar kullanımı",
+"Yalnızca akıllı tahta kullanımı",
+"Ders kitabı basımı",
+"Sınıf mobilyalarının seçimi"
+],
+"Öğretim teknolojisi araçtan çok sistemli bir süreçtir."
+],
+[
+"Bir öğretim materyali hazırlanırken önemli ögelerin renk ya da kalın yazıyla öne çıkarılması hangi tasarım ilkesidir?",
+"Vurgu",
+[
+"Denge",
+"Tutarlılık",
+"Basitlik",
+"Hizalama"
+],
+"Vurgu, dikkati önemli ögeye çekmeyi sağlar."
+],
+[
+"Bir sunumun bütün sayfalarında aynı yazı tipi ve renk düzeninin kullanılması hangi tasarım ilkesidir?",
+"Tutarlılık",
+[
+"Vurgu",
+"Denge",
+"Çeşitlilik",
+"Abartı"
+],
+"Tutarlılık, öğrencinin içeriğe odaklanmasını kolaylaştırır."
+],
+[
+"Gerçek nesnenin incelenmesi mümkün olmadığında kullanılan, onun küçültülmüş ya da büyütülmüş benzeri nedir?",
+"Model",
+[
+"Sözel sembol",
+"Grafik",
+"Afiş",
+"Harita"
+],
+"Modeller gerçek nesnenin üç boyutlu temsilleridir."
+],
+[
+"Uçuş eğitiminde gerçek uçak yerine kullanılan ve gerçek durumun koşullarını yansıtan araç hangisidir?",
+"Benzetim (simülasyon)",
+[
+"Sözel anlatım",
+"Grafik",
+"Poster",
+"Ders kitabı"
+],
+"Benzetim, gerçek durumun güvenli bir taklididir."
+],
+[
+"Öğrencinin bilgisayarda küçük adımlarla ilerleyip her adımda dönüt aldığı öğretim yaklaşımı hangi kurama dayanır?",
+"Davranışçı kurama (programlı öğretim)",
+[
+"Gestalt kuramına",
+"Varoluşçuluğa",
+"Sosyal yapılandırmacılığa",
+"Psikanalize"
+],
+"Skinner'in programlı öğretimi küçük adımlar ve anında dönüt ilkesine dayanır."
+],
+[
+"Öğretimde dikkat, uygunluk, güven ve doyum ögelerini kullanan güdüleme modeli hangisidir?",
+"ARCS",
+[
+"ADDIE",
+"SAMR",
+"TPACK",
+"ASSURE"
+],
+"Keller'in ARCS modeli öğrenci güdülenmesini artırmayı amaçlar."
+],
+[
+"Dijital içerik kullanırken başkasının eserini kaynak göstermeden kendi eseriymiş gibi sunmaya ne ad verilir?",
+"İntihal",
+[
+"Siber zorbalık",
+"Dijital ayak izi",
+"Telif lisansı",
+"Açık erişim"
+],
+"Başkasının eserini kaynak göstermeden kullanmak intihaldir."
+],
+[
+"İnternette bırakılan bütün izlerin (paylaşım, yorum, arama) toplamına ne ad verilir?",
+"Dijital ayak izi",
+[
+"Dijital vatandaşlık",
+"Siber güvenlik",
+"Çerez",
+"Bulut"
+],
+"Çevrim içi etkinliklerin bıraktığı kalıcı izler dijital ayak izidir."
+],
+[
+"Bir öğretim materyalinin öğrenci düzeyine uygun olması hangi ilkeyle ilgilidir?",
+"Öğrenci özelliklerine uygunluk",
+[
+"Ekonomiklik",
+"Estetik",
+"Dayanıklılık",
+"Renklilik"
+],
+"Materyal seçiminde ilk ölçüt öğrenci özellikleri ve hedeflerdir."
+],
+[
+"Öğretim materyali seçiminde ilk göz önünde bulundurulması gereken ölçüt hangisidir?",
+"Hedeflere uygunluk",
+[
+"Fiyatının düşük olması",
+"En yeni teknoloji olması",
+"Renkli olması",
+"Büyük boyutlu olması"
+],
+"Materyal, öğrenme hedeflerine hizmet etmelidir."
+],
+[
+"Dale'in konisinde \"gösteriler\" ile \"sözel semboller\" karşılaştırıldığında hangisi doğrudur?",
+"Gösteriler daha somuttur.",
+[
+"Sözel semboller daha somuttur.",
+"İkisi aynı düzeydedir.",
+"Gösteriler koninin en tepesindedir.",
+"Sözel semboller koninin tabanındadır."
+],
+"Koni yukarı çıktıkça soyutlaşır; sözel semboller en tepededir."
+]
+]
+},
+{
+"t": "Türk Millî Eğitim Sisteminin genel yapısı",
+"c": "#dc2626",
+"q": [
+[
+"Türk Millî Eğitim Sistemi hangi iki ana bölümden oluşur?",
+"Örgün eğitim ve yaygın eğitim",
+[
+"Resmî eğitim ve özel eğitim",
+"Temel eğitim ve mesleki eğitim",
+"Zorunlu eğitim ve isteğe bağlı eğitim",
+"Genel eğitim ve teknik eğitim"
+],
+"1739 sayılı Kanun'a göre sistem örgün ve yaygın eğitimden oluşur."
+],
+[
+"Aşağıdakilerden hangisi örgün eğitimin bir kademesi değildir?",
+"Halk eğitim merkezi kursları",
+[
+"Okul öncesi eğitim",
+"İlköğretim",
+"Ortaöğretim",
+"Yükseköğretim"
+],
+"Halk eğitim merkezleri yaygın eğitim kurumudur."
+],
+[
+"Türkiye'de zorunlu eğitim kaç yıldır?",
+"12 yıl",
+[
+"5 yıl",
+"8 yıl",
+"10 yıl",
+"14 yıl"
+],
+"Zorunlu eğitim 4 yıl ilkokul, 4 yıl ortaokul ve 4 yıl ortaöğretimden oluşur."
+],
+[
+"İlköğretim hangi okullardan oluşur?",
+"Dört yıllık ilkokul ve dört yıllık ortaokul",
+[
+"Beş yıllık ilkokul ve üç yıllık ortaokul",
+"Sekiz yıllık kesintisiz okul",
+"Altı yıllık ilkokul",
+"Dört yıllık ilkokul ve dört yıllık lise"
+],
+"İlköğretim 4+4 yapısındadır."
+],
+[
+"1739 sayılı Millî Eğitim Temel Kanunu hangi yıl kabul edilmiştir?",
+"1973",
+[
+"1961",
+"1924",
+"1982",
+"1997"
+],
+"Kanun 14 Haziran 1973'te kabul edildi."
+],
+[
+"Millî Eğitim Bakanlığının en yüksek danışma organı hangisidir?",
+"Millî Eğitim Şûrası",
+[
+"Talim ve Terbiye Kurulu",
+"Yükseköğretim Kurulu",
+"Teftiş Kurulu",
+"İl Millî Eğitim Müdürlüğü"
+],
+"Şûra eğitimle ilgili konularda tavsiye kararları alır."
+],
+[
+"Öğretim programlarını ve ders kitaplarını inceleyip karara bağlayan kurul hangisidir?",
+"Talim ve Terbiye Kurulu",
+[
+"Millî Eğitim Şûrası",
+"Yükseköğretim Kurulu",
+"Disiplin Kurulu",
+"Okul Aile Birliği"
+],
+"Talim ve Terbiye Kurulu bakanlığın karar organıdır."
+],
+[
+"Eğitim kurumlarının dil, ırk, cinsiyet ve din ayrımı gözetmeksizin herkese açık olması 1739'un hangi ilkesidir?",
+"Genellik ve eşitlik",
+[
+"Fırsat ve imkân eşitliği",
+"Yöneltme",
+"Süreklilik",
+"Laiklik"
+],
+"Genellik ve eşitlik ilkesi eğitimin herkese açık olmasını ifade eder."
+],
+[
+"Öğrencilerin ilgi ve yetenekleri doğrultusunda programlara ve okullara yönlendirilmesi hangi ilkedir?",
+"Yöneltme",
+[
+"Genellik ve eşitlik",
+"Süreklilik",
+"Planlılık",
+"Karma eğitim"
+],
+"Yöneltme ilkesi bireyleri ilgi ve yeteneklerine göre yönlendirmeyi amaçlar."
+],
+[
+"Eğitimde kadın, erkek herkese eşit olanak sağlanması hangi ilkedir?",
+"Fırsat ve imkân eşitliği",
+[
+"Genellik ve eşitlik",
+"Yöneltme",
+"Karma eğitim",
+"Bilimsellik"
+],
+"Fırsat ve imkân eşitliği eşit olanak sunmayı ifade eder."
+],
+[
+"Bireylerin genel ve mesleki eğitimlerinin hayat boyu devam etmesi hangi ilkedir?",
+"Süreklilik",
+[
+"Planlılık",
+"Bilimsellik",
+"Her yerde eğitim",
+"Yöneltme"
+],
+"Süreklilik ilkesi hayat boyu öğrenmeyi ifade eder."
+],
+[
+"Kız ve erkek öğrencilerin aynı okulda birlikte eğitim görmesi hangi ilkedir?",
+"Karma eğitim",
+[
+"Genellik ve eşitlik",
+"Fırsat ve imkân eşitliği",
+"Demokrasi eğitimi",
+"Laiklik"
+],
+"Karma eğitim kız ve erkeklerin birlikte eğitim görmesidir."
+],
+[
+"Eğitimin yalnızca okulda değil her ortamda gerçekleşebileceğini ifade eden ilke hangisidir?",
+"Her yerde eğitim",
+[
+"Süreklilik",
+"Planlılık",
+"Yöneltme",
+"Bilimsellik"
+],
+"Her yerde eğitim ilkesi okul dışı ortamları da eğitim alanı sayar."
+],
+[
+"Eğitim programlarının ve yöntemlerinin bilimsel esaslara göre sürekli geliştirilmesi hangi ilkedir?",
+"Bilimsellik",
+[
+"Planlılık",
+"Süreklilik",
+"Laiklik",
+"Yöneltme"
+],
+"Bilimsellik ilkesi eğitimin bilime dayanmasını öngörür."
+],
+[
+"Millî eğitimin kalkınma planları doğrultusunda düzenlenmesi hangi ilkedir?",
+"Planlılık",
+[
+"Bilimsellik",
+"Süreklilik",
+"Yöneltme",
+"Demokrasi eğitimi"
+],
+"Planlılık ilkesi eğitimin ekonomik ve sosyal kalkınma hedefleriyle uyumunu öngörür."
+],
+[
+"Okul ile aile arasında iş birliğinin sağlanması 1739'da nasıl yer alır?",
+"Temel ilkelerden biri olarak",
+[
+"Hiç yer almaz.",
+"Yalnızca yükseköğretim için",
+"Yalnızca özel okullar için",
+"Bir ceza hükmü olarak"
+],
+"Okul ile ailenin iş birliği 1739'un temel ilkelerindendir."
+],
+[
+"Örgün eğitimin hiç girmemiş ya da ayrılmış bireylere yönelik eğitim türü hangisidir?",
+"Yaygın eğitim",
+[
+"Okul öncesi eğitim",
+"Ortaöğretim",
+"Yükseköğretim",
+"İlköğretim"
+],
+"Yaygın eğitim örgün eğitimin yanında ya da dışında düzenlenir."
+],
+[
+"Zorunlu eğitim çağı dışında kalan ve isteğe bağlı olan örgün eğitim kademesi hangisidir?",
+"Yükseköğretim",
+[
+"İlkokul",
+"Ortaokul",
+"Ortaöğretim",
+"İlköğretim"
+],
+"Yükseköğretim zorunlu değildir."
+],
+[
+"MEB'in taşra teşkilatında il düzeyindeki birim hangisidir?",
+"İl millî eğitim müdürlüğü",
+[
+"Talim ve Terbiye Kurulu",
+"Millî Eğitim Şûrası",
+"Teftiş Kurulu Başkanlığı",
+"Yükseköğretim Kurulu"
+],
+"Taşra teşkilatı il ve ilçe millî eğitim müdürlüklerinden oluşur."
+],
+[
+"Aşağıdakilerden hangisi 1739 sayılı Kanun'un temel ilkelerinden biri değildir?",
+"Ücretli eğitim",
+[
+"Laiklik",
+"Demokrasi eğitimi",
+"Bilimsellik",
+"Eğitim hakkı"
+],
+"Ücretli eğitim bir ilke değildir; diğerleri 1739'un temel ilkeleridir."
+],
+[
+"1739'a göre eğitim hakkı ilkesinde hangisi yer alır?",
+"İlköğretim görmek her Türk vatandaşının hakkıdır.",
+[
+"Yalnızca erkekler ilköğretim görebilir.",
+"İlköğretim isteğe bağlıdır.",
+"Eğitim hakkı yalnızca büyük şehirlerde geçerlidir.",
+"Eğitim hakkı yalnızca yetişkinlere aittir."
+],
+"İlköğretim her vatandaşın hakkıdır; sonraki kademelerden ilgi ve yeteneğe göre yararlanılır."
+],
+[
+"Okul öncesi eğitim Türk eğitim sisteminde hangi bölüme aittir?",
+"Örgün eğitim",
+[
+"Yaygın eğitim",
+"Yükseköğretim",
+"Hizmet içi eğitim",
+"Halk eğitimi"
+],
+"Okul öncesi eğitim örgün eğitimin ilk kademesidir."
+],
+[
+"12 yıllık zorunlu eğitimin kademeleri için doğru sıralama hangisidir?",
+"İlkokul, ortaokul, lise",
+[
+"Ortaokul, ilkokul, lise",
+"Okul öncesi, ilkokul, ortaokul",
+"İlkokul, lise, ortaokul",
+"Ortaokul, lise, üniversite"
+],
+"4 yıl ilkokul, 4 yıl ortaokul ve 4 yıl ortaöğretim."
+],
+[
+"Millî Eğitim Şûrası kararlarının niteliği nedir?",
+"Tavsiye niteliğindedir.",
+[
+"Kesin ve bağlayıcıdır.",
+"Yalnızca okul müdürlerini bağlar.",
+"Kanun hükmündedir.",
+"Anayasa hükmündedir."
+],
+"Şûra danışma organıdır; kararları tavsiye niteliğindedir."
+],
+[
+"Demokrasi eğitimi ilkesi neyi amaçlar?",
+"Demokratik bilinç ve sorumluluk duygusu kazandırmayı",
+[
+"Okulda siyasi propaganda yapmayı",
+"Öğrencileri parti üyesi yapmayı",
+"Seçimleri okulda yapmayı",
+"Öğretmenleri seçimle atamayı"
+],
+"Demokrasi eğitimi güçlü bir demokrasi için bilinçli yurttaş yetiştirmeyi amaçlar."
+],
+[
+"Laiklik ilkesi 1739'da eğitim için ne öngörür?",
+"Türk millî eğitiminde laiklik esastır.",
+[
+"Okullarda din kültürü dersi okutulmaz.",
+"Laiklik yalnızca üniversitelerde uygulanır.",
+"Laiklik ilkesi kanunda yer almaz.",
+"Laiklik yalnızca özel okullarda geçerlidir."
+],
+"Laiklik 1739'un temel ilkelerindendir; din kültürü ve ahlak bilgisi zorunlu derslerdendir."
+],
+[
+"\"Şûra danışır, Kurul karar verir.\" ifadesindeki Kurul hangisidir?",
+"Talim ve Terbiye Kurulu",
+[
+"Yükseköğretim Kurulu",
+"Disiplin Kurulu",
+"Teftiş Kurulu",
+"Okul Yönetim Kurulu"
+],
+"Program ve ders kitabı kararlarını Talim ve Terbiye Kurulu verir."
+],
+[
+"Ortaöğretim Türkiye'de kaç yıldır?",
+"4 yıl",
+[
+"3 yıl",
+"5 yıl",
+"2 yıl",
+"6 yıl"
+],
+"Ortaöğretim 4 yıllık zorunlu eğitimdir."
+],
+[
+"Ferdin ve toplumun ihtiyaçları ilkesi neyi öngörür?",
+"Eğitimin hem bireyin hem toplumun ihtiyaçlarına göre düzenlenmesini",
+[
+"Yalnızca bireyin isteklerini",
+"Yalnızca devletin isteklerini",
+"Yalnızca ekonomik kâr amacını",
+"Yalnızca sınav başarısını"
+],
+"Eğitim birey ile toplumun ihtiyaçlarını birlikte karşılamalıdır."
+],
+[
+"Yaygın eğitimin özelliği hangisidir?",
+"Esnektir; farklı yaş ve düzeydeki bireylere hitap eder.",
+[
+"Yalnızca 6–14 yaşa yöneliktir.",
+"Zorunludur.",
+"Diploma programı zorunludur.",
+"Yalnızca üniversitelerde yapılır."
+],
+"Yaygın eğitim esnek, ihtiyaç odaklı ve her yaşa açıktır."
+]
+]
+},
+{
+"t": "Türkiye Yüzyılı Maarif Modeli",
+"c": "#14b8a6",
+"q": [
+[
+"Türkiye Yüzyılı Maarif Modeli'nin sloganı hangisidir?",
+"Köklerden Geleceğe",
+[
+"Herkes İçin Eğitim",
+"Geleceğin Okulu",
+"Bilgi Çağı",
+"Yeni Nesil Eğitim"
+],
+"Modelin sloganı \"Köklerden Geleceğe\"dir."
+],
+[
+"Maarif Modeli'nde hedeflenen öğrenci profili hangi ifadeyle tanımlanır?",
+"Yetkin ve erdemli insan",
+[
+"Rekabetçi ve başarılı insan",
+"Çalışkan ve itaatkâr insan",
+"Sınav odaklı birey",
+"Dijital yerli"
+],
+"Öğrenci profili \"yetkin ve erdemli insan\" olarak tanımlanır."
+],
+[
+"Aşağıdakilerden hangisi Maarif Modeli'nin öğrenci profilinde yer alan özelliklerden biridir?",
+"Sorgulayıcı",
+[
+"Rekabetçi",
+"İtaatkâr",
+"Ezberci",
+"Bağımlı"
+],
+"Profilde ahlaklı, cesaretli, iradeli, sağlıklı, üretken, bilge, estetik, merhametli, sorgulayıcı, vatansever yer alır."
+],
+[
+"Aşağıdakilerden hangisi Maarif Modeli öğrenci profilinde yer almaz?",
+"Rekabetçi",
+[
+"Merhametli",
+"Bilge",
+"Üretken",
+"Vatansever"
+],
+"Rekabetçi profilde sayılan özellikler arasında değildir."
+],
+[
+"Erdem-Değer-Eylem Çerçevesi'nin hedefleri arasında hangisi yer alır?",
+"Huzurlu aile ve toplum",
+[
+"En yüksek sınav başarısı",
+"Bireysel rekabet",
+"Hızlı tüketim",
+"Merkezi denetim"
+],
+"Hedefler huzurlu insan, huzurlu aile ve toplum ile yaşanabilir çevredir."
+],
+[
+"Erdem-Değer-Eylem Çerçevesi'nde süreç nasıl işler?",
+"Eylemlerden değerlere, değerlerden erdemli insana",
+[
+"Erdemden eyleme, eylemden sınava",
+"Sınavdan değere",
+"Değerden cezaya",
+"Bilgiden ezbere"
+],
+"Model eylemlerden başlayıp değerlere ve erdemli insana ulaşmayı hedefler."
+],
+[
+"Maarif Modeli Beceriler Çerçevesi'nde yer almayan hangisidir?",
+"Sınav başarı becerileri",
+[
+"Kavramsal beceriler",
+"Alan becerileri",
+"Eğilimler",
+"Okuryazarlık becerileri"
+],
+"Çerçeve kavramsal beceriler, alan becerileri, eğilimler, sosyal-duygusal öğrenme ve okuryazarlık becerilerinden oluşur."
+],
+[
+"Düşünme becerilerini kapsayan Beceriler Çerçevesi ögesi hangisidir?",
+"Kavramsal beceriler",
+[
+"Alan becerileri",
+"Okuryazarlık becerileri",
+"Eğilimler",
+"Değerler"
+],
+"Kavramsal beceriler temel ve üst düzey düşünme becerileridir."
+],
+[
+"Bir derse özgü becerileri ifade eden çerçeve ögesi hangisidir?",
+"Alan becerileri",
+[
+"Kavramsal beceriler",
+"Eğilimler",
+"Değerler",
+"Sosyal-duygusal beceriler"
+],
+"Alan becerileri her disipline özgü becerilerdir."
+],
+[
+"Bireyin bilgi ve becerilerini kullanma isteği ve alışkanlığı olarak tanımlanan çerçeve ögesi hangisidir?",
+"Eğilimler",
+[
+"Alan becerileri",
+"Kavramsal beceriler",
+"Okuryazarlık becerileri",
+"Öğrenme çıktıları"
+],
+"Eğilimler, düşünmeye yönelik tutum ve alışkanlıkları kapsar."
+],
+[
+"Benlik, ilişki kurma ve sorumlu karar verme gibi becerileri kapsayan çerçeve ögesi hangisidir?",
+"Sosyal-duygusal öğrenme becerileri",
+[
+"Alan becerileri",
+"Kavramsal beceriler",
+"Okuryazarlık becerileri",
+"Eğilimler"
+],
+"Sosyal-duygusal öğrenme becerileri benlik ve ilişki boyutlarını kapsar."
+],
+[
+"Bilgi, dijital, finansal ve görsel okuryazarlıklar Beceriler Çerçevesi'nin hangi ögesindedir?",
+"Okuryazarlık becerileri",
+[
+"Kavramsal beceriler",
+"Alan becerileri",
+"Eğilimler",
+"Değerler"
+],
+"Çeşitli okuryazarlık türleri okuryazarlık becerileri başlığında yer alır."
+],
+[
+"Maarif Modeli'nde fiziksel beceriler nasıl ele alınır?",
+"Diğer becerilerle bütünleşik olarak",
+[
+"Ayrı ve bağımsız bir çerçeve olarak",
+"Yalnızca beden eğitimi dersinde",
+"Hiç ele alınmaz",
+"Yalnızca okul öncesinde"
+],
+"Fiziksel beceriler diğer beceri setlerinden bağımsız ele alınmaz."
+],
+[
+"Maarif Modeli'nin programlarında \"kazanım\" yerine hangi kavram kullanılır?",
+"Öğrenme çıktısı",
+[
+"Hedef davranış",
+"Yeterlik",
+"Gösterge",
+"Erişi"
+],
+"Programlarda öğrenme çıktıları çerçevesi kullanılır."
+],
+[
+"Maarif Modeli'nin gözettiği dengelerden biri hangisidir?",
+"Madde – mana",
+[
+"Sınav – not",
+"Ödül – ceza",
+"Öğretmen – müfettiş",
+"Okul – sınav"
+],
+"Model madde-mana, akıl-duygu, nefis-vicdan, insan-toplum, zaman-mekân dengesini gözetir."
+],
+[
+"Maarif Modeli'nin yetiştirmeyi amaçladığı nesiller hangi kavramlarla ifade edilir?",
+"Aklıselim, kalbiselim, zevkiselim",
+[
+"Rekabetçi, hızlı, verimli",
+"İtaatkâr, sessiz, düzenli",
+"Ezberci, disiplinli, sınav odaklı",
+"Bağımsız, bireyci, tüketici"
+],
+"Model aklıselim, kalbiselim ve zevkiselim nesiller yetiştirmeyi hedefler."
+],
+[
+"Öğrencilerin hazır bulunuşluk ve öğrenme farklılıklarına göre öğretimin uyarlanması modelin hangi bileşenidir?",
+"Farklılaştırılmış öğretim",
+[
+"Merkezi sınav",
+"Doğrusal program",
+"Disiplin kurulu",
+"Örtük program"
+],
+"Farklılaştırılmış öğretim bireysel farklılıkları dikkate alır."
+],
+[
+"Okulun kendi koşullarına göre etkinlik planlamasına olanak veren bileşen hangisidir?",
+"Okul temelli planlama",
+[
+"Ders kitabı onayı",
+"Merkezi ölçme",
+"Talim ve Terbiye Kurulu kararı",
+"Sınav takvimi"
+],
+"Okul temelli planlama okula esneklik tanır."
+],
+[
+"Öğretmenin uygulama sonrası kendi öğretimi üzerine düşünüp değerlendirmesi modelde hangi kavramla ifade edilir?",
+"Öğretmen yansıtmaları",
+[
+"Öğrenci profili",
+"Program dışı etkinlikler",
+"Ders kitabı",
+"Rehberlik planı"
+],
+"Öğretmen yansıtmaları bütüncül eğitim yaklaşımının ögelerindendir."
+],
+[
+"Maarif Modeli'nde disiplinler arası yaklaşım için hangisi doğrudur?",
+"Esastır; gerektiğinde disiplinler üstü ve ötesi yaklaşımlardan da yararlanılır.",
+[
+"Kesinlikle yasaktır.",
+"Yalnızca üniversitelerde uygulanır.",
+"Yalnızca matematikte kullanılır.",
+"Yalnızca sınavlarda kullanılır."
+],
+"Eğitim süreçlerinde disiplinler arası yaklaşımlar esastır."
+],
+[
+"Maarif Modeli'ne göre eğitim nasıl bir haktır?",
+"Herkesin hayat boyu erişiminin teminat altına alındığı temel hak",
+[
+"Yalnızca çocuklara ait bir ayrıcalık",
+"Ücretli bir hizmet",
+"Yalnızca zorunlu eğitim süresince geçerli hak",
+"Yalnızca başarılı öğrencilere tanınan hak"
+],
+"Modelde eğitim herkesin hayat boyu erişebileceği temel bir hak olarak görülür."
+],
+[
+"Maarif Modeli'nde Türkçenin yeri için hangisi doğrudur?",
+"Eğitimin her aşamasında doğru ve etkili kullanımına özen gösterilir.",
+[
+"Yalnızca Türkçe dersinde önemlidir.",
+"Yabancı dil kadar önemsizdir.",
+"Yalnızca yazılı sınavlarda dikkate alınır.",
+"Yalnızca okul öncesinde öğretilir."
+],
+"Model Türkçenin öğretimine ve doğru kullanımına bütün kademelerde önem verir."
+],
+[
+"Maarif Modeli'nde \"bilme\" ile birlikte ele alınan ve onu bütünleyen kavram hangisidir?",
+"Sorumluluk",
+[
+"Rekabet",
+"Tüketim",
+"Ezber",
+"Hız"
+],
+"Modelde bilme ile sorumluluk birbirini bütünleyen iki temel kavramdır."
+],
+[
+"Erdem-Değer-Eylem Çerçevesi'nin nihai hedeflerinden biri değildir?",
+"Uluslararası sınavlarda birincilik",
+[
+"Huzurlu insan",
+"Huzurlu aile ve toplum",
+"Yaşanabilir çevre",
+"Erdemli insan yetiştirme"
+],
+"Nihai hedefler huzurlu insan, huzurlu aile ve toplum ile yaşanabilir çevredir."
+],
+[
+"Maarif Modeli'nin bütüncül eğitim yaklaşımında yer alan ögelerden biri hangisidir?",
+"Program dışı etkinlikler",
+[
+"Karne notu ortalaması",
+"Merkezi sınav puanı",
+"Disiplin cezaları",
+"Okul kantini"
+],
+"Program dışı etkinlikler bütüncül yaklaşımın ögelerindendir."
+],
+[
+"Maarif Modeli'nde öğrencilerin inanç, kimlik ya da sosyoekonomik durumları nedeniyle dezavantajlı olmaması hangi anlayışın gereğidir?",
+"Herkes için adil bir öğrenme süreci",
+[
+"Rekabete dayalı seçme",
+"Sınavla eleme",
+"Bölgesel ayrım",
+"Bireysel yarış"
+],
+"Model olası dezavantajları giderici tedbirlerle adil bir süreç tasarlar."
+],
+[
+"Maarif Modeli'nin öğretim programlarında bilgi, beceri, eğilim ve değerler neyle güçlendirilir?",
+"Yetenek, ilgi, ihtiyaç ve bireysel farklılıklarla",
+[
+"Yalnızca sınav sonuçlarıyla",
+"Yalnızca ezberle",
+"Yalnızca ödülle",
+"Yalnızca cezayla"
+],
+"Programlar bireysel farklılıkları dikkate alarak tasarlanır."
+],
+[
+"Maarif Modeli'nde \"ontolojik bütünlük\" ile ilgili ifade hangisidir?",
+"Ruh ve beden bütünlüğü",
+[
+"Okul ve sınav bütünlüğü",
+"Bilgi ve not bütünlüğü",
+"Öğretmen ve müdür bütünlüğü",
+"Ders ve teneffüs bütünlüğü"
+],
+"Model ontolojik bütünlüğü ruh ve beden bütünlüğü olarak ele alır."
+],
+[
+"Maarif Modeli'nde çok yönlü düşünme becerisinin geliştirilmesini amaçlayan bütünlük hangisidir?",
+"Epistemolojik bütünlük",
+[
+"Ontolojik bütünlük",
+"Ekonomik bütünlük",
+"Coğrafi bütünlük",
+"İdari bütünlük"
+],
+"Epistemolojik bütünlük öğrencinin nasıl düşündüğü ve bilgiye nasıl eriştiğiyle ilgilidir."
+],
+[
+"Maarif Modeli öğrenci profilindeki \"estetik\" özelliği en çok neyle ilişkilidir?",
+"Güzeli fark edip değer verme ve üretme",
+[
+"Yalnızca güzel giyinme",
+"Yalnızca resim dersi notu",
+"Yalnızca müzik aleti çalma",
+"Yalnızca sınav başarısı"
+],
+"Estetik, güzellik duyarlılığı ve zevkiselim anlayışıyla ilişkilidir."
+]
+]
+}
+]

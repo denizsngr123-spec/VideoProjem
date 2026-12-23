@@ -1,0 +1,212 @@
+#0
+İdealizmde gerçek nedir? Temsilcisi?|Fikirler; Platon
+Realizmde gerçek nedir? Temsilcisi?|Dış dünya, madde; Aristoteles
+Pragmatizme göre doğru bilgi?|İşe yarayan bilgi; Dewey
+Varoluşçuluğun temel sözü?|"Varoluş özden önce gelir." (Sartre)
+Daimiciliğin dayanağı ve temsilcisi?|Değişmeyen gerçekler, büyük eserler; Hutchins
+Esasiciliğin dayanağı ve temsilcisi?|Temel bilgi, disiplin, kültürel miras; Bagley
+İlerlemeciliğin özü?|Öğrenci merkezli, yaparak yaşayarak öğrenme; Dewey
+Yeniden kurmacılığın özü?|Okul toplumu dönüştürür; Brameld
+İşlevselci kuram okulu nasıl görür?|Toplumsallaştırır ve düzeni sürdürür; Durkheim
+Çatışma kuramı okulu nasıl görür?|Var olan eşitsizliği yeniden üretir
+Pygmalion etkisi nedir?|Öğretmen beklentisinin öğrenci başarısını etkilemesi
+Beşerî sermaye kuramı?|Eğitim bir yatırımdır; Schultz
+Kültürleme nedir?|Toplumun kendi kültürünü bireye kazandırması
+Kültürleşme nedir?|İki kültürün karşılıklı etkileşip değişmesi
+Kültürel gecikme nedir?|Manevi kültürün maddi kültürün hızına yetişememesi; Ogburn
+Tevhid-i Tedrisat: tarih ve amaç?|3 Mart 1924; öğretim birliği
+Millet Mektepleri niçin açıldı?|Yetişkinlere yeni harfleri öğretmek için (1929)
+Köy Enstitüleri: yıl ve mimarı?|1940; İsmail Hakkı Tonguç
+Darülmuallimin ve Darülmuallimat?|Erkek öğretmen okulu (1848); kız öğretmen okulu (1870)
+#1
+Genelden özele: model, …?|Model, strateji, yöntem, teknik
+Sunuş yoluyla öğretim: kim, yön?|Ausubel; kuraldan örneğe (tümdengelim)
+Buluş yoluyla öğretim: kim, yön?|Bruner; örnekten kurala (tümevarım)
+Araştırma-inceleme: kim, özü?|Dewey; bilimsel problem çözme
+Ön örgütleyici nedir?|Yeni konuyu ön bilgiye bağlayan genel çerçeve; Ausubel
+Yenilenmiş Bloom basamakları?|Hatırla, anla, uygula, çözümle, değerlendir, yarat
+Duyuşsal alan basamakları?|Alma, tepkide bulunma, değer verme, örgütleme, kişilik hâline getirme
+Beyaz ve kırmızı şapka?|Beyaz: veri. Kırmızı: duygu
+Siyah ve sarı şapka?|Siyah: risk. Sarı: olumlu yön
+Yeşil ve mavi şapka?|Yeşil: yaratıcı fikir. Mavi: süreci yönetme
+Balık kılçığı ne için kullanılır?|Bir sorunun nedenlerini bulmak için; Ishikawa
+Akvaryum tekniği?|İç halka tartışır, dış halka gözler
+İstasyon tekniği?|Her grup bütün istasyonlara uğrar ve ürüne katkı yapar
+Jigsaw (birleştirme) tekniği?|Uzman gruplarında öğren, asıl grubuna öğret; Aronson
+5E basamakları?|Girme, keşfetme, açıklama, derinleştirme, değerlendirme
+Tam öğrenme modeli kimindir?|Bloom; zaman ve koşul sağlanırsa herkes öğrenir
+Görüş geliştirme ile münazara farkı?|Görüş geliştirmede fikir değiştirip yer değiştirilebilir
+Mikro öğretim nedir?|Kısa ders, kayıt, geri bildirim, yeniden anlatım
+#2
+Kounin: her şeyden haberdar olma?|Öğretmenin sınıfta olan her şeyin farkında olduğunu göstermesi
+Kounin: örtüşme?|Aynı anda birden çok işi yürütebilme
+Kounin: dalga etkisi?|Bir öğrenciye müdahalenin diğerlerini de etkilemesi
+Kounin: grup uyarısı?|Bütün sınıfın dikkatini canlı tutma
+Canter'in modeli?|Atılgan disiplin: net kural, tutarlı sonuç
+Bozuk plak tekniği?|İsteği tartışmadan, sakince yineleme; Canter
+Glasser'in modeli?|Seçim kuramı: davranışını öğrenci seçer
+Dreikurs'un dört yanlış amacı?|Dikkat çekme, güç gösterme, intikam, yetersizlik gösterme
+Doğal sonuç ile mantıksal sonuç farkı?|Doğal kendiliğinden olur; mantıksalı yetişkin düzenler
+Ben dilinin üç parçası?|Davranış, etkisi, duygum
+Gordon'un üç kavramı?|Ben dili, etkin dinleme, kaybeden yok yöntemi
+Tepkisel yaklaşım?|Sorun çıktıktan sonra müdahale
+Önleyici yaklaşım?|Sorun çıkmadan düzen kurma
+Gelişimsel yaklaşım?|Öğrencinin gelişim düzeyine göre yönetim
+Bütünsel yaklaşım?|Bütün yaklaşım ve boyutları birlikte kullanma
+İyi bir sınıf kuralı nasıldır?|Az sayıda, açık, olumlu, birlikte belirlenmiş
+Müdahalede hangi sıra izlenir?|En hafiften ağıra: önce sözsüz müdahale
+Premack ilkesi?|Sevilen etkinlik, az sevileni pekiştirir
+#3
+Kapsamı genişten dara programlar?|Eğitim programı, öğretim programı, ders programı
+Tyler'ın dört ögesi?|Hedef, içerik, eğitim durumları, sınama durumları
+"Nasıl öğretilecek?" hangi öge?|Eğitim durumları
+"Ne kadar öğrenildi?" hangi öge?|Sınama durumları
+Doğrusal düzenleme?|Konular art arda, tekrar edilmeden
+Sarmal düzenleme?|Konu her dönüşte daha derin; Bruner
+Modüler düzenleme?|Bağımsız birimler, kendi hızında
+Piramit düzenleme?|Geniş tabandan uzmanlaşmaya
+Çekirdek düzenleme?|Ortak dersler ile seçmeliler
+Örtük program?|Planlanmadan kazanılan tutum ve değerler
+İhmal edilen program?|Öğretilmeyen içerik; Eisner
+Tyler ile Taba farkı?|Tyler tümdengelim, uzmandan; Taba tümevarım, öğretmenden
+CIPP modeli?|Bağlam, girdi, süreç, ürün; Stufflebeam
+Hedeften bağımsız değerlendirme?|Scriven
+İhtiyaç belirlemede farklar yaklaşımı?|Olması gereken ile var olan arasındaki açık
+Yatay kaynaşıklık?|Aynı sınıftaki dersler arası ilişki
+Dikey kaynaşıklık?|Bir dersin sınıflar arası ardışıklığı
+Uzak, genel, özel hedef?|Ülke ideali, sistem ya da okul amacı, ders hedefi
+#4
+Ölçme ile değerlendirme farkı?|Ölçme betimler; değerlendirme ölçütle karşılaştırıp karar verir
+Sınıflama ölçeği örneği?|Forma no, plaka kodu
+Sıralama ölçeği örneği?|Yarış derecesi
+Eşit aralıklı ölçek özelliği?|Aralıklar eşit, sıfır bağıl; °C
+Oranlı ölçek özelliği?|Mutlak sıfır var; boy, süre
+Sabit hata?|Her ölçümde aynı miktarda
+Sistematik hata?|Bir özelliğe bağlı olarak düzenli değişen
+Tesadüfi hata neyi düşürür?|Güvenirliği
+Geçerlik ile güvenirlik ilişkisi?|Güvenirlik geçerliğin ön koşuludur, garantisi değildir
+Kapsam geçerliği nasıl sağlanır?|Belirtke tablosuyla
+Yordama geçerliği?|Gelecekteki başarıyı tahmin etme gücü
+Madde güçlüğü (p) büyürse?|Madde kolaylaşır
+Ayırıcılık (d) en az kaç olunca çok iyi?|0,40
+z ve T puanı formülleri?|z = (puan − ortalama) / ss; T = 50 + 10z
+Sağa çarpık dağılım ne söyler?|Puanlar düşük, test zor; ortalama > ortanca
+KR-20 ne zaman kullanılır?|1-0 puanlanan testlerde iç tutarlılık için
+Hale etkisi?|Genel izlenimin puanı etkilemesi
+Biçimlendirici değerlendirme?|Süreçte, eksik gidermek için; nota dönüşmez
+#5
+Koşullu uyarıcı önceden neydi?|Nötr uyarıcı
+Sönme (klasik) nasıl olur?|Koşullu uyarıcı, koşulsuz uyarıcı olmadan tekrar verilince
+Olumlu pekiştirme?|Hoşa gideni ekle, davranış artar
+Olumsuz pekiştirme?|Hoşa gitmeyeni çıkar, davranış artar
+I. tip ceza?|Hoşa gitmeyeni ekle, davranış azalır
+II. tip ceza?|Hoşa gideni çıkar, davranış azalır
+Sönmeye en dirençli tarife?|Değişken oranlı
+Maaş hangi tarife?|Sabit aralıklı
+Habersiz sınav hangi tarife?|Değişken aralıklı
+Bandura'nın dört süreci?|Dikkat, hatırda tutma, uygulama, güdülenme
+Öz yeterlik nedir?|"Bunu yapabilirim" inancı; Bandura
+Thorndike'ın üç yasası?|Hazırbulunuşluk, tekrar, etki
+Gizil öğrenme ve bilişsel harita kime ait?|Tolman
+Kavrayış yoluyla öğrenme kime ait?|Köhler
+Kısa süreli bellek kapasitesi?|Yaklaşık 7±2 birim
+İleriye ket vurma?|Eski bilgi yeniyi engeller
+Geriye ket vurma?|Yeni bilgi eskiyi bozar
+Anısal, anlamsal, işlemsel bellek?|Yaşantı; bilgi ve kavram; beceri
+Öğrenilmiş çaresizlik kime ait?|Seligman
+#6
+Gelişimin yönleri?|Baştan ayağa, içten dışa, genelden özele
+Piaget: 0–2 yaş?|Duyusal-motor; nesne sürekliliği
+Piaget: 2–7 yaş?|İşlem öncesi; benmerkezcilik, animizm, korunum yok
+Piaget: 7–11 yaş?|Somut işlemler; korunum, tersine çevirme
+Piaget: 11 yaş ve üstü?|Soyut işlemler; hipotez kurma
+Özümseme ile uyma farkı?|Özümseme şemaya katar; uyma şemayı değiştirir
+Yakınsal gelişim alanı?|Tek başına yapamadığı, yardımla yapabildiği alan; Vygotsky
+Erikson: 0–1 yaş?|Güvene karşı güvensizlik
+Erikson: 1–3 yaş?|Özerkliğe karşı utanç ve şüphe
+Erikson: 3–6 yaş?|Girişimciliğe karşı suçluluk
+Erikson: 6–12 yaş?|Çalışkanlığa karşı aşağılık
+Erikson: ergenlik?|Kimliğe karşı rol karmaşası
+Kohlberg: gelenek öncesi?|Ceza ve itaat; saf çıkar
+Kohlberg: geleneksel?|İyi çocuk; kanun ve düzen
+Kohlberg: gelenek sonrası?|Sosyal sözleşme; evrensel etik ilkeler
+Marcia: ipotekli kimlik?|Araştırmadan bağlanma
+Marcia: moratoryum?|Araştırma var, bağlanma yok
+Bronfenbrenner'in sistemleri?|Mikro, mezo, ekzo, makro, krono
+Hayalî seyirci ve kişisel efsane?|"Herkes bana bakıyor"; "bana bir şey olmaz" (Elkind)
+#7
+Rehberliğin üç alanı?|Eğitsel, mesleki, kişisel-sosyal
+Rehberliğin işlevleri?|Önleyici, geliştirici, iyileştirici, krize müdahale
+Sevk nedir?|Okul dışındaki uzman kuruma yönlendirme
+Yerleştirme nedir?|Okul içinde uygun program, kulüp ya da gruba yerleştirme
+Konsültasyon nedir?|Öğrenciyle ilgili veli ve öğretmene uzman desteği
+Oryantasyon nedir?|Yeni ortama alıştırma
+Sosyometri neyi gösterir?|Grup içi ilişkileri; sosyogram çizilir
+Kimdir bu neyi gösterir?|Akranların birey hakkındaki algısını
+Anekdot kaydı?|Önemli davranışı yorumsuz kaydetme
+Rogers'ın üç koşulu?|Koşulsuz kabul, empati, saydamlık (tutarlılık)
+Ellis'in ABC modeli?|Olay, inanç, sonuç: inancı değiştir
+Holland'ın altı tipi?|Gerçekçi, araştırmacı, sanatçı, sosyal, girişimci, geleneksel
+Super'ın görüşü?|Mesleki gelişim yaşam boyu sürer
+Parsons'ın yaklaşımı?|Özellik-faktör: kişiyi meslekle eşleştir
+Mucize soru hangi yaklaşımda?|Çözüm odaklı
+Boş sandalye hangi yaklaşımda?|Gestalt
+Gizliliğin sınırı?|Yaşam tehlikesi ve yasal zorunluluk
+BEP nedir?|Bireyselleştirilmiş eğitim programı; ekip ve aile hazırlar
+#8
+Dale konisinin tabanı ve tepesi?|Taban: doğrudan yaşantı. Tepe: sözel semboller
+ADDIE basamakları?|Analiz, tasarım, geliştirme, uygulama, değerlendirme
+ASSURE ne için kullanılır?|Materyal ve ortam seçip dersi planlamak için
+SAMR basamakları?|Yerine koyma, geliştirme, değiştirme, yeniden tanımlama
+TPACK üç alanı?|Teknoloji, pedagoji, alan bilgisi
+ARCS ögeleri?|Dikkat, uygunluk, güven, doyum; Keller
+Mayer: tutarlılık?|Konu dışı süsü çıkar
+Mayer: gereksizlik (fazlalık)?|Seslendirilen metni ekrana aynen yazma
+Mayer: yakınlık?|İlgili metin ve görsel yan yana ve aynı anda
+Mayer: ses (biçim) ilkesi?|Görselle birlikte yazı yerine seslendirme
+Bilişsel yük türleri?|Asıl, konu dışı, etkili; Sweller
+Senkron ve asenkron?|Aynı anda canlı; farklı zamanda
+Ters yüz sınıf?|Anlatım evde, uygulama sınıfta
+Harmanlanmış öğrenme?|Yüz yüze ve çevrim içi birlikte
+Sanal ve artırılmış gerçeklik farkı?|Sanal: tümü dijital. Artırılmış: gerçeğin üstüne dijital
+Bağlantıcılık kime ait?|Siemens
+Oltalama nedir?|Sahte bağlantıyla bilgi çalma
+Dijital uçurum nedir?|Teknolojiye erişim ve kullanım eşitsizliği
+#9
+Türk millî eğitim sisteminin iki bölümü?|Örgün ve yaygın eğitim
+1739 sayılı Kanun: yıl ve konu?|1973; Millî Eğitim Temel Kanunu
+222 sayılı Kanun?|İlköğretim ve Eğitim Kanunu (1961)
+430 sayılı Kanun?|Tevhid-i Tedrisat (1924)
+2547 sayılı Kanun?|Yükseköğretim (1981); YÖK
+3308 sayılı Kanun?|Mesleki Eğitim (1986)
+5580 sayılı Kanun?|Özel Öğretim Kurumları (2007)
+7528 sayılı Kanun?|Öğretmenlik Mesleği (2024); Millî Eğitim Akademisi
+Genellik ve eşitlik ilkesi?|Eğitim kurumları ayrımsız herkese açık
+Fırsat ve imkân eşitliği ilkesi?|Herkese eşit olanak; burs, yatılılık, özel önlem
+Yöneltme ilkesi?|İlgi ve yeteneğe göre yönlendirme
+Süreklilik ilkesi?|Eğitim hayat boyu sürer
+Planlılık ilkesi?|Eğitim kalkınma hedeflerine göre planlanır
+Millî Eğitim Şûrası?|En yüksek danışma kurulu; kararları tavsiye
+Talim ve Terbiye Kurulu?|Bilimsel danışma ve inceleme organı; program ve kitaplar
+Mecburi ilköğretim çağı?|6–13 yaş
+Zorunlu eğitim?|12 yıl: 4 + 4 + 4
+Kariyer basamakları?|Öğretmen, uzman öğretmen, başöğretmen
+#10
+Maarif Modeli'nin sloganı?|Köklerden Geleceğe
+Hedeflenen insan?|Yetkin ve erdemli insan
+Öğrenci profilinin 10 özelliği?|Ahlaklı, bilge, cesaretli, estetik, iradeli, merhametli, sağlıklı, sorgulayıcı, üretken, vatansever
+Erdem-Değer-Eylem'in hedefleri?|Huzurlu insan, huzurlu aile ve toplum, yaşanabilir çevre
+"Kazanım" yerine?|Öğrenme çıktısı
+Beceriler çerçevesi kodu KAESO?|Kavramsal, Alan, Eğilimler, Sosyal-duygusal, Okuryazarlık
+Kavramsal beceriler?|Temel, bütünleşik ve üst düzey düşünme becerileri
+Eğilimler nedir?|Becerileri harekete geçiren tutum ve alışkanlıklar
+Programlar arası bileşenler?|Sosyal-duygusal beceriler, değerler, okuryazarlık
+Zenginleştirme kime?|Hızlı ilerleyen öğrenciye
+Destekleme kime?|Daha fazla yardıma ihtiyaç duyan öğrenciye
+Köprü kurma?|Yeni konuyu ön bilgi ve yaşamla bağlama
+Ön değerlendirme süreci?|Dersten önce hazır bulunuşluğu yoklama
+Öğretmen yansıtmaları?|Öğretmenin uygulamasını değerlendirmesi
+Ontolojik bütünlük?|Ruh ve beden bütünlüğü
+Epistemolojik bütünlük?|Bilgiye ulaşma ve çok yönlü düşünme bütünlüğü
+Hedeflenen üç "selim"?|Aklıselim, kalbiselim, zevkiselim
+2024-2025'te başlanan sınıflar?|Okul öncesi, 1, 5 ve 9

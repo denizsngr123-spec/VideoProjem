@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AGS Yol Arkadaşım</title>
+<meta name="claude:search" content="MEB AGS Eğitim Bilimleri ve Türk Millî Eğitim Sistemi için telefonda kullanılan çalışma uygulaması. Kişi günlük planını izler, konu notlarını okur, aralıklı tekrarlı bilgi kartları ve çoktan seçmeli sorular çözer, süreli deneme yapar, yanlışlarını biriktirir. Resimli bir yol haritası, seri, puan, rozetler, odak sayacı ve haftalık grafik vardır. Sınav hazırlık uygulaması, soru bankası, flashcard, study planner.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@500;700;800&display=swap">
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<claude-header><b>AGS Yol Arkadaşım</b><button class="ust" data-a="ayar">Ayarlar</button></claude-header>
+<main id="app"><p class="bekle">Yol hazırlanıyor…</p></main>
+<div id="odakbar" hidden></div>
+<div id="toast" role="status" hidden></div>
+<nav aria-label="Bölümler"><div>
+<a href="#bugun"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7v9h-5v-6H9v6H4z"/></svg>Bugün</a>
+<a href="#calis"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6c-2-2-5-2-8-2v14c3 0 6 0 8 2 2-2 5-2 8-2V4c-3 0-6 0-8 2zm0 0v14"/></svg>Çalış</a>
+<a href="#coz"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-5L16 4l4 4L9 19zM14 6l4 4"/></svg>Çöz</a>
+<a href="#yol"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 21c12-3-4-7 6-10M12 11V3l7 3-7 3"/></svg>Yol</a>
+<a href="#ilerleme"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20v-6M12 20V9M19 20V4"/></svg>İlerleme</a>
+</div></nav>
+<dialog id="onay"><p></p><div class="iki"><button class="btn" value="0">Vazgeç</button><button class="btn ana" value="1">Evet</button></div></dialog>
+<script src="icerik.js"></script>
+<script src="uygulama.js"></script>
+</body>
+</html>

@@ -1,0 +1,77 @@
+#0
+D|Daimicilik klasik eserlere önem verir.|Hutchins'in savunduğu daimicilik büyük eserleri esas alır.
+Y|İlerlemecilik öğretmen ve konu merkezlidir.|İlerlemecilik öğrenci merkezlidir.
+Y|Çatışma kuramına göre okul eşitsizliği ortadan kaldırır.|Çatışma kuramı okulun eşitsizliği yeniden ürettiğini savunur.
+D|Tevhid-i Tedrisat Kanunu ile halifeliğin kaldırılması aynı gün gerçekleşmiştir.|İkisi de 3 Mart 1924 tarihlidir.
+Y|Köy Enstitüleri 1928'de kurulmuştur.|1940'ta kuruldu; 1928 Harf İnkılabı'nın yılıdır.
+D|Kişisel zevk için alınan eğitim, eğitimin tüketim yönünü gösterir.|Verim ve kazanç amacı taşıyan eğitim ise yatırımdır.
+#1
+Y|Buluş yoluyla öğretimde kural baştan verilir.|Kuralın baştan verildiği strateji sunuştur.
+D|Beyin fırtınasında eleştiri sona bırakılır.|Önce nicelik önemlidir.
+Y|Mavi şapka duyguları temsil eder.|Duygular kırmızı, süreci yönetmek mavi şapkadır.
+D|Teknik, yöntemin uygulanma biçimidir.|Model, strateji, yöntem ve teknik genişten dara sıralanır.
+Y|Yenilenmiş Bloom taksonomisinin en üst basamağı değerlendirmedir.|En üst basamak yaratmadır.
+D|5E modelinde keşfetme, açıklamadan önce gelir.|Öğrenci önce keşfeder, sonra kavram açıklanır.
+#2
+D|Örtüşme, öğretmenin iki işi birlikte yürütebilmesidir.|Kounin'in kavramıdır.
+Y|"Sen hep geç kalıyorsun." cümlesi ben dilidir.|Suçlayıcı olduğu için sen dilidir.
+Y|Tepkisel yaklaşımda önlem baştan alınır.|Baştan önlem alan yaklaşım önleyicidir.
+D|Dreikurs'a göre intikam alma yanlış amaçlardan biridir.|Diğerleri dikkat çekme, güç gösterme ve yetersizlik göstermedir.
+D|Yağmurda şemsiyesiz çıkıp ıslanmak doğal sonuçtur.|Kimse düzenlemeden kendiliğinden oluşur.
+Y|İstenmeyen davranışta ilk adım öğrenciyi sınıftan çıkarmaktır.|Müdahale en hafiften, sözsüz uyarıyla başlar.
+#3
+D|Örtük program yazılı değildir.|Okul kültürü ve ilişkiler yoluyla kazanılır.
+Y|Sarmal düzenlemede konu aynı düzeyde tekrarlanır.|Her dönüşte daha derin ele alınır.
+Y|Tyler modeli tümevarımsaldır.|Tümevarımsal olan Taba modelidir.
+D|"Ne öğretilecek?" sorusunun cevabı hedef ve içerikle ilgilidir.|Nasıl sorusu eğitim durumlarına aittir.
+D|CIPP modelini Stufflebeam geliştirmiştir.|Bağlam, girdi, süreç ve ürünü değerlendirir.
+Y|Dikey kaynaşıklık, aynı sınıftaki dersler arasındaki ilişkidir.|Bu yatay kaynaşıklıktır.
+#4
+Y|Güvenilir her test geçerlidir.|Test tutarlı biçimde yanlış şeyi ölçebilir.
+D|Geçerli bir test belli ölçüde güvenilirdir.|Güvenirlik geçerliğin ön koşuludur.
+Y|Madde güçlük indeksi 0,90 olan soru çok zordur.|p yükseldikçe soru kolaylaşır.
+D|Takvim yılı eşit aralıklı ölçeğe örnektir.|Başlangıç noktası bağıl olarak seçilmiştir.
+Y|Tesadüfi hatalar her ölçümde aynı miktardadır.|Her ölçümde aynı olan hata sabit hatadır.
+D|T puanlarının ortalaması 50, standart sapması 10'dur.|T = 50 + 10z.
+#5
+Y|Olumsuz pekiştirme davranışı azaltır.|Her pekiştirme davranışı artırır.
+D|Teneffüsü kısaltmak II. tip cezadır.|Hoşa giden uyaran çıkarılmıştır.
+Y|Sabit aralıklı tarife sönmeye en dirençli tarifedir.|En dirençlisi değişken oranlıdır.
+D|Bandura'ya göre öğrenme için doğrudan pekiştirilmek şart değildir.|Gözlem ve dolaylı pekiştirme yeterli olabilir.
+Y|Uzun süreli belleğin kapasitesi 7±2 birimdir.|Bu sınır kısa süreli belleğe aittir.
+D|Gizil öğrenme kavramı Tolman'a aittir.|Öğrenme her zaman hemen davranışa dönüşmez.
+#6
+D|Korunum somut işlemler döneminde kazanılır.|7–11 yaş dönemidir.
+Y|Nesne sürekliliği işlem öncesi dönemde kazanılır.|Duyusal-motor dönemde kazanılır.
+Y|Erikson'a göre ilkokul çağının çatışması kimliğe karşı rol karmaşasıdır.|Bu ergenliğe aittir; ilkokulda çalışkanlığa karşı aşağılıktır.
+D|İpotekli kimlikte araştırma yapılmadan bağlanma vardır.|Marcia'nın dört statüsünden biridir.
+D|Vygotsky dil ve sosyal etkileşimi vurgular.|Yakınsal gelişim alanı da ona aittir.
+Y|"Kanun ve düzen" Kohlberg'in gelenek öncesi düzeyindedir.|Geleneksel düzeyin evresidir.
+#7
+Y|Rehberlik yalnızca sorunlu öğrenciler içindir.|Rehberlik bütün öğrencilere yöneliktir.
+D|RAM'a yönlendirmek sevk hizmetidir.|Okul dışındaki uzman kuruma yönlendirmedir.
+Y|Sosyometri bir kişilik testidir.|Grup içi ilişkileri gösteren test dışı bir tekniktir.
+D|Holland mesleki kişilik tiplerini altıya ayırır.|Gerçekçi, araştırmacı, sanatçı, sosyal, girişimci, geleneksel.
+Y|Gizlilik ilkesinin hiçbir sınırı yoktur.|Yaşam tehlikesi gibi durumlar sınırdır.
+D|Veliye ve öğretmene öğrenci hakkında uzman desteği vermek konsültasyondur.|Müşavirlik adıyla da geçer.
+#8
+D|Dale konisinde tabana inildikçe yaşantılar somutlaşır.|Tabanda doğrudan amaçlı yaşantılar vardır.
+Y|Mayer'in tutarlılık ilkesi sunuma ilgi çekici süsler eklemeyi önerir.|Tam tersine konu dışı ögeleri çıkarmayı önerir.
+Y|Canlı çevrim içi ders asenkrondur.|Aynı anda yapıldığı için senkrondur.
+D|ARCS bir güdüleme modelidir.|Keller geliştirmiştir.
+Y|SAMR'ın en üst düzeyi yerine koymadır.|En üst düzey yeniden tanımlamadır.
+D|Ters yüz sınıfta konu anlatımı evde izlenir.|Sınıf zamanı uygulamaya ayrılır.
+#9
+Y|Millî Eğitim Şûrası'nın kararları bağlayıcıdır.|Kararlar tavsiye niteliğindedir.
+D|Okul öncesi eğitim örgün eğitimin içindedir.|Zorunlu değildir ama örgün eğitimin ilk kademesidir.
+Y|Halk eğitimi merkezleri örgün eğitim kurumudur.|Yaygın eğitim kurumudur.
+D|1739 sayılı Kanun 1973 tarihlidir.|Millî Eğitim Temel Kanunu'dur.
+Y|Süreklilik ilkesi eğitimin 12 yıl sürmesi demektir.|Eğitimin hayat boyu devam etmesi demektir.
+D|İlköğretim, ilkokul ve ortaokuldan oluşur.|Dörder yıllık iki kademedir.
+#10
+D|Maarif Modeli'nin sloganı "Köklerden Geleceğe"dir.|Hedefi yetkin ve erdemli insandır.
+Y|Rekabetçilik, modelin öğrenci profilindeki özelliklerden biridir.|Profildeki on özellik arasında yoktur.
+D|Zenginleştirme hızlı ilerleyen öğrenciler içindir.|Desteğe ihtiyaç duyanlar için destekleme yapılır.
+Y|Modelde "öğrenme çıktısı" yerine "kazanım" kullanılır.|Tam tersi: kazanım yerine öğrenme çıktısı kullanılır.
+D|Değerler, programlar arası bileşenlerden biridir.|Diğerleri sosyal-duygusal beceriler ve okuryazarlıktır.
+Y|Fiziksel beceriler modelde ayrı ve bağımsız bir çerçevedir.|Diğer becerilerle bütünleşik ele alınır.
