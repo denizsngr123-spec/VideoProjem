@@ -86,6 +86,8 @@ details summary{cursor:pointer;min-height:44px;display:flex;align-items:center;f
 
 .hab{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}
 .hab button{display:flex;align-items:center;gap:10px;background:var(--fill);min-height:52px;text-align:left}
+.gun{display:grid;border-top:1px solid var(--line);padding:4px 6px}.gun button{display:flex;align-items:center;gap:8px;padding:4px 6px;text-align:left;font-size:14px;line-height:1.25}.gun .o{width:20px;height:20px}
+.li [aria-pressed=true]+div b{text-decoration:line-through;opacity:.65}
 .o{width:24px;height:24px;border-radius:50%;border:2.5px solid var(--soft);flex:none}
 .sw{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;padding:0;text-align:left}
 .sw i{width:54px;height:32px;border-radius:16px;background:var(--line);padding:3px;flex:none}.sw i::after{content:'';display:block;width:26px;height:26px;border-radius:50%;background:#fff;box-shadow:0 1px 3px #0004}
@@ -356,6 +358,8 @@ const EXS=[2,1,4,5,0,3]; // denemede sonuç girilen dersler
 const MON=[[2026,11,'Aralık','Ara','#d63a40'],[2027,0,'Ocak','Oca','#1f6fe0'],[2027,1,'Şubat','Şub','#7c4deb'],[2027,2,'Mart','Mar','#15804b'],[2027,3,'Nisan','Nis','#bf5209'],[2027,4,'Mayıs','May','#cb3d85']];
 const DAY=['Pazar','Pazartesi','Salı','Çarşamba','Perşembe','Cuma','Cumartesi'],DS=['Pt','Sa','Ça','Pe','Cu','Ct','Pz'];
 const HAB=['Telefonsuz çalıştım','Yanlış defteri','Zamanında uyudum'];
+// Her günün görevleri. Alışkanlıklarla aynı kayıtta dururlar: sıra numaraları 3 ve 4.
+const GUN=[[3,'20 dk kitap okuma','İstediğin bir kitaptan'],[4,'20 paragraf sorusu','Kendi soru bankandan']];
 /* Tam gün müsait olunan günler: PLAN'daki iki oturuma ek olarak 09-11, 11-13 ve 14-16. Kayıtlarda sıra numaraları 2, 3, 4. */
 const EK={
 "2027-01-25":[[0,"Soru: Eğitimin Temelleri (40 soru + analiz)"],[1,"Soru: Sayılar ve basamaklar"],[4,"Soru: İslamiyet öncesi ve Türk-İslam devletleri"]],
@@ -1315,6 +1319,8 @@ function card({s,x,e}){
 }
 const habits=d=>`<div class="hab">${HAB.map((h,i)=>`<button id="h-${d}-${i}" data-a="hab" data-v="${d}|${i}" aria-pressed="${hab(d,i)}"><span class="o"></span>${h}</button>`).join('')}</div>`;
 
+const daily=d=>`<div class="list" style="--c:var(--m)">${GUN.map(([i,n,m])=>`<div class="li"><button class="tick" id="h-${d}-${i}" data-a="hab" data-v="${d}|${i}" aria-pressed="${hab(d,i)}" aria-label="${n}: tamamlandı">${CK}</button><div><b>${n}</b><small>${m}</small></div>${i===3&&d===today()&&!hab(d,i)?`<button class="btn" id="gs-${d}" data-a="read" data-v="${d}">20 dk başlat</button>`:''}</div>`).join('')}</div>`;
+
 const seg2=()=>`<div class="seg">${[['calis','Konular'],['yanlislar','Yanlış defteri']].map(([v,l])=>`<button id="sg-${v}" data-a="tab" data-v="${v}" aria-pressed="${tab===v}">${l}</button>`).join('')}</div>`;
 let openK='';
 
@@ -1354,6 +1360,7 @@ const VIEW={
   ${d!==clamp(t)?`<button class="btn" id="d0" data-a="goday" data-v="${clamp(t)}">${n>0?'İlk gün':'Bugün'}</button>`:''}
   <p>${lead}${d===EXAM?'':`Hafta ${weekOf(d)} / 20, ${phase(d)}${EK[d]?'. Tam gün: 09.00–16.00 ek oturumlar, 13.00–14.00 öğle arası.':''}`}</p></div>
   ${d===EXAM?'<div class="exam">AGS sınav günü!<br>Başarılar</div>':`<div class="two">${os.map(card).join('')||'<p class="mut">Bu günün oturumları başka güne taşındı.</p>'}</div>
+  <h2 class="sec">Her gün</h2>${daily(d)}
   <h2 class="sec">Alışkanlık takibi</h2>${habits(d)}`}
   ${ms.length?`<h2 class="sec">Telafi listesi</h2><p class="mut" style="margin:-6px 0 12px">Günü geçmiş ${ms.length} oturum işaretlenmedi.</p><div class="list">${ms.slice(-30).reverse().map(({s,e})=>`<div class="li" ${st(s.k)}>${tick(s,'m')}<div><b>${esc(nm(s))}</b><small>${SUB[s.k][0]}, ${dm(e)}, ${s.h} saat</small></div>${t<=LAST?`<button class="btn" id="tb-${s.id}" data-a="totoday" data-v="${s.id}">Bugüne al</button>`:''}</div>`).join('')}</div>`:''}`;
  },
@@ -1371,7 +1378,7 @@ const VIEW={
   return`<div class="bar"><h2>${dm(days[0])} – ${dm(days.at(-1))}</h2>${seg}<button class="ic" id="wp" data-a="wk" data-v="${wk-1}" aria-label="Önceki hafta" ${wk<2?'disabled':''}>‹</button><button class="ic" id="wn" data-a="wk" data-v="${wk+1}" aria-label="Sonraki hafta" ${wk>19?'disabled':''}>›</button>
   <p>Hafta ${wk} / 20, ${phase(days[0])}. ${dn} / ${os.length} oturum tamam.</p></div>
   <div class="mos">${MON.map(m=>`<button id="mo-${m[1]}" data-a="wk" data-v="${m[1]===11?1:weekOf(iso(new Date(m[0],m[1],1)))}" aria-pressed="${m===cur}" aria-label="${m[2]}" style="--m2:${m[4]}">${m[3]}</button>`).join('')}</div>
-  <div class="week">${days.map(d=>`<section class="day ${d===today()?'today':''}" style="--m2:${d===EXAM?'#946200':mon(d)[4]}"><button id="w-${d}" data-a="goday" data-v="${d}" aria-label="${dm(d)} gününü aç"><b>${pd(d).getDate()}</b>${DAY[pd(d).getDay()]}</button><div class="in">${d===EXAM?'<p style="padding:20px 12px;font-size:19px;line-height:1.25;font-weight:800">AGS sınav günü!</p>':onDay(d).map(({s,x})=>`<div class="mini ${x.done?'done':''}" ${st(s.k)}><div class="top">${chip(s.k)}${tick(s,'w')}</div><span class="t">${slot(s)}</span>${esc(nm(s))}${s.test?`<span class="t">${tslot(s)} konu testi, 30 soru</span>`:''}${s.ex?`<span class="t">Son saat: ${esc(s.ex)}</span>`:''}</div>`).join('')}</div></section>`).join('')}</div>
+  <div class="week">${days.map(d=>`<section class="day ${d===today()?'today':''}" style="--m2:${d===EXAM?'#946200':mon(d)[4]}"><button id="w-${d}" data-a="goday" data-v="${d}" aria-label="${dm(d)} gününü aç"><b>${pd(d).getDate()}</b>${DAY[pd(d).getDay()]}</button><div class="in">${d===EXAM?'<p style="padding:20px 12px;font-size:19px;line-height:1.25;font-weight:800">AGS sınav günü!</p>':onDay(d).map(({s,x})=>`<div class="mini ${x.done?'done':''}" ${st(s.k)}><div class="top">${chip(s.k)}${tick(s,'w')}</div><span class="t">${slot(s)}</span>${esc(nm(s))}${s.test?`<span class="t">${tslot(s)} konu testi, 30 soru</span>`:''}${s.ex?`<span class="t">Son saat: ${esc(s.ex)}</span>`:''}</div>`).join('')}</div>${d===EXAM?'':`<div class="gun">${GUN.map(([i,n])=>`<button id="u-${d}-${i}" data-a="hab" data-v="${d}|${i}" aria-pressed="${hab(d,i)}"><span class="o"></span>${n}</button>`).join('')}</div>`}</section>`).join('')}</div>
   <div class="foot"><div class="box"><h3>Bu haftanın hedefi</h3><textarea id="wg" data-w="goal" aria-label="Bu haftanın hedefi">${esc(W.goal)}</textarea></div>
   <div class="box"><h3>Alışkanlık takibi</h3><div class="hg"><i></i>${DS.map(x=>`<i>${x}</i>`).join('')}${HAB.map((h,i)=>`<span>${h}</span>`+[...Array(7)].map((_,j)=>{const d=add(a,j),off=d<START||d>LAST;return`<button id="g-${d}-${i}" data-a="hab" data-v="${d}|${i}" aria-pressed="${hab(d,i)}" aria-label="${h}, ${DAY[pd(d).getDay()]}" ${off?'disabled':''}><span class="o"></span></button>`}).join('')).join('')}</div></div>
   <div class="box"><h3>Deneme / notlar</h3><textarea id="wt" data-w="note" aria-label="Deneme ve notlar">${esc(W.note)}</textarea></div></div>`;
@@ -1405,7 +1412,7 @@ const VIEW={
   return`<div class="bar"><h2>İlerleme</h2><p>${t<START?`Plan ${HRS} saat çalışma içeriyor.`:g<0?`Plana göre ${-g} saat geridesin.`:g?`Planın ${g} saat önündesin.`:'Tam plandasın.'}</p></div>
   <div class="fig"><div><b>${h}</b><span>/ ${HRS} saat</span></div><div><b>${done.length}</b><span>/ ${WORK.length} oturum</span></div><div><b>${sr}</b><span>gün üst üste</span></div><div><b>${done.filter(o=>o.s.no).length}</b><span>/ 21 deneme</span></div></div>
   <div class="two" style="margin-top:30px"><div class="box"><h3>Derslere göre saat</h3>${SUB.slice(0,8).map(([n],k)=>{const a=WORK.filter(s=>s.k===k).reduce((x,s)=>x+s.h,0),b=done.filter(o=>o.s.k===k).reduce((x,o)=>x+o.s.h,0);return`<div class="pb" ${st(k)}><span>${n}</span><em>${b} / ${a}</em><div><i style="width:${b/a*100}%"></i></div></div>`}).join('')}</div>
-  <div style="display:grid;gap:14px;align-content:start"><div class="box"><h3>Alışkanlıklar</h3>${HAB.map((n,i)=>{let c=0;for(let j=0;j<135;j++)c+=hab(add(START,j),i);return`<div class="pb" style="--c:var(--m)"><span>${n}</span><em>${c} / ${past} gün</em><div><i style="width:${past?Math.min(100,c/past*100):0}%"></i></div></div>`}).join('')}</div>
+  <div style="display:grid;gap:14px;align-content:start"><div class="box"><h3>Her gün ve alışkanlıklar</h3>${[...GUN,...HAB.map((n,i)=>[i,n])].map(([i,n])=>{let c=0;for(let j=0;j<135;j++)c+=hab(add(START,j),i);return`<div class="pb" style="--c:var(--m)"><span>${n}</span><em>${c} / ${past} gün</em><div><i style="width:${past?Math.min(100,c/past*100):0}%"></i></div></div>`}).join('')}</div>
   <div class="box"><h3>Telefon hatırlatıcısı</h3>${window.ajanda?`<button class="sw" id="nt" data-a="notif" aria-pressed="${!!NT.on}">Oturumdan önce bildir<i></i></button>${NT.on?`<label for="nm" style="margin-top:8px">Ne kadar önce<select id="nm">${[5,10,30].map(m=>`<option value="${m}" ${m===NT.min?'selected':''}>${m} dakika</option>`).join('')}</select></label>`:''}`:`<p>${window.ajandaWeb?'Oturumları':'Kalan oturumları'} takvimine ekle; her oturumdan 10 dakika önce haber versin.</p>${window.ajandaWeb?`<a class="pri lnk" id="ics" href="ags-program.ics" target="_blank" rel="noopener">Takvime ekle</a><p class="mut" style="margin-top:10px;font-size:15px">Açılan listede “Tümünü Ekle”ye dokun. Bir kez eklemen yeterli.</p>`:`<button class="pri" id="ics" data-a="ics" style="margin-top:12px">Takvim dosyasını indir</button>`}<p style="margin-top:12px">Takvimine daha önce eklediysen yalnız 25 Ocak – 5 Şubat ek oturumlarını al.</p>${window.ajandaWeb?`<a class="btn lnk" id="icsek" href="ags-ek-oturumlar.ics" target="_blank" rel="noopener">Ek oturumları ekle</a>`:`<button class="btn" id="icsek" data-a="icsek" style="margin-top:12px">Ek oturumları indir</button>`}`}</div>
   <div class="box"><h3>Kayıtlar</h3><p class="mut" id="stat">${status}</p><div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:12px"><button class="btn" id="bk" data-a="backup">Yedek al</button><button class="btn" id="br" data-a="restore">Yedeği yükle</button></div><input type="file" id="bf" accept=".json,application/json" hidden></div></div></div>
   <h2 class="sec">Konu listesi</h2><div class="top2">${[0,1,2,3,4,5].map(k=>`<div class="tp" ${st(k)}>${chip(k)}${Object.entries(tp[k]).map(([n,p])=>{const nx=p.find(s=>!on(s))||p.at(-1);return`<button data-a="goday" id="tp-${nx.id}" data-v="${eff(nx)}" aria-label="${esc(n)}, ${p.filter(on).length}/${p.length} bölüm tamam">${esc(n)}<span class="pip">${p.map(s=>`<i class="${on(s)?'on':''}"></i>`).join('')}</span></button>`}).join('')}</div>`).join('')}</div>`;
@@ -1476,14 +1483,15 @@ function toast(m,undo){
 
 /* Süre sayacı */
 let ac;
+const tn=id=>BY[id]?.t||(/^g-\d/.test(id)?GUN[0][1]:'');
 const left=()=>T?T.end?Math.max(0,T.end-Date.now()):T.left:0;
-const saveT=()=>{mem.set('ags-timer',T);if(!T?.rang)window.ajanda?.timer(T?.end||0,T?BY[T.id].t:'')};
+const saveT=()=>{mem.set('ags-timer',T);if(!T?.rang)window.ajanda?.timer(T?.end||0,T?tn(T.id):'')};
 function beep(){try{for(let i=0;i<3;i++){const o=ac.createOscillator(),g=ac.createGain();o.frequency.value=880;g.gain.value=.15;o.connect(g).connect(ac.destination);o.start(ac.currentTime+i*.4);o.stop(ac.currentTime+i*.4+.2)}}catch{}}
 function drawT(full){
- const e=$('tm');if(!T||!BY[T.id]){e.hidden=true;return}
+ const e=$('tm');if(!T||!tn(T.id)){e.hidden=true;return}
  const m=Math.ceil(left()/1000),over=!m;
  if(over&&!T.rang){T.rang=1;saveT();beep();full=true}
- if(full||e.hidden){e.hidden=false;e.className=over?'over':'';e.innerHTML=`<div><b></b>${over?'Süre doldu: ':''}${esc(BY[T.id].t)}</div>${over?'':`<button data-a="pause">${T.end?'Duraklat':'Devam'}</button>`}<button class="ok" data-a="tdone">Bitirdim</button><button data-a="tstop" aria-label="Sayacı kapat">Kapat</button>`}
+ if(full||e.hidden){e.hidden=false;e.className=over?'over':'';e.innerHTML=`<div><b></b>${over?'Süre doldu: ':''}${esc(tn(T.id))}</div>${over?'':`<button data-a="pause">${T.end?'Duraklat':'Devam'}</button>`}<button class="ok" data-a="tdone">Bitirdim</button><button data-a="tstop" aria-label="Sayacı kapat">Kapat</button>`}
  const h=Math.floor(m/3600),p=x=>String(x).padStart(2,'0');
  e.querySelector('b').textContent=(h?h+':':'')+p(Math.floor(m/60)%60)+':'+p(m%60);
 }
@@ -1557,7 +1565,7 @@ const ACT={
  qagain(){begin(Q.m,Q.n,mix(Q.L))},
  qclose(){const f=Q.from||'calis';if(Q.end||!Q.A.some(a=>a!=null)&&!Q.re)Q=null;saveQ();go(f)},
  tick(v){const s=BY[v],o=sd(s).done;setS(s,{done:o?null:Date.now()});window.ajanda?.tap();if(!o&&T?.id===v){T=null;saveT();drawT()}render()},
- hab(v){const[d,i]=v.split('|');put('d-'+d,{h:{[i]:!hab(d,i)}});render()},
+ hab(v){const[d,i]=v.split('|');put('d-'+d,{h:{[i]:!hab(d,i)}});if(+i===3&&T?.id==='g-'+d&&hab(d,3)){T=null;saveT();drawT()}render()},
  day(v){sel=clamp(add(sel,+v));render()},
  goday(v){sel=v;tab==='bugun'?render():go('bugun')},
  wk(v){wk=Math.max(1,Math.min(20,+v));render()},
@@ -1567,8 +1575,9 @@ const ACT={
  back(v){const s=BY[v],old=sd(s).to;setS(s,{to:null});render();toast('Eski gününe alındı.',()=>setS(s,{to:old}))},
  totoday(v){const s=BY[v],old=sd(s).to||null,t=clamp(today());setS(s,{to:t===s.d?null:t});sel=t;render();toast('Bugüne eklendi.',()=>setS(s,{to:old}))},
  start(v){try{ac??=new AudioContext();ac.resume()}catch{}const ms=(dur||BY[v].h*60)*6e4;T={id:v,end:Date.now()+ms,left:ms};saveT();drawT(true)},
+ read(v){try{ac??=new AudioContext();ac.resume()}catch{}T={id:'g-'+v,end:Date.now()+12e5,left:12e5};saveT();drawT(true)},
  pause(){if(T.end){T.left=left();T.end=0}else T.end=Date.now()+T.left;saveT();drawT(true)},
- tdone(){setS(BY[T.id],{done:Date.now()});T=null;saveT();drawT();render();toast('Oturum tamamlandı.')},
+ tdone(){const g=!BY[T.id];if(g)put('d-'+T.id.slice(2),{h:{3:true}});else setS(BY[T.id],{done:Date.now()});T=null;saveT();drawT();render();toast(g?'Kitap okuma tamamlandı.':'Oturum tamamlandı.')},
  tstop(){const o=T;T=null;saveT();drawT();toast('Sayaç kapatıldı.',()=>{T=o;saveT();drawT(true)})},
  ics:saveIcs,
  icsek(){return saveFile('ags-ek-oturumlar.ics',ics(true),'text/calendar','Dosyayı açıp takvimine ekle.')},
