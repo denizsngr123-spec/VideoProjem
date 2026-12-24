@@ -167,6 +167,9 @@ form{display:grid;gap:12px}
 .kl details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:0 14px}
 .kl summary{color:var(--ink);gap:12px;min-height:50px;line-height:1.3}.kl summary span{flex:1}.kl summary small{color:var(--soft);font-size:14px;white-space:nowrap}
 .kl .pk{padding-bottom:14px}
+.kt{background:var(--card);border:1.5px solid color-mix(in srgb,var(--c) 40%,transparent);border-radius:14px;padding:12px 14px;display:grid;gap:4px}
+.kt>span,.kt p{color:var(--soft);font-weight:600;font-size:15px}.kt .pair{margin:6px 0 4px}
+.kl .kt{margin-bottom:14px}
 .qz{max-width:680px;margin:auto;display:grid;gap:14px}
 .qz .pb{margin:0}
 .qb{background:light-dark(color-mix(in srgb,var(--c) 7%,#fff),color-mix(in srgb,var(--c) 17%,#1d1b25));border:1.5px solid color-mix(in srgb,var(--c) 26%,transparent);border-radius:18px;padding:20px;display:grid;gap:12px;justify-items:start;overflow-wrap:anywhere}
@@ -1253,9 +1256,16 @@ function topics(s){
  if(r)return r[1].split(' ');
  if(n.includes('bu haftanın')){const L=[...new Set(SES.filter(o=>o.k<6&&weekOf(o.d)===weekOf(s.d)).flatMap(topics))].filter(t=>!n.includes('EB')||TB[t].k===0);if(L.length)return L}
  if(s.k<6&&!n.includes('yanlış'))return TP.filter(t=>t.k===s.k).map(t=>t.id);
- const ok=t=>s.k===7||TB[t].k===s.k,w=[...new Set(weak().map(x=>x[0]))].filter(ok);
+ const ok=t=>s.k===7||TB[t].k===s.k,w=[...new Set([...TP.filter(t=>low(t.id)).map(t=>t.id),...weak().map(x=>x[0])])].filter(ok);
  return w.length?w:[...new Set(SES.filter(o=>o.kind==='Konu'&&o.d<=s.d).map(o=>TN[o.t]))].filter(ok);
 }
+// Konu testi: konunun son bölümünün son 45 dakikası, kendi soru bankasından 30 soru. Sonuç q-<konu>.t içinde { d, y }
+for(const s of SES)if(s.kind==='Konu'&&s.part===s.of)s.test=TN[s.t];
+const tslot=s=>{const e=s.a+s.h-(s.ex?1:0);return`${e-1}.15–${e}.00`};
+const tr=id=>{const r=doc('q-'+id).t||{},n=v=>v==null||!(+v>=0&&+v<=30)?null:+v;return{d:n(r.d),y:n(r.y)}};
+const low=id=>{const{d}=tr(id);return d!=null&&d<21};
+const tsum=id=>{const{d,y}=tr(id);return d==null?'Bitirince sonucunu yaz.':`30 soruda ${d} doğru, ${y||0} yanlış, ${Math.max(0,30-d-(y||0))} boş.${d<21?' Bu konu zayıf konu tekrarlarında karşına çıkacak.':''}`};
+const tbox=(id,w)=>{const r=tr(id);return`<div class="kt"><b>Konu testi, 30 soru</b><span>${w}</span><div class="pair">${[['d','Doğru'],['y','Yanlış']].map(([q,l])=>`<label for="kt-${id}-${q}">${l}<input id="kt-${id}-${q}" data-kt="${id}|${q}" inputmode="numeric" maxlength="2" value="${r[q]??''}"></label>`).join('')}</div><p id="kr-${id}">${tsum(id)}</p></div>`};
 const mix=L=>L.map(x=>[Math.random(),x]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);
 // Bilinmeyenler önce, konular arasında eşit dağılsın
 const pick=(ts,y,n)=>mix(ts.flatMap(t=>mix(TB[t][y].map((_,i)=>[t,y,i])).sort((a,b)=>(kv(...a)===1)-(kv(...b)===1)).map((x,r)=>({x,r:r+(kv(...x)===1?99:0)})))).sort((a,b)=>a.r-b.r).slice(0,n).map(o=>o.x);
@@ -1295,6 +1305,7 @@ function card({s,x,e}){
  <label for="n-${s.id}">Not<textarea id="n-${s.id}" data-n="${s.id}" rows="2" placeholder="Kaynak, sayfa, takıldığın yer">${esc(x.note)}</textarea></label>
  <div class="acts">${s.h&&!x.done?`<button class="sub" id="go-${s.id}" data-a="start" data-v="${s.id}">Süreyi başlat</button><select id="du-${s.id}" data-du aria-label="Süre">${[0,50,25].map(m=>`<option value="${m}" ${m===dur?'selected':''}>${m?m+' dk':s.h+' saat'}</option>`).join('')}</select>`:''}
  ${s.no?`<button class="btn" id="ex-${s.id}" data-a="exam" data-v="${s.no}">Sonucu gir</button>`:''}</div>
+ ${s.test?tbox(s.test,`${tslot(s)}, kendi soru bankandan`):''}
  ${(ts=>ts.length?`<div><p style="margin-bottom:6px">${ts.length>1?`Bu oturumun ${ts.length} konusundan karışık çalış`:'Bu konuyu pekiştir'}</p>${pk(ts,s.id,ts.length>1?s.t.replace(/ \(40 soru.*$/,''):'')}</div>`:'')(topics(s))}
  ${x.done?'':`<details><summary>Başka güne taşı</summary><div class="mv"><input type="date" id="mv-${s.id}" aria-label="Yeni gün" min="${START}" max="${LAST}" value="${e}"><button class="btn" id="mb-${s.id}" data-a="move" data-v="${s.id}">Taşı</button>${mv?`<button class="btn" id="mr-${s.id}" data-a="back" data-v="${s.id}">Eski gününe al</button>`:''}</div></details>`}
  </article>`;
@@ -1307,9 +1318,9 @@ let openK='';
 const VIEW={
  calis(){
   const w=weak().length,tot=TP.reduce((n,t)=>n+t.K.length+t.D.length+t.S.length,0),kn=TP.reduce((n,t)=>n+knows(t.id),0);
-  return`<div class="bar"><h2>Konu çalış</h2>${seg2()}<p>${kn?`${tot} kart ve sorunun ${kn} tanesini öğrendin.`:`${TP.length} konuda ${tot} kart ve soru var.`}</p></div>
+  return`<div class="bar"><h2>Konu çalış</h2>${seg2()}<p>${kn?`${tot} kart ve sorunun ${kn} tanesini öğrendin.`:`${TP.length} konuda ${tot} kart ve soru var.`} Konu testi: ${TP.filter(t=>tr(t.id).d!=null).length} / ${TP.length}.</p></div>
   <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px"><button class="pri" id="kx" data-a="mixed">Karışık mini deneme, 20 soru</button>${w?`<button class="btn" id="kw" data-a="weak">Bilemediklerimi çöz (${w})</button>`:''}${Q&&!Q.end?`<button class="btn" id="kr" data-a="tab" data-v="soru">Yarım kalana dön</button>`:''}</div>
-  <div class="two" style="gap:26px 20px">${[0,1,2,3,4,5].map(k=>`<section class="kl" ${st(k)}><div>${chip(k)}</div>${k===3?'<p class="mut" style="font-size:15px">Kanunlar değişebilir. Sınavdan önce mevzuat.gov.tr’deki güncel metne bak.</p>':''}${TP.filter(t=>t.k===k).map(t=>`<details data-k="${t.id}" ${openK===t.id?'open':''}><summary id="ks-${t.id}"><span>${esc(t.n)}</span><small>${knows(t.id)} / ${t.K.length+t.D.length+t.S.length}</small></summary>${pk([t.id],t.id)}</details>`).join('')}</section>`).join('')}</div>`;
+  <div class="two" style="gap:26px 20px">${[0,1,2,3,4,5].map(k=>`<section class="kl" ${st(k)}><div>${chip(k)}</div>${k===3?'<p class="mut" style="font-size:15px">Kanunlar değişebilir. Sınavdan önce mevzuat.gov.tr’deki güncel metne bak.</p>':''}${TP.filter(t=>t.k===k).map(t=>`<details data-k="${t.id}" ${openK===t.id?'open':''}><summary id="ks-${t.id}"><span>${esc(t.n)}</span><small>${knows(t.id)} / ${t.K.length+t.D.length+t.S.length}</small></summary>${pk([t.id],t.id)}${(s=>tbox(t.id,`${dm(eff(s))}, ${tslot(s)}`))(SES.find(s=>s.test===t.id))}</details>`).join('')}</section>`).join('')}</div>`;
  },
  soru(){
   const n=Q.L.length,ttl=Q.n||TB[Q.L[0][0]].n;
@@ -1357,7 +1368,7 @@ const VIEW={
   return`<div class="bar"><h2>${dm(days[0])} – ${dm(days.at(-1))}</h2>${seg}<button class="ic" id="wp" data-a="wk" data-v="${wk-1}" aria-label="Önceki hafta" ${wk<2?'disabled':''}>‹</button><button class="ic" id="wn" data-a="wk" data-v="${wk+1}" aria-label="Sonraki hafta" ${wk>19?'disabled':''}>›</button>
   <p>Hafta ${wk} / 20, ${phase(days[0])}. ${dn} / ${os.length} oturum tamam.</p></div>
   <div class="mos">${MON.map(m=>`<button id="mo-${m[1]}" data-a="wk" data-v="${m[1]===11?1:weekOf(iso(new Date(m[0],m[1],1)))}" aria-pressed="${m===cur}" aria-label="${m[2]}" style="--m2:${m[4]}">${m[3]}</button>`).join('')}</div>
-  <div class="week">${days.map(d=>`<section class="day ${d===today()?'today':''}" style="--m2:${d===EXAM?'#946200':mon(d)[4]}"><button id="w-${d}" data-a="goday" data-v="${d}" aria-label="${dm(d)} gününü aç"><b>${pd(d).getDate()}</b>${DAY[pd(d).getDay()]}</button><div class="in">${d===EXAM?'<p style="padding:20px 12px;font-size:19px;line-height:1.25;font-weight:800">AGS sınav günü!</p>':onDay(d).map(({s,x})=>`<div class="mini ${x.done?'done':''}" ${st(s.k)}><div class="top">${chip(s.k)}${tick(s,'w')}</div><span class="t">${slot(s)}</span>${esc(nm(s))}${s.ex?`<span class="t">Son saat: ${esc(s.ex)}</span>`:''}</div>`).join('')}</div></section>`).join('')}</div>
+  <div class="week">${days.map(d=>`<section class="day ${d===today()?'today':''}" style="--m2:${d===EXAM?'#946200':mon(d)[4]}"><button id="w-${d}" data-a="goday" data-v="${d}" aria-label="${dm(d)} gününü aç"><b>${pd(d).getDate()}</b>${DAY[pd(d).getDay()]}</button><div class="in">${d===EXAM?'<p style="padding:20px 12px;font-size:19px;line-height:1.25;font-weight:800">AGS sınav günü!</p>':onDay(d).map(({s,x})=>`<div class="mini ${x.done?'done':''}" ${st(s.k)}><div class="top">${chip(s.k)}${tick(s,'w')}</div><span class="t">${slot(s)}</span>${esc(nm(s))}${s.test?`<span class="t">${tslot(s)} konu testi, 30 soru</span>`:''}${s.ex?`<span class="t">Son saat: ${esc(s.ex)}</span>`:''}</div>`).join('')}</div></section>`).join('')}</div>
   <div class="foot"><div class="box"><h3>Bu haftanın hedefi</h3><textarea id="wg" data-w="goal" aria-label="Bu haftanın hedefi">${esc(W.goal)}</textarea></div>
   <div class="box"><h3>Alışkanlık takibi</h3><div class="hg"><i></i>${DS.map(x=>`<i>${x}</i>`).join('')}${HAB.map((h,i)=>`<span>${h}</span>`+[...Array(7)].map((_,j)=>{const d=add(a,j),off=d<START||d>LAST;return`<button id="g-${d}-${i}" data-a="hab" data-v="${d}|${i}" aria-pressed="${hab(d,i)}" aria-label="${h}, ${DAY[pd(d).getDay()]}" ${off?'disabled':''}><span class="o"></span></button>`}).join('')).join('')}</div></div>
   <div class="box"><h3>Deneme / notlar</h3><textarea id="wt" data-w="note" aria-label="Deneme ve notlar">${esc(W.note)}</textarea></div></div>`;
@@ -1478,7 +1489,7 @@ setInterval(()=>T&&drawT(),500);
 function ics(ek){
  const t=today(),q=s=>s.replace(/([,;\\])/g,'\\$1'),z=d=>d.replace(/-/g,''),hh=(d,h)=>h>=24?z(add(d,1))+'T000000':z(d)+'T'+String(h).padStart(2,'0')+'0000',now=new Date().toISOString().replace(/[-:]|\.\d+/g,'');
  const L=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//AGS ajanda//TR','CALSCALE:GREGORIAN'];
- for(const{s,x,e}of A)if(!x.done&&e>=t&&(ek!==true||s.i>1))L.push('BEGIN:VEVENT','UID:'+s.id.replace('/','-')+'@ags-ajanda','DTSTAMP:'+now,'DTSTART:'+hh(e,s.a),'DTEND:'+hh(e,s.a+(s.h||2)),'SUMMARY:'+q(s.no||s.k>6?s.t:SUB[s.k][0]+': '+nm(s)),...(s.ex?['DESCRIPTION:'+q('Son saat: '+s.ex)]:[]),'BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:Oturum 10 dakika sonra','TRIGGER:-PT10M','END:VALARM','END:VEVENT');
+ for(const{s,x,e}of A)if(!x.done&&e>=t&&(ek!==true||s.i>1))L.push('BEGIN:VEVENT','UID:'+s.id.replace('/','-')+'@ags-ajanda','DTSTAMP:'+now,'DTSTART:'+hh(e,s.a),'DTEND:'+hh(e,s.a+(s.h||2)),'SUMMARY:'+q(s.no||s.k>6?s.t:SUB[s.k][0]+': '+nm(s)),...(s.ex||s.test?['DESCRIPTION:'+q([s.test?tslot(s)+' konu testi, 30 soru':'',s.ex?'Son saat: '+s.ex:''].filter(Boolean).join('. '))]:[]),'BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:Oturum 10 dakika sonra','TRIGGER:-PT10M','END:VALARM','END:VEVENT');
  if(ek===true)L.push('END:VCALENDAR');else L.push('BEGIN:VEVENT','UID:sinav@ags-ajanda','DTSTAMP:'+now,'DTSTART;VALUE=DATE:20270508','SUMMARY:AGS sınav günü','END:VEVENT','END:VCALENDAR');
  // RFC 5545: satırlar 75 baytı geçmesin
  const enc=new TextEncoder();
@@ -1491,7 +1502,7 @@ const saveIcs=()=>saveFile('ags-calisma-programi.ics',ics(),'text/calendar','Dos
 function planN(ask){
  if(!window.ajanda)return;
  const L=[];
- if(NT.on)for(const{s,x,e}of A){const w=pd(e);w.setHours(s.a,-NT.min);if(!x.done&&+w>Date.now())L.push({at:+w,day:e,title:SUB[s.k][0]+' '+NT.min+' dakika sonra',body:slot(s)+'  '+nm(s)})}
+ if(NT.on)for(const{s,x,e}of A){const w=pd(e);w.setHours(s.a,-NT.min);if(!x.done&&+w>Date.now())L.push({at:+w,day:e,title:SUB[s.k][0]+' '+NT.min+' dakika sonra',body:slot(s)+'  '+nm(s)+(s.test?', sonunda konu testi':'')})}
  L.sort((a,b)=>a.at-b.at);
  return window.ajanda.plan(L.slice(0,60),ask===true);
 }
@@ -1584,6 +1595,10 @@ V.addEventListener('input',e=>{
  else if(x.w)put('w-'+wk,{[x.w]:el.value},800);
  else if(x.en)put('e-'+x.en,{note:el.value},800);
  else if(x.p){if((n=val(100))!==undefined){put('e-'+x.p,{p:n},800);live()}}
+ else if(x.kt){
+  const[id,q]=x.kt.split('|'),v=el.value.trim(),n=v===''?null:+v,o=+tr(id)[q==='d'?'y':'d']||0,ok=n===null||(Number.isInteger(n)&&n>=0&&n+o<=30);el.setAttribute('aria-invalid',!ok);
+  if(ok)put('q-'+id,{t:{[q]:n}},800);$('kr-'+id).textContent=ok?tsum(id):'Doğru ve yanlış toplamı 30’u geçemez.';
+ }
  else if(x.q){const[a,k,q]=x.q.split('|');if((n=val(100))!==undefined){put('e-'+a,{r:{[k]:{[q]:n}}},800);live()}}
  else if(x.y){if((n=val(100))!=null){put('y',{[x.y]:n},800);live()}}
  else if(el.id==='nm'){NT.min=+el.value;mem.set('ags-notif',NT);planN()}
