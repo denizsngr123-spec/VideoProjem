@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <title>AGS çalışma ajandası</title>
-<meta name="claude:search" content="AGS sınavı için 24 Aralık 2026 – 8 Mayıs 2027 arası 20 haftalık çalışma ajandası uygulaması. Günlük oturumlar işaretlenir, süre tutulur, kaçan oturum başka güne taşınır; deneme puanları, yanlış defteri, alışkanlıklar ve ders ilerlemesi izlenir. 43 konunun her biri için bilgi kartı, doğru/yanlış ve mini deneme soruları var. Üstte ayın renginde, 8 Mayıs zirvesine çıkan 135 günlük patikalı bir dağ manzarası, büyük geri sayım ve hafta şeridi var. Study planner, exam tracker, countdown.">
+<meta name="claude:search" content="AGS sınavı için 24 Aralık 2026 – 8 Mayıs 2027 arası 20 haftalık çalışma ajandası uygulaması. Günlük oturumlar işaretlenir, süre tutulur, kaçan oturum başka güne taşınır; deneme puanları, yanlış defteri, alışkanlıklar ve ders ilerlemesi izlenir. 43 konunun her biri için bilgi kartı, doğru/yanlış ve mini deneme soruları var. Üstte 8 Mayıs zirvesine çıkan 135 günlük patikalı dağ, büyük geri sayım ve hafta şeridi var; manzara aya göre kış, bahar ve yaz olur. Study planner, exam tracker, countdown.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fffefa,#17161d);--card:light-dark(#fff,#211f2a);--ink:light-dark(#23243a,#f1eff7);--soft:light-dark(#5d6078,#b3b0c4);--line:light-dark(#e6e1d6,#3a3747);--fill:light-dark(#f4f1e8,#2c2937);--m:#d63a40}
+:root{color-scheme:light dark;--bg:light-dark(color-mix(in srgb,var(--m) 3%,#fffefa),color-mix(in srgb,var(--m) 5%,#17161d));--card:light-dark(#fff,#211f2a);--ink:light-dark(#23243a,#f1eff7);--soft:light-dark(#5d6078,#b3b0c4);--line:light-dark(#e6e1d6,#3a3747);--fill:light-dark(#f4f1e8,#2c2937);--m:#d63a40}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:16px}
@@ -25,8 +25,7 @@ label input,label select,label textarea{margin-top:4px;color:var(--ink);font-wei
 [hidden]{display:none!important}
 .wrap{max-width:1200px;margin:auto;padding-inline:max(16px,3vw)}
 
-/* Üst alan: ayın renginden türeyen katmanlı dağ manzarası */
-:root{--sky:color-mix(in srgb,var(--m) 64%,#1c0f2e);--rock:color-mix(in srgb,var(--m) 46%,#1c0f2e);--shade:color-mix(in srgb,var(--m) 34%,#1c0f2e);--soil:color-mix(in srgb,var(--m) 22%,#1c0f2e)}
+/* Üst alan: mevsime göre değişen dağ manzarası. Sahne renkleri TEMA'dan gelir. */
 header{background:var(--sky);color:#fff}
 body::before{content:'';position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--sky);z-index:4}
 #sc{position:relative;padding-top:env(safe-area-inset-top,0px)}
@@ -37,13 +36,21 @@ h1{font-size:28px;line-height:1.1;font-weight:800;letter-spacing:-.02em;text-wra
 #cd{text-align:right;line-height:1;flex:none;font-weight:700}
 #cd b{display:block;font-size:46px;font-weight:800;letter-spacing:-.04em;line-height:.9;margin-bottom:6px}
 #road{position:absolute;inset:0;width:100%;height:100%;cursor:pointer;touch-action:manipulation}
-#road text{font:800 13px Nunito,sans-serif;fill:#fff;paint-order:stroke;stroke:var(--shade);stroke-width:4px;stroke-linejoin:round}
+#road text{font:800 13px Nunito,sans-serif;fill:var(--lab);paint-order:stroke;stroke:var(--labs);stroke-width:4px;stroke-linejoin:round}
 [data-tab=bugun] #sc{min-height:calc(352px + env(safe-area-inset-top,0px))}
 [data-tab=bugun] .hd{display:block}
 [data-tab=bugun] #cd{text-align:left;font-size:19px;margin-top:16px}
 [data-tab=bugun] #cd b{font-size:clamp(112px,13vw,148px);line-height:.82;margin:0 0 10px -5px}
 [data-tab=bugun] #cd .w{font-size:72px;margin-left:-2px}
 @media(max-width:350px){[data-tab=bugun] h1{font-size:23px}[data-tab=bugun] #sub{font-size:13px}[data-tab=bugun] #cd b{font-size:92px}}
+#fall{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+#fall i{position:absolute;top:var(--y);left:var(--x);width:var(--z);height:var(--z);opacity:.85}
+#fall.kar i{background:#fff;border-radius:50%}
+#fall.yagmur i{width:2px;height:15px;background:#ffffff8c;border-radius:1px;rotate:12deg}
+#fall.yaprak i{height:calc(var(--z)*.7);background:#ffc4dc;border-radius:80% 0 80% 0}
+@media(prefers-reduced-motion:no-preference){#fall i{top:-20px;animation:dus var(--s) linear var(--g) infinite}#fall.yagmur i{animation-name:yag}}
+@keyframes dus{50%{transform:translate(18px,230px) rotate(180deg)}to{transform:translate(-8px,460px) rotate(360deg)}}
+@keyframes yag{to{transform:translate(-96px,460px)}}
 #week{background:var(--soil)}
 #week .wrap{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;padding-block:10px 12px}
 #week button{color:#fff;padding:7px 0 9px;border-radius:14px;display:grid;justify-items:center;gap:1px;line-height:1.15;font-size:13px}
@@ -215,7 +222,7 @@ button.qb .a{font-size:18px;font-weight:600;line-height:1.45}
 </head>
 <body data-tab="bugun">
 <header>
- <div id="sc"><svg id="road" role="img" aria-label="Zirvesinde 8 Mayıs bayrağı olan dağa çıkan 135 günlük patika"></svg>
+ <div id="sc"><svg id="road" role="img" aria-label="Zirvesinde 8 Mayıs bayrağı olan dağa çıkan 135 günlük patika"></svg><div id="fall" aria-hidden="true"></div>
  <div class="wrap hd"><div><h1>8 Mayıs'a giden yol</h1><p id="sub"></p></div><p id="cd"></p></div></div>
  <div id="week"><div class="wrap" role="group" aria-label="Haftanın günleri"></div></div>
 </header>
@@ -372,7 +379,16 @@ const PLAN=[
 
 const SUB=[['Eğitim Bilimleri','#5553d0'],['Sayısal','#1f6fe0'],['Sözel','#cb3d85'],['Mevzuat','#15804b'],['Tarih','#bf5209'],['Coğrafya','#0b7f7f'],['Deneme','#d63a40'],['Tekrar','#7c4deb'],['Dinlen','#946200']];
 const EXS=[2,1,4,5,0,3]; // denemede sonuç girilen dersler
-const MON=[[2026,11,'Aralık','Ara','#d63a40'],[2027,0,'Ocak','Oca','#1f6fe0'],[2027,1,'Şubat','Şub','#7c4deb'],[2027,2,'Mart','Mar','#15804b'],[2027,3,'Nisan','Nis','#bf5209'],[2027,4,'Mayıs','May','#cb3d85']];
+const MON=[[2026,11,'Aralık','Ara','#d63a40'],[2027,0,'Ocak','Oca','#1f6fe0'],[2027,1,'Şubat','Şub','#7c4deb'],[2027,2,'Mart','Mar','#15804b'],[2027,3,'Nisan','Nis','#cb3d85'],[2027,4,'Mayıs','May','#bf5209']];
+/* Mevsim sahneleri, ay numarasına göre. d: yağan ya da süzülen şey, cap: zirvedeki kar, tr/dn/ms: patikada gelecek, biten ve kaçan gün */
+const TEMA={
+11:{d:'kar',n:16,sky:'#6b1e3d',mid:'#c4474d',glow:'#ffc79a',sun:'#fff0d8',far:'#d9736b',hill:'#a23a49',rock:'#61233f',shade:'#481932',soil:'#30112a',cap:.2,tr:'#dba3a6',ms:'#a8707c'},
+0:{d:'kar',n:22,sky:'#0b1d49',mid:'#1f4b98',glow:'#8fbdf0',sun:'#f4f8ff',far:'#4472b8',hill:'#2f5aa3',rock:'#27457f',shade:'#1b3266',soil:'#0f1e45',cap:.3,tr:'#a9c3ea',ms:'#6b87b8'},
+1:{d:'kar',n:38,sky:'#3d4a96',mid:'#7b89d6',glow:'#ece9ff',sun:'#ffffff',far:'#6a77c4',hill:'#a6b0e6',rock:'#f3f5ff',shade:'#cfd6f5',soil:'#2a2f66',cap:0,tr:'#8893d0',dn:'#e07b00',ms:'#c0a58c',lab:'#2a2f66',mk:'#2a2f66'},
+2:{d:'yagmur',n:16,sky:'#175c66',mid:'#3f9c8c',glow:'#f7efb2',sun:'#fff6c4',far:'#3b8f85',hill:'#3f9160',rock:'#2c6b4b',shade:'#21543d',soil:'#12362a',cap:.13,tr:'#a5d3b4',ms:'#6b9b7f'},
+3:{d:'yaprak',n:18,sky:'#86306f',mid:'#d96c9f',glow:'#ffe6c8',sun:'#fff3dc',far:'#b4578f',hill:'#6f9b5c',rock:'#3d7d57',shade:'#2d6348',soil:'#1c3f31',cap:.06,tr:'#b5dcb9',ms:'#7ba889'},
+4:{d:'',n:0,sky:'#0a68b0',mid:'#2b9bd8',glow:'#ffeb9c',sun:'#ffd93b',far:'#2a86a8',hill:'#58b35c',rock:'#2f9150',shade:'#227643',soil:'#124d2c',cap:0,tr:'#cdeebc',ms:'#8cc48f'}
+};
 const DAY=['Pazar','Pazartesi','Salı','Çarşamba','Perşembe','Cuma','Cumartesi'],DS=['Pt','Sa','Ça','Pe','Cu','Ct','Pz'];
 const HAB=['Telefonsuz çalıştım','Yanlış defteri','Zamanında uyudum'];
 // Her günün görevleri. Alışkanlıklarla aynı kayıtta dururlar: sıra numaraları 3 ve 4.
@@ -1390,7 +1406,7 @@ const VIEW={
     const os=onDay(d),k=os.filter(o=>o.x.done).length,full=os.length&&k===os.length,den=os.some(o=>o.s.no);
     h+=`<button data-a="goday" id="c-${d}" data-v="${d}" class="${d===EXAM?'ex':full?'full':k?'half':''} ${den?'den':''} ${d===today()?'tod':''}" aria-label="${dm(d)}${den?', deneme günü':''}${d===EXAM?', sınav':`, ${k}/${os.length} tamam`}">${i}</button>`}
    return`<section class="mon" style="--m2:${c}"><h3>${n} ${y}</h3><div>${h}</div></section>`}).join('')}</div>`;
-  const a=add('2026-12-21',(wk-1)*7),days=[...Array(7)].map((_,i)=>add(a,i)).filter(d=>d>=START&&d<=EXAM),W=doc('w-'+wk),cur=mon(days[0]);
+  const a=add('2026-12-21',(wk-1)*7),days=[...Array(7)].map((_,i)=>add(a,i)).filter(d=>d>=START&&d<=EXAM),W=doc('w-'+wk),cur=mon(days.at(-1));
   const os=days.flatMap(onDay).filter(o=>o.s.h),dn=os.filter(o=>o.x.done).length;
   return`<div class="bar"><h2>${dm(days[0])} – ${dm(days.at(-1))}</h2>${seg}<button class="ic" id="wp" data-a="wk" data-v="${wk-1}" aria-label="Önceki hafta" ${wk<2?'disabled':''}>‹</button><button class="ic" id="wn" data-a="wk" data-v="${wk+1}" aria-label="Sonraki hafta" ${wk>19?'disabled':''}>›</button>
   <p>Hafta ${wk} / 20, ${phase(days[0])}. ${dn} / ${os.length} oturum tamam.</p></div>
@@ -1461,35 +1477,63 @@ let pts=[];
 function road(){
  const S=$('road'),W=S.clientWidth,H0=S.clientHeight;if(!W)return;
  const top=parseFloat(getComputedStyle($('sc')).paddingTop)||0,H=H0-top,big=W>620,X=x=>x*W,Y=y=>top+y*H,at=(x,y)=>X(x).toFixed(1)+' '+Y(y).toFixed(1);
- const poly=(L,c)=>`<path d="M${L.map(p=>at(...p)).join('L')}Z" style="fill:${c}"/>`,m=(p,c)=>`color-mix(in srgb,var(--m) ${p}%,${c})`;
- const px=.8,py=.2,sx=Math.min(X(.2),130)/W,mo=pd(sel).getMonth(),cap={11:.15,0:.17,1:.15,2:.1,3:.06,4:.035}[mo];
+ const T=TEMA[pd(sel).getMonth()],mo=pd(sel).getMonth(),poly=(L,c)=>`<path d="M${L.map(p=>at(...p)).join('L')}Z" fill="${c}"/>`,rgb=(p,a,b)=>`color-mix(in srgb,${a} ${p}%,${b})`;
+ const px=.8,py=.2,sr=mo===4?(big?58:42):big?64:46,cx=X(px)-Math.min(X(.2),130)*.42,cy=Y(.3),cap=T.cap,gold=T.dn||'#ffd166',mk=T.mk||'#fff';
  // Yamaçların sırtı zirveden iki yana iner; kar da aynı sırtı izler.
- const Lx=y=>px-(y-py)*(big?.62:.86),Rx=y=>px+(y-py)*.62,sn=py+cap;
- const tree=(x,y,h)=>{const a=X(x),b=Y(y),t=n=>`M${a} ${b-h*n[0]}l${h*n[1]} ${h*n[2]}h${-2*h*n[1]}z`;return`<path d="${[[1,.17,.42],[.76,.24,.42],[.46,.3,.4]].map(t).join('')}M${a-h*.04} ${b-h*.08}h${h*.08}v${h*.1}h${-h*.08}z"/>`};
+ const Lx=y=>px-(y-py)*(big?.62:.86),Rx=y=>px+(y-py)*.62,sn=py+cap,B=Y(1);
+ // Çam: kışın dalları karlı. Yuvarlak ağaç: baharda çiçekli, yazın yapraklı.
+ const fir=(x,h,y=B+2)=>{const a=X(x);return[[1,.17,.42],[.76,.24,.42],[.46,.3,.4]].map(n=>`<path d="M${a} ${y-h*n[0]}l${h*n[1]} ${h*n[2]}h${-2*h*n[1]}z" fill="${T.soil}"/>${mo===11||mo<2?`<path d="M${a} ${y-h*n[0]}l${h*n[1]*.55} ${h*n[2]*.55}l${-h*n[1]*.3} ${-h*.05}l${-h*n[1]*.25} ${h*.07}l${-h*n[1]*.25} ${-h*.07}l${-h*n[1]*.3} ${h*.05}z" fill="#fff"/>`:''}`).join('')};
+ const round=(x,h,c,l)=>{const a=X(x),y=B;return`<path d="M${a-h*.045} ${y}l${h*.02} ${-h*.5}h${h*.05}l${h*.02} ${h*.5}z" fill="${T.soil}"/><g fill="${c}"><circle cx="${a-h*.2}" cy="${y-h*.55}" r="${h*.21}"/><circle cx="${a+h*.2}" cy="${y-h*.53}" r="${h*.2}"/><circle cx="${a}" cy="${y-h*.72}" r="${h*.27}"/></g><g fill="${l}"><circle cx="${a-h*.08}" cy="${y-h*.8}" r="${h*.12}"/><circle cx="${a-h*.25}" cy="${y-h*.6}" r="${h*.08}"/></g>`};
+ const flower=(x,h,c)=>{const a=X(x),y=B-h;return`<path d="M${a} ${B}V${y}" stroke="${T.soil}" stroke-width="1.500"/><g fill="${c}">${[0,72,144,216,288].map(g=>`<circle cx="${a+2.600*Math.sin(g/57.3)}" cy="${y-2.600*Math.cos(g/57.3)}" r="2.300"/>`).join('')}</g><circle cx="${a}" cy="${y}" r="1.700" fill="#ffd93b"/>`};
+ const ox=X(.795),deco={
+  // Aralık: penceresi yanan kulübe
+  11:()=>`<path d="M${ox+7} ${B-32}v-9h5v13z" fill="${T.soil}"/><path d="M${ox-16} ${B}v-19h32v19z" fill="#4a1a2c"/><path d="M${ox} ${B-37}l22 18.500h-44z" fill="#fff"/><path d="M${ox-9} ${B-14}h8v7h-8zM${ox+3} ${B-14}h8v14h-8z" fill="#ffd166"/>`,
+  // Ocak: yıldızlı gece
+  0:()=>[[.06,.1],[.13,.3],[.2,.06],[.27,.2],[.34,.09],[.42,.34],[.47,.13],[.55,.26],[.6,.07],[.66,.17],[.92,.12],[.97,.27],[.88,.05],[.38,.46],[.52,.42]].map(([x,y],i)=>`<circle cx="${X(x)}" cy="${Y(y)}" r="${i%3?1.200:2}" fill="#fff"/>`).join(''),
+  // Şubat: kardan adam
+  1:()=>`<g fill="#fff" stroke="#b9c2ec" stroke-width="1"><circle cx="${ox}" cy="${B-9}" r="11"/><circle cx="${ox}" cy="${B-25}" r="8"/></g><path d="M${ox-7} ${B-20}q7 4 14 0l1 3q-8 4-16 0zM${ox+4} ${B-18}l5 9-4 1-4-9z" fill="#d63a40"/><path d="M${ox-8} ${B-31}h16v-2h-4v-8h-8v8h-4z" fill="${T.soil}"/><circle cx="${ox-3}" cy="${B-26}" r="1.200" fill="${T.soil}"/><circle cx="${ox+3}" cy="${B-26}" r="1.200" fill="${T.soil}"/><path d="M${ox} ${B-24.500}l8 2-8 1z" fill="#f08a24"/>`,
+  // Mart: kardelen ve çiğdemler
+  2:()=>[[.1,.12],[.2,.09],[.31,.13],[.39,.09],[.53,.12],[.66,.1],[.72,.13],[.79,.1]].map(([x,h],i)=>flower(x,h*110,['#fff','#c9a4f5','#fff3a0'][i%3])).join(''),
+  // Nisan: laleler
+  3:()=>[.12,.24,.35,.55,.68,.73,.79].map((x,i)=>{const a=X(x),y=B-[13,10,14][i%3];return`<path d="M${a} ${B}V${y}" stroke="${T.soil}" stroke-width="1.500"/><path d="M${a-4} ${y-7}l2.500 2.500 1.500-3.500 1.500 3.500 2.500-2.500q1.500 8-4 8t-4-8z" fill="${['#ff5c74','#ffd166','#ff9ec4'][i%3]}"/>`}).join(''),
+  // Mayıs: çadır, gelincikler ve kelebekler
+  4:()=>[.1,.17,.26,.36,.55,.63].map((x,i)=>flower(x,[12,9,14][i%3],['#ff4b3e','#fff','#ff4b3e'][i%3])).join('')+`<path d="M${ox} ${B-32}l26 32h-52z" fill="#ff8a1f"/><path d="M${ox} ${B-32}l26 32h-14z" fill="#d9660a"/><path d="M${ox} ${B-24}l8 24h-16z" fill="${T.soil}"/>`+[[.6,.4,'#fff'],[.53,.5,'#ffd93b']].map(([x,y,c])=>`<g transform="translate(${X(x)} ${Y(y)}) rotate(-18)" fill="${c}"><ellipse cx="-3.500" cy="-2" rx="3.800" ry="5"/><ellipse cx="3.500" cy="-2" rx="3.800" ry="5"/><ellipse cx="-2.500" cy="4" rx="2.500" ry="3"/><ellipse cx="2.500" cy="4" rx="2.500" ry="3"/><path d="M-.7-5h1.400v11h-1.400z" fill="${T.soil}"/></g>`).join('')
+ }[mo]();
+ const wood=big?[[.022,66],[.05,46],[.962,72],[.985,50]]:[[.955,58],[.885,40]];
  S.setAttribute('viewBox',`0 0 ${W} ${H0}`);
- S.innerHTML=`<defs><radialGradient id="gl" gradientUnits="userSpaceOnUse" cx="${X(px)}" cy="${Y(.5)}" r="${Math.max(W*.62,H*.9)}"><stop offset="0" style="stop-color:${m(28,'#ffe0b8')}"/><stop offset=".45" style="stop-color:${m(82,'#ffcf9e')}"/><stop offset="1" style="stop-color:var(--sky)"/></radialGradient></defs>
- <rect width="${W}" height="${H0}" fill="url(#gl)"/><circle cx="${X(px)-sx*W*.42}" cy="${Y(.3)}" r="${big?64:46}" fill="#fff4dc"/>
- ${poly([[0,.74],[.1,.62],[.17,.67],[.3,.5],[.38,.58],[.5,.44],[.62,.6],[.9,.42],[1,.5],[1,1],[0,1]],m(74,'#ffd9bd'))}
- ${poly([[0,.8],[.12,.72],[.22,.76],[.36,.62],[.48,.7],[.7,.55],[1,.6],[1,1],[0,1]],m(80,'#1c0f2e'))}
- ${poly([[px,py],[Rx(.42),.42],[Rx(.5)+.02,.5],[1.02,.66],[1.02,1],[0,1],[0,.86],[.16,.8],[.3,.79],[Lx(.62)-.03,.68],[Lx(.5),.5],[Lx(.36)+.015,.36]],'var(--rock)')}
- ${poly([[px,py],[Rx(.42),.42],[Rx(.5)+.02,.5],[1.02,.66],[1.02,1],[px+.12,1],[px-.02,.74],[px+.05,.56],[px-.015,.4]],'var(--shade)')}
- ${poly([[px,py],[Rx(sn),sn],[Rx(sn)-(Rx(sn)-px)*.45,sn-cap*.22],[px+.004,sn+cap*.12],[px-(px-Lx(sn))*.4,sn-cap*.25],[Lx(sn),sn]],'#fff6ec')}
- ${poly([[px,py],[Rx(sn),sn],[Rx(sn)-(Rx(sn)-px)*.45,sn-cap*.22],[px+.004,sn+cap*.12],[px-.006,py+cap*.55]],m(30,'#f1e4ea'))}`;
+ S.innerHTML=`<defs><radialGradient id="gl" gradientUnits="userSpaceOnUse" cx="${X(px)}" cy="${Y(.5)}" r="${Math.max(W*.62,H*.9)}"><stop offset="0" stop-color="${T.glow}"/><stop offset=".5" stop-color="${T.mid}"/><stop offset="1" stop-color="${T.sky}"/></radialGradient></defs>
+ <rect width="${W}" height="${H0}" fill="url(#gl)"/>${mo?'':deco}
+ ${mo===4?`<g stroke="${T.sun}" stroke-width="5" stroke-linecap="round">${[...Array(12)].map((_,i)=>{const g=i*Math.PI/6,a=sr+9,b=sr+(i%2?17:23);return`<path d="M${cx+a*Math.cos(g)} ${cy+a*Math.sin(g)}L${cx+b*Math.cos(g)} ${cy+b*Math.sin(g)}"/>`}).join('')}</g>`:''}<circle cx="${cx}" cy="${cy}" r="${sr}" fill="${T.sun}"/>${mo?'':`<g fill="#dbe6f7"><circle cx="${cx-sr*.4}" cy="${cy-sr*.25}" r="${sr*.16}"/><circle cx="${cx-sr*.05}" cy="${cy-sr*.62}" r="${sr*.1}"/><circle cx="${cx-sr*.62}" cy="${cy+sr*.2}" r="${sr*.09}"/></g>`}
+ ${poly([[0,.74],[.1,.62],[.17,.67],[.3,.5],[.38,.58],[.5,.44],[.62,.6],[.9,.42],[1,.5],[1,1],[0,1]],T.far)}
+ ${mo===11||mo<2?[[.3,.5,.1,.17,.08,.58],[.5,.44,.1,.14,.1,.6]].map(([x,y,h,l,q])=>poly([[x,y],[x+q*.62,y+h*.72],[x+q*.2,y+h*.5],[x,y+h*.85],[x-q*.4,y+h*.45],[x-l*.52,y+h*.72]],'#ffffffc9')).join(''):''}
+ ${poly([[0,.8],[.12,.72],[.22,.76],[.36,.62],[.48,.7],[.7,.55],[1,.6],[1,1],[0,1]],T.hill)}
+ ${poly([[px,py],[Rx(.42),.42],[Rx(.5)+.02,.5],[1.02,.66],[1.02,1.01],[0,1.01],[0,.86],[.16,.8],[.3,.79],[Lx(.62)-.03,.68],[Lx(.5),.5],[Lx(.36)+.015,.36]],T.rock)}
+ ${poly([[px,py],[Rx(.42),.42],[Rx(.5)+.02,.5],[1.02,.66],[1.02,1.01],[px+.12,1.01],[px-.02,.74],[px+.05,.56],[px-.015,.4]],T.shade)}
+ ${cap?poly([[px,py],[Rx(sn),sn],[Rx(sn)-(Rx(sn)-px)*.45,sn-cap*.22],[px+.004,sn+cap*.12],[px-(px-Lx(sn))*.4,sn-cap*.25],[Lx(sn),sn]],'#fff')+poly([[px,py],[Rx(sn),sn],[Rx(sn)-(Rx(sn)-px)*.45,sn-cap*.22],[px+.004,sn+cap*.12],[px-.006,py+cap*.55]],rgb(30,T.mid,'#f3eef6')):''}`;
  const K=[[.05,.94],[.3,.955],[.62,.9],[.93,.83],[.74,.755],[.5,.725],[.66,.665],[.9,.6],[.79,.53],[.67,.475],[.77,.42],[.855,.37],[.79,.31],[px,py]].map(([x,y])=>[X(x),Y(y)]);
  let d='M'+K[0];for(let i=0;i<K.length-1;i++){const[a,b,c,e]=[K[i-1]||K[i],K[i],K[i+1],K[i+2]||K[i+1]];d+=`C${b[0]+(c[0]-a[0])/6} ${b[1]+(c[1]-a[1])/6} ${c[0]-(e[0]-b[0])/6} ${c[1]-(e[1]-b[1])/6} ${c}`}
  S.insertAdjacentHTML('beforeend',`<path d="${d}" fill="none"/>`);
  const path=S.lastChild,L=path.getTotalLength(),t=today(),lab=[],w=i=>(big?11:8)*(1-.62*i/135);let h='',now='',ring='';
  pts=[];for(let i=0;i<136;i++){const q=path.getPointAtLength(L*i/135);pts.push([q.x,q.y,add(START,i)])}
  for(let i=0;i<135;i++){
-  const[x,y,day]=pts[i],[u,v]=pts[i+1],os=onDay(day),k=os.filter(o=>o.x.done).length,c=k&&k===os.length?'#ffd166':k?m(30,'#ffd166'):day<t?m(70,'#fff'):m(34,'#fff');
+  const[x,y,day]=pts[i],[u,v]=pts[i+1],os=onDay(day),k=os.filter(o=>o.x.done).length,c=k&&k===os.length?gold:k?rgb(55,gold,T.rock):day<t?T.ms:T.tr;
   h+=`<path d="M${x} ${y}L${x+(u-x)*.7} ${y+(v-y)*.7}" stroke-width="${w(i)}" style="stroke:${c}"/>`;
-  if(day===t)now=`<circle cx="${x}" cy="${y}" r="${big?17:14}" fill="#fff" fill-opacity=".28"/><circle cx="${x}" cy="${y}" r="${big?9:7.500}" fill="#ffd166" stroke="#fff" stroke-width="3"/>`;
-  else if(day===sel)ring=`<circle cx="${x}" cy="${y}" r="${w(i)*.5+4}" fill="none" stroke="#fff" stroke-width="2.500"/>`;
-  if(i&&pd(day).getDate()===1)lab.push(`<circle cx="${x}" cy="${y}" r="${w(i)*.5+1.500}" fill="#fff"/><text x="${x}" y="${y-w(i)*.5-6}" text-anchor="middle">${mon(day)[3]}</text>`);
+  if(day===t)now=`<circle cx="${x}" cy="${y}" r="${big?17:14}" fill="${mk}" fill-opacity=".28"/><circle cx="${x}" cy="${y}" r="${big?9:7.500}" fill="${gold}" stroke="#fff" stroke-width="3"/>`;
+  else if(day===sel)ring=`<circle cx="${x}" cy="${y}" r="${w(i)*.5+4}" fill="none" stroke="${mk}" stroke-width="2.500"/>`;
+  if(i&&pd(day).getDate()===1)lab.push(`<circle cx="${x}" cy="${y}" r="${w(i)*.5+1.500}" fill="${mk}"/><text x="${x}" y="${y-w(i)*.5-6}" text-anchor="middle">${mon(day)[3]}</text>`);
  }
  const fx=X(px),fy=Y(py),fh=big?40:32;
  S.insertAdjacentHTML('beforeend',`${h}${lab.join('')}${ring}<path d="M${fx} ${fy+2}v${-fh}" stroke="#fff" stroke-width="2.500" stroke-linecap="round"/><path d="M${fx+1} ${fy-fh+1}q${fh*.28} ${-fh*.14} ${fh*.5} 0t${fh*.42} 0v${fh*.48}q${-fh*.2} ${fh*.14} ${-fh*.42} 0t${-fh*.5} 0z" fill="#ffd166"/>
- <g style="fill:var(--soil)">${(big?[[.025,1,64],[.055,1.02,46],[.44,1.02,50],[.468,1.03,36],[.965,1.02,70],[.985,1.03,50]]:[[.955,1.02,58],[.88,1.03,38],[.43,1.03,34]]).map(a=>tree(...a)).join('')}</g>${now}`);
+${mo?deco:''}${wood.map(([x,h],i)=>mo===3?round(x,h*1.1,i%2?'#ff9ec4':'#f77fb0','#ffd3e4'):mo===4?round(x,h*1.1,i%2?'#1d6e3c':'#17602f','#3f9d4d'):fir(x,h)).join('')}${now}`);
+}
+// Ayın renkleri ve yağan şeyler. Ay değişmedikçe dokunulmaz, yoksa her dokunuşta yağış baştan başlardı.
+let sea=-1;
+function season(M){
+ if(sea===M[1])return;sea=M[1];
+ const T=TEMA[sea],R=document.documentElement.style;R.setProperty('--m',M[4]);
+ for(const k of ['sky','soil'])R.setProperty('--'+k,T[k]);
+ R.setProperty('--lab',T.lab||'#fff');R.setProperty('--labs',T.lab?T.rock:T.shade);
+ $('fall').className=T.d;$('fall').innerHTML=[...Array(T.n)].map((_,i)=>{const q=n=>(Math.sin((i+1)*n)*1e4%1+1)%1,s=T.d==='yagmur'?1.6+q(3)*1.2:7+q(3)*8;return`<i style="--x:${(q(7)*104).toFixed(1)}%;--y:${(q(5)*100).toFixed(1)}%;--z:${(T.d==='yaprak'?8+q(9)*5:2.5+q(9)*4.5).toFixed(1)}px;--s:${s.toFixed(1)}s;--g:-${(q(4)*s).toFixed(1)}s"></i>`}).join('');
 }
 // Seçili günün haftası; altındaki çizgi o günün tamamlanan oturum oranı
 function strip(){
@@ -1506,7 +1550,7 @@ document.addEventListener('focusout',()=>setTimeout(()=>{if(dirty&&!typing())ren
 function render(){
  dirty=false;A=all();
  const t=today(),f=document.activeElement?.id,n=diff(t,EXAM);
- document.body.dataset.tab=tab;document.documentElement.style.setProperty('--m',mon(tab==='plan'&&pv==='hafta'?clamp(add('2026-12-21',(wk-1)*7)):tab==='bugun'?sel:clamp(t))[4]);
+ document.body.dataset.tab=tab;season(mon(tab==='plan'&&pv==='hafta'?clamp(add('2026-12-21',wk*7-1)):tab==='bugun'?sel:clamp(t)));
  $('sub').textContent='24 Aralık 2026 – 8 Mayıs 2027';
  $('cd').innerHTML=n>0?`<b>${n}</b>gün kaldı`:n===0?'<b class="w">AGS</b>bugün':'<b class="w">Bitti</b>geçmiş olsun';
  for(const a of document.querySelectorAll('nav a'))a.hash==='#'+({yanlislar:'calis',soru:'calis'}[tab]||tab)?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');
