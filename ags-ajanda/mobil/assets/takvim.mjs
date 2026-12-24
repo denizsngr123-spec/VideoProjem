@@ -8,4 +8,5 @@ const b = await pw.chromium.launch(), p = await b.newPage({ timezoneId: 'Europe/
 await p.clock.install({ time: new Date('2026-12-23T12:00:00+03:00') });
 await p.goto(new URL('../../index.html', import.meta.url).href);
 await writeFile('assets/web/ags-program.ics', await p.evaluate(() => window.ajandaIcs()));
+await writeFile('assets/web/ags-ek-oturumlar.ics', await p.evaluate(() => window.ajandaIcs(true)));
 await b.close();

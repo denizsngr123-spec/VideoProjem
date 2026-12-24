@@ -45,4 +45,4 @@ Apple ayrıca ekran görüntüleri ve bir gizlilik politikası adresi ister. Uyg
 - **Alt başlık:** Sınava kadar günlük çalışma
 - **Kategori:** Eğitim
 - **Anahtar kelimeler:** `ags,öğretmenlik,çalışma programı,deneme,yanlış defteri,ajanda,sınav,sayaç,eğitim bilimleri`
-- **Açıklama:** AGS'ye 20 haftada hazırlanmak için günlük çalışma ajandası. Her günün iki oturumunu gör, süre tut, bitirince işaretle. Kaçırdığın oturumu başka güne taşı. 21 denemenin puanını ve en zayıf dersini izle, yanlış defterini yanında taşı. Oturumlardan önce haber verir, internetsiz çalışır, hesap istemez. MEB veya ÖSYM ile bağlantısı yoktur.
+- **Açıklama:** AGS'ye 20 haftada hazırlanmak için günlük çalışma ajandası. Her günün oturumlarını gör, süre tut, bitirince işaretle. Kaçırdığın oturumu başka güne taşı. 21 denemenin puanını ve en zayıf dersini izle, yanlış defterini yanında taşı. Oturumlardan önce haber verir, internetsiz çalışır, hesap istemez. MEB veya ÖSYM ile bağlantısı yoktur.
