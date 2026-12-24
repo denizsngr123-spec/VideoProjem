@@ -9,7 +9,7 @@ await mkdir('www/fonts', { recursive: true });
 await build({ entryPoints: ['src/native.js'], bundle: true, format: 'iife', target: 'es2022', outfile: 'www/native.js' });
 
 let css = '';
-for (const [pkg, name, weights] of [['nunito', 'Nunito', [400, 600, 700, 800]], ['caveat', 'Caveat', [700]]])
+for (const [pkg, name, weights] of [['nunito', 'Nunito', [400, 600, 700, 800]]])
   for (const w of weights) for (const [set, range] of [['latin-ext', 'U+0100-02BA,U+1E00-1E9F,U+20A0-20C0'], ['latin', 'U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+20AC,U+2212']]) {
     const f = `${pkg}-${set}-${w}-normal.woff2`;
     await cp(`node_modules/@fontsource/${pkg}/files/${f}`, `www/fonts/${f}`);

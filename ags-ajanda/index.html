@@ -5,9 +5,9 @@
 <title>AGS çalışma ajandası</title>
 <meta name="claude:search" content="AGS sınavı için 24 Aralık 2026 – 8 Mayıs 2027 arası 20 haftalık çalışma ajandası uygulaması. Günlük oturumlar işaretlenir, süre tutulur, kaçan oturum başka güne taşınır; deneme puanları, yanlış defteri, alışkanlıklar ve ders ilerlemesi izlenir. 43 konunun her biri için bilgi kartı, doğru/yanlış ve mini deneme soruları var. Ay renklerinde bir üst alan ve 135 günlük yol çizimi var. Study planner, exam tracker, countdown.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Nunito:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fffefa,#17161d);--card:light-dark(#fff,#211f2a);--ink:light-dark(#23243a,#f1eff7);--soft:light-dark(#5d6078,#b3b0c4);--line:light-dark(#e6e1d6,#3a3747);--fill:light-dark(#f4f1e8,#2c2937);--m:#d63a40;--hand:Caveat,"Segoe Print",cursive}
+:root{color-scheme:light dark;--bg:light-dark(#fffefa,#17161d);--card:light-dark(#fff,#211f2a);--ink:light-dark(#23243a,#f1eff7);--soft:light-dark(#5d6078,#b3b0c4);--line:light-dark(#e6e1d6,#3a3747);--fill:light-dark(#f4f1e8,#2c2937);--m:#d63a40}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:16px}
@@ -51,12 +51,12 @@ nav a[aria-current]{color:var(--mt)}
  nav a[aria-current]{background:var(--m);color:#fff}
 }
 main{padding-block:20px 24px}
-h2{font:700 34px/1.1 var(--hand);color:var(--mt)}
+h2{font-size:27px;line-height:1.2;font-weight:800;letter-spacing:-.015em;text-wrap:balance;color:var(--mt)}
 h2.sec{margin:34px 0 12px}
 .bar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:14px}
 .bar h2{flex:1 1 220px}
 .bar p{flex-basis:100%;color:var(--soft);font-weight:600}
-.btn{background:var(--fill)}
+.btn{background:var(--fill);color:var(--ink)}
 .pri{background:var(--m);color:#fff}
 .lnk{display:inline-flex;align-items:center;min-height:44px;margin-top:12px;padding:0 14px;border-radius:12px;font-weight:700;text-decoration:none}
 .sub{background:var(--c);color:#fff}
@@ -65,7 +65,7 @@ h2.sec{margin:34px 0 12px}
 .two{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
 @media(min-width:660px){.two{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
-.box>h3{font:700 26px/1.1 var(--hand);color:var(--mt);margin-bottom:8px}
+.box>h3{font-size:20px;line-height:1.25;font-weight:800;letter-spacing:-.01em;color:var(--mt);margin-bottom:8px}
 
 .ses{background:light-dark(color-mix(in srgb,var(--c) 7%,#fff),color-mix(in srgb,var(--c) 17%,#1d1b25));border:1.5px solid color-mix(in srgb,var(--c) 26%,transparent);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:10px}
 .top{display:flex;align-items:center;gap:10px}
@@ -82,7 +82,7 @@ h2.sec{margin:34px 0 12px}
 .done h3{text-decoration:line-through;text-decoration-thickness:2px;opacity:.65}
 details summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:700;color:var(--soft)}
 .mv{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.mv input{flex:1 1 150px;width:auto}
-.exam{background:#f4ad1c;color:#33230a;border-radius:18px;padding:40px 20px;text-align:center;font:700 44px/1.1 var(--hand)}
+.exam{background:#f4ad1c;color:#33230a;border-radius:18px;padding:40px 20px;text-align:center;font-size:32px;line-height:1.25;font-weight:800;letter-spacing:-.015em}
 
 .hab{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}
 .hab button{display:flex;align-items:center;gap:10px;background:var(--fill);min-height:52px;text-align:left}
@@ -1322,7 +1322,7 @@ const VIEW={
    ${Q.m==='K'?'':`<div class="list">${idx(0).map(li).join('')}</div>${d?`<details><summary>Doğru yaptıkların (${d})</summary><div class="list">${idx(1).map(li).join('')}</div></details>`:''}`}</div>`;
   }
   const[t,ty,i,o]=Q.L[Q.i],x=TB[t][ty][i],a=Q.A[Q.i],k=TB[t].k,last=Q.i===n-1;
-  const top=`<div class="bar" style="margin:0"><h2 style="font-size:28px">${esc(ttl)}</h2><button class="btn" id="qx" data-a="qclose">Kapat</button></div><div class="pb"><span>${TYN[Q.m]||'Bilemediklerim'}</span><em>${Q.i+1} / ${n}</em><div><i style="width:${(Q.i+(a!=null?1:0))/n*100}%"></i></div></div>`;
+  const top=`<div class="bar" style="margin:0"><h2 style="font-size:23px">${esc(ttl)}</h2><button class="btn" id="qx" data-a="qclose">Kapat</button></div><div class="pb"><span>${TYN[Q.m]||'Bilemediklerim'}</span><em>${Q.i+1} / ${n}</em><div><i style="width:${(Q.i+(a!=null?1:0))/n*100}%"></i></div></div>`;
   const lab=Q.n?`<span class="chip" style="white-space:normal">${esc(TB[t].n)}</span>`:'';
   let h;
   if(ty==='K')h=`<button class="qb" id="qf" data-a="qflip" aria-expanded="${!!Q.f}">${lab}<span class="q">${esc(x.q)}</span>${Q.f?`<span class="a">${esc(x.a)}</span>`:'<span class="mut">Cevabı görmek için dokun</span>'}</button>${Q.f?'<div class="pair"><button class="btn" id="q0" data-a="qcard" data-v="0">Tekrar göster</button><button class="sub" id="q1" data-a="qcard" data-v="1">Biliyorum</button></div>':''}`;
@@ -1357,7 +1357,7 @@ const VIEW={
   return`<div class="bar"><h2>${dm(days[0])} – ${dm(days.at(-1))}</h2>${seg}<button class="ic" id="wp" data-a="wk" data-v="${wk-1}" aria-label="Önceki hafta" ${wk<2?'disabled':''}>‹</button><button class="ic" id="wn" data-a="wk" data-v="${wk+1}" aria-label="Sonraki hafta" ${wk>19?'disabled':''}>›</button>
   <p>Hafta ${wk} / 20, ${phase(days[0])}. ${dn} / ${os.length} oturum tamam.</p></div>
   <div class="mos">${MON.map(m=>`<button id="mo-${m[1]}" data-a="wk" data-v="${m[1]===11?1:weekOf(iso(new Date(m[0],m[1],1)))}" aria-pressed="${m===cur}" aria-label="${m[2]}" style="--m2:${m[4]}">${m[3]}</button>`).join('')}</div>
-  <div class="week">${days.map(d=>`<section class="day ${d===today()?'today':''}" style="--m2:${d===EXAM?'#946200':mon(d)[4]}"><button id="w-${d}" data-a="goday" data-v="${d}" aria-label="${dm(d)} gününü aç"><b>${pd(d).getDate()}</b>${DAY[pd(d).getDay()]}</button><div class="in">${d===EXAM?'<p style="padding:20px 12px;font:700 26px/1.1 var(--hand)">AGS sınav günü!</p>':onDay(d).map(({s,x})=>`<div class="mini ${x.done?'done':''}" ${st(s.k)}><div class="top">${chip(s.k)}${tick(s,'w')}</div><span class="t">${slot(s)}</span>${esc(nm(s))}${s.ex?`<span class="t">Son saat: ${esc(s.ex)}</span>`:''}</div>`).join('')}</div></section>`).join('')}</div>
+  <div class="week">${days.map(d=>`<section class="day ${d===today()?'today':''}" style="--m2:${d===EXAM?'#946200':mon(d)[4]}"><button id="w-${d}" data-a="goday" data-v="${d}" aria-label="${dm(d)} gününü aç"><b>${pd(d).getDate()}</b>${DAY[pd(d).getDay()]}</button><div class="in">${d===EXAM?'<p style="padding:20px 12px;font-size:19px;line-height:1.25;font-weight:800">AGS sınav günü!</p>':onDay(d).map(({s,x})=>`<div class="mini ${x.done?'done':''}" ${st(s.k)}><div class="top">${chip(s.k)}${tick(s,'w')}</div><span class="t">${slot(s)}</span>${esc(nm(s))}${s.ex?`<span class="t">Son saat: ${esc(s.ex)}</span>`:''}</div>`).join('')}</div></section>`).join('')}</div>
   <div class="foot"><div class="box"><h3>Bu haftanın hedefi</h3><textarea id="wg" data-w="goal" aria-label="Bu haftanın hedefi">${esc(W.goal)}</textarea></div>
   <div class="box"><h3>Alışkanlık takibi</h3><div class="hg"><i></i>${DS.map(x=>`<i>${x}</i>`).join('')}${HAB.map((h,i)=>`<span>${h}</span>`+[...Array(7)].map((_,j)=>{const d=add(a,j),off=d<START||d>LAST;return`<button id="g-${d}-${i}" data-a="hab" data-v="${d}|${i}" aria-pressed="${hab(d,i)}" aria-label="${h}, ${DAY[pd(d).getDay()]}" ${off?'disabled':''}><span class="o"></span></button>`}).join('')).join('')}</div></div>
   <div class="box"><h3>Deneme / notlar</h3><textarea id="wt" data-w="note" aria-label="Deneme ve notlar">${esc(W.note)}</textarea></div></div>`;
