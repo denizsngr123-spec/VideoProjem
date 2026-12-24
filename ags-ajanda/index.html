@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>AGS çalışma ajandası</title>
-<meta name="claude:search" content="AGS sınavı için 24 Aralık 2026 – 8 Mayıs 2027 arası 20 haftalık çalışma ajandası uygulaması. Günlük oturumlar işaretlenir, süre tutulur, kaçan oturum başka güne taşınır; deneme puanları, yanlış defteri, alışkanlıklar ve ders ilerlemesi izlenir. 43 konunun her biri için bilgi kartı, doğru/yanlış ve mini deneme soruları var. Ay renklerinde bir üst alan ve 135 günlük yol çizimi var. Study planner, exam tracker, countdown.">
+<meta name="claude:search" content="AGS sınavı için 24 Aralık 2026 – 8 Mayıs 2027 arası 20 haftalık çalışma ajandası uygulaması. Günlük oturumlar işaretlenir, süre tutulur, kaçan oturum başka güne taşınır; deneme puanları, yanlış defteri, alışkanlıklar ve ders ilerlemesi izlenir. 43 konunun her biri için bilgi kartı, doğru/yanlış ve mini deneme soruları var. Üstte ayın renginde, 8 Mayıs zirvesine çıkan 135 günlük patikalı bir dağ manzarası, büyük geri sayım ve hafta şeridi var. Study planner, exam tracker, countdown.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap">
 <style>
@@ -25,19 +25,35 @@ label input,label select,label textarea{margin-top:4px;color:var(--ink);font-wei
 [hidden]{display:none!important}
 .wrap{max-width:1200px;margin:auto;padding-inline:max(16px,3vw)}
 
-header{background:var(--m);color:#fff;padding-top:env(safe-area-inset-top,0px)}
-body::before{content:'';position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--m);z-index:4}
-header .wrap{padding-block:20px 18px}
-.hd{display:flex;justify-content:space-between;align-items:flex-end;gap:16px}
-h1{font-size:clamp(30px,5vw,50px);line-height:1.05;font-weight:800;letter-spacing:-.02em;text-wrap:balance}
-#sub{margin-top:6px;font-weight:600}
+/* Üst alan: ayın renginden türeyen katmanlı dağ manzarası */
+:root{--sky:color-mix(in srgb,var(--m) 64%,#1c0f2e);--rock:color-mix(in srgb,var(--m) 46%,#1c0f2e);--shade:color-mix(in srgb,var(--m) 34%,#1c0f2e);--soil:color-mix(in srgb,var(--m) 22%,#1c0f2e)}
+header{background:var(--sky);color:#fff}
+body::before{content:'';position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--sky);z-index:4}
+#sc{position:relative;padding-top:env(safe-area-inset-top,0px)}
+#sc .wrap{position:relative;padding-block:18px;pointer-events:none}
+.hd{display:flex;justify-content:space-between;align-items:center;gap:16px}
+h1{font-size:28px;line-height:1.1;font-weight:800;letter-spacing:-.02em;text-wrap:balance}
+#sub{margin-top:3px;font-weight:600;font-size:15px}
 #cd{text-align:right;line-height:1;flex:none;font-weight:700}
-#cd b{display:block;font-size:clamp(46px,8vw,84px);font-weight:800;letter-spacing:-.03em;line-height:.9;margin-bottom:6px}
-#road{display:block;width:100%;margin-top:18px;cursor:pointer;touch-action:manipulation}
-#road text{fill:#fff;font:700 13px Nunito,sans-serif}
-body:not([data-tab=bugun]) #road{display:none}
-body:not([data-tab=bugun]) #cd b{font-size:46px}
-body:not([data-tab=bugun]) h1{font-size:28px}
+#cd b{display:block;font-size:46px;font-weight:800;letter-spacing:-.04em;line-height:.9;margin-bottom:6px}
+#road{position:absolute;inset:0;width:100%;height:100%;cursor:pointer;touch-action:manipulation}
+#road text{font:800 13px Nunito,sans-serif;fill:#fff;paint-order:stroke;stroke:var(--shade);stroke-width:4px;stroke-linejoin:round}
+[data-tab=bugun] #sc{min-height:calc(352px + env(safe-area-inset-top,0px))}
+[data-tab=bugun] .hd{display:block}
+[data-tab=bugun] #cd{text-align:left;font-size:19px;margin-top:16px}
+[data-tab=bugun] #cd b{font-size:clamp(112px,13vw,148px);line-height:.82;margin:0 0 10px -5px}
+[data-tab=bugun] #cd .w{font-size:72px;margin-left:-2px}
+@media(max-width:350px){[data-tab=bugun] h1{font-size:23px}[data-tab=bugun] #sub{font-size:13px}[data-tab=bugun] #cd b{font-size:92px}}
+#week{background:var(--soil)}
+#week .wrap{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;padding-block:10px 12px}
+#week button{color:#fff;padding:7px 0 9px;border-radius:14px;display:grid;justify-items:center;gap:1px;line-height:1.15;font-size:13px}
+#week b{font-size:20px;font-weight:800}
+#week i{width:22px;height:4px;border-radius:2px;margin-top:5px;background:linear-gradient(90deg,#ffd166 var(--p),#ffffff40 var(--p))}
+#week [aria-current]{box-shadow:inset 0 0 0 1.5px #ffffff80}
+#week [aria-pressed=true]{background:#fff;color:var(--soil)}#week [aria-pressed=true] i{background:linear-gradient(90deg,var(--m) var(--p),#0000002b var(--p))}
+#week :disabled{opacity:.35;cursor:default}
+#week :focus-visible{outline-color:#fff}
+body:not([data-tab=bugun]) :is(#road,#week){display:none}
 
 nav{position:fixed;inset:auto 0 0;z-index:5;display:grid;grid-template-columns:repeat(5,1fr);background:var(--card);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0)}
 nav a{display:grid;justify-items:center;align-content:center;gap:2px;min-height:60px;color:var(--soft);text-decoration:none;font-size:13px;font-weight:700}
@@ -198,10 +214,11 @@ button.qb .a{font-size:18px;font-weight:600;line-height:1.45}
 </style>
 </head>
 <body data-tab="bugun">
-<header><div class="wrap">
- <div class="hd"><div><h1>8 Mayıs'a giden yol</h1><p id="sub"></p></div><p id="cd"></p></div>
- <svg id="road" role="img" aria-label="24 Aralık'tan 8 Mayıs'a 135 çalışma günü"></svg>
-</div></header>
+<header>
+ <div id="sc"><svg id="road" role="img" aria-label="Zirvesinde 8 Mayıs bayrağı olan dağa çıkan 135 günlük patika"></svg>
+ <div class="wrap hd"><div><h1>8 Mayıs'a giden yol</h1><p id="sub"></p></div><p id="cd"></p></div></div>
+ <div id="week"><div class="wrap" role="group" aria-label="Haftanın günleri"></div></div>
+</header>
 <nav aria-label="Bölümler">
  <a href="#bugun"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="m8.5 12 2.6 2.6 4.6-5"/></svg>Bugün</a>
  <a href="#plan"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Plan</a>
@@ -1440,24 +1457,47 @@ function live(){
 }
 
 let pts=[];
+// Zirveye çıkan patika: her çizgi bir gün. Koordinatlar alanın oranıdır; üstteki çentik payı ayrıca eklenir.
 function road(){
- const S=$('road'),W=S.clientWidth;if(!W)return;
- const big=W>620,rh=big?52:38,rows=Math.ceil(136*(big?21:14.500)/W),r=rh/2,p=big?15:11,H=(rows-1)*rh+p+(big?40:32);
- let d=`M${r+p} ${p+4}`;
- for(let i=0;i<rows;i++){const y=p+4+i*rh,R=i%2===0;d+=` H${R?W-r-p:r+p}`;if(i<rows-1)d+=` A${r} ${r} 0 0 ${R?1:0} ${R?W-r-p:r+p} ${y+rh}`}
- S.setAttribute('viewBox',`0 0 ${W} ${H}`);S.style.height=H+'px';
- S.innerHTML=`<path d="${d}" fill="none" stroke="#0000002e" stroke-width="${big?28:20}" stroke-linecap="round" stroke-linejoin="round"/>`;
- const path=S.firstChild,L=path.getTotalLength(),dr=Math.min(big?7:4.600,L/135*.36),t=today();pts=[];let h='';
- for(let i=0;i<136;i++){
-  const q=path.getPointAtLength(L*i/135),day=add(START,i),os=onDay(day),k=os.filter(o=>o.x.done).length,full=os.length&&k===os.length;pts.push([q.x,q.y,day]);
-  if(day===EXAM)h+=`<circle cx="${q.x}" cy="${q.y}" r="${big?14:10}" fill="#ffc53d"/><path transform="translate(${q.x} ${q.y}) scale(${big?.9:.65})" d="M0-10 3-3.500 10-3 4.700 1.500 6.300 8.500 0 4.700-6.300 8.500-4.700 1.500-10-3-3-3.500z" fill="#33230a"/>`;
-  else h+=`<circle cx="${q.x}" cy="${q.y}" r="${dr}" fill="#fff" fill-opacity="${full?1:k?.62:day<t?0:.32}" ${day<t&&!k?'stroke="#fff" stroke-opacity=".7" stroke-width="1.500"':''}/>`;
-  if(day===sel&&day!==EXAM)h+=`<circle cx="${q.x}" cy="${q.y}" r="${dr+4.500}" fill="none" stroke="#fff" stroke-width="2.500"/>`;
-  if(pd(day).getDate()===1||!i){const y0=p+4+Math.floor((q.y-p-3)/rh)*rh,x=Math.min(W-r-p-30,Math.max(r+p-8,q.x-8));h+=`<text x="${x}" y="${y0+(big?30:23)}">${mon(day)[3]}</text>`}
+ const S=$('road'),W=S.clientWidth,H0=S.clientHeight;if(!W)return;
+ const top=parseFloat(getComputedStyle($('sc')).paddingTop)||0,H=H0-top,big=W>620,X=x=>x*W,Y=y=>top+y*H,at=(x,y)=>X(x).toFixed(1)+' '+Y(y).toFixed(1);
+ const poly=(L,c)=>`<path d="M${L.map(p=>at(...p)).join('L')}Z" style="fill:${c}"/>`,m=(p,c)=>`color-mix(in srgb,var(--m) ${p}%,${c})`;
+ const px=.8,py=.2,sx=Math.min(X(.2),130)/W,mo=pd(sel).getMonth(),cap={11:.15,0:.17,1:.15,2:.1,3:.06,4:.035}[mo];
+ // Yamaçların sırtı zirveden iki yana iner; kar da aynı sırtı izler.
+ const Lx=y=>px-(y-py)*(big?.62:.86),Rx=y=>px+(y-py)*.62,sn=py+cap;
+ const tree=(x,y,h)=>{const a=X(x),b=Y(y),t=n=>`M${a} ${b-h*n[0]}l${h*n[1]} ${h*n[2]}h${-2*h*n[1]}z`;return`<path d="${[[1,.17,.42],[.76,.24,.42],[.46,.3,.4]].map(t).join('')}M${a-h*.04} ${b-h*.08}h${h*.08}v${h*.1}h${-h*.08}z"/>`};
+ S.setAttribute('viewBox',`0 0 ${W} ${H0}`);
+ S.innerHTML=`<defs><radialGradient id="gl" gradientUnits="userSpaceOnUse" cx="${X(px)}" cy="${Y(.5)}" r="${Math.max(W*.62,H*.9)}"><stop offset="0" style="stop-color:${m(28,'#ffe0b8')}"/><stop offset=".45" style="stop-color:${m(82,'#ffcf9e')}"/><stop offset="1" style="stop-color:var(--sky)"/></radialGradient></defs>
+ <rect width="${W}" height="${H0}" fill="url(#gl)"/><circle cx="${X(px)-sx*W*.42}" cy="${Y(.3)}" r="${big?64:46}" fill="#fff4dc"/>
+ ${poly([[0,.74],[.1,.62],[.17,.67],[.3,.5],[.38,.58],[.5,.44],[.62,.6],[.9,.42],[1,.5],[1,1],[0,1]],m(74,'#ffd9bd'))}
+ ${poly([[0,.8],[.12,.72],[.22,.76],[.36,.62],[.48,.7],[.7,.55],[1,.6],[1,1],[0,1]],m(80,'#1c0f2e'))}
+ ${poly([[px,py],[Rx(.42),.42],[Rx(.5)+.02,.5],[1.02,.66],[1.02,1],[0,1],[0,.86],[.16,.8],[.3,.79],[Lx(.62)-.03,.68],[Lx(.5),.5],[Lx(.36)+.015,.36]],'var(--rock)')}
+ ${poly([[px,py],[Rx(.42),.42],[Rx(.5)+.02,.5],[1.02,.66],[1.02,1],[px+.12,1],[px-.02,.74],[px+.05,.56],[px-.015,.4]],'var(--shade)')}
+ ${poly([[px,py],[Rx(sn),sn],[Rx(sn)-(Rx(sn)-px)*.45,sn-cap*.22],[px+.004,sn+cap*.12],[px-(px-Lx(sn))*.4,sn-cap*.25],[Lx(sn),sn]],'#fff6ec')}
+ ${poly([[px,py],[Rx(sn),sn],[Rx(sn)-(Rx(sn)-px)*.45,sn-cap*.22],[px+.004,sn+cap*.12],[px-.006,py+cap*.55]],m(30,'#f1e4ea'))}`;
+ const K=[[.05,.94],[.3,.955],[.62,.9],[.93,.83],[.74,.755],[.5,.725],[.66,.665],[.9,.6],[.79,.53],[.67,.475],[.77,.42],[.855,.37],[.79,.31],[px,py]].map(([x,y])=>[X(x),Y(y)]);
+ let d='M'+K[0];for(let i=0;i<K.length-1;i++){const[a,b,c,e]=[K[i-1]||K[i],K[i],K[i+1],K[i+2]||K[i+1]];d+=`C${b[0]+(c[0]-a[0])/6} ${b[1]+(c[1]-a[1])/6} ${c[0]-(e[0]-b[0])/6} ${c[1]-(e[1]-b[1])/6} ${c}`}
+ S.insertAdjacentHTML('beforeend',`<path d="${d}" fill="none"/>`);
+ const path=S.lastChild,L=path.getTotalLength(),t=today(),lab=[],w=i=>(big?11:8)*(1-.62*i/135);let h='',now='',ring='';
+ pts=[];for(let i=0;i<136;i++){const q=path.getPointAtLength(L*i/135);pts.push([q.x,q.y,add(START,i)])}
+ for(let i=0;i<135;i++){
+  const[x,y,day]=pts[i],[u,v]=pts[i+1],os=onDay(day),k=os.filter(o=>o.x.done).length,c=k&&k===os.length?'#ffd166':k?m(30,'#ffd166'):day<t?m(70,'#fff'):m(34,'#fff');
+  h+=`<path d="M${x} ${y}L${x+(u-x)*.7} ${y+(v-y)*.7}" stroke-width="${w(i)}" style="stroke:${c}"/>`;
+  if(day===t)now=`<circle cx="${x}" cy="${y}" r="${big?17:14}" fill="#fff" fill-opacity=".28"/><circle cx="${x}" cy="${y}" r="${big?9:7.500}" fill="#ffd166" stroke="#fff" stroke-width="3"/>`;
+  else if(day===sel)ring=`<circle cx="${x}" cy="${y}" r="${w(i)*.5+4}" fill="none" stroke="#fff" stroke-width="2.500"/>`;
+  if(i&&pd(day).getDate()===1)lab.push(`<circle cx="${x}" cy="${y}" r="${w(i)*.5+1.500}" fill="#fff"/><text x="${x}" y="${y-w(i)*.5-6}" text-anchor="middle">${mon(day)[3]}</text>`);
  }
- S.insertAdjacentHTML('beforeend',h);
+ const fx=X(px),fy=Y(py),fh=big?40:32;
+ S.insertAdjacentHTML('beforeend',`${h}${lab.join('')}${ring}<path d="M${fx} ${fy+2}v${-fh}" stroke="#fff" stroke-width="2.500" stroke-linecap="round"/><path d="M${fx+1} ${fy-fh+1}q${fh*.28} ${-fh*.14} ${fh*.5} 0t${fh*.42} 0v${fh*.48}q${-fh*.2} ${fh*.14} ${-fh*.42} 0t${-fh*.5} 0z" fill="#ffd166"/>
+ <g style="fill:var(--soil)">${(big?[[.025,1,64],[.055,1.02,46],[.44,1.02,50],[.468,1.03,36],[.965,1.02,70],[.985,1.03,50]]:[[.955,1.02,58],[.88,1.03,38],[.43,1.03,34]]).map(a=>tree(...a)).join('')}</g>${now}`);
 }
-$('road').onclick=e=>{const b=$('road').getBoundingClientRect(),x=e.clientX-b.left,y=e.clientY-b.top,n=pts.reduce((a,p)=>{const q=(p[0]-x)**2+(p[1]-y)**2;return q<a[0]?[q,p[2]]:a},[900,'']);if(n[1]){sel=n[1];render()}};
+// Seçili günün haftası; altındaki çizgi o günün tamamlanan oturum oranı
+function strip(){
+ const a=add(sel,-((pd(sel).getDay()+6)%7));
+ $('week').firstChild.innerHTML=DS.map((n,i)=>{const d=add(a,i),off=d<START||d>EXAM,os=off?[]:onDay(d),k=os.filter(o=>o.x.done).length;
+  return`<button id="z-${d}" data-a="goday" data-v="${d}" ${off?'disabled':''} ${d===today()?'aria-current="date"':''} aria-pressed="${d===sel}" aria-label="${pd(d).getDate()} ${DAY[pd(d).getDay()]}${off?'':d===EXAM?', sınav':`, ${k}/${os.length} tamam`}">${n}<b>${pd(d).getDate()}</b>${d===EXAM?'<svg viewBox="0 0 24 24" width="16" height="16" style="margin:-1px 0 -6px" aria-hidden="true"><path d="m12 2 3 6.500 7 .8-5.200 4.800 1.400 7L12 17.600 5.800 21.100l1.400-7L2 9.300l7-.8z" fill="#f4ad1c"/></svg>':`<i style="--p:${os.length?k/os.length*100:0}%"></i>`}</button>`}).join('');
+}
+$('road').onclick=e=>{const b=$('road').getBoundingClientRect(),x=e.clientX-b.left,y=e.clientY-b.top,n=pts.reduce((a,p)=>{const q=(p[0]-x)**2+(p[1]-y)**2;return q<a[0]?[q,p[2]]:a},[500,'']);if(n[1]){sel=n[1];render()}};
 
 let dirty=false;
 const typing=()=>/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement?.tagName);
@@ -1468,10 +1508,10 @@ function render(){
  const t=today(),f=document.activeElement?.id,n=diff(t,EXAM);
  document.body.dataset.tab=tab;document.documentElement.style.setProperty('--m',mon(tab==='plan'&&pv==='hafta'?clamp(add('2026-12-21',(wk-1)*7)):tab==='bugun'?sel:clamp(t))[4]);
  $('sub').textContent='24 Aralık 2026 – 8 Mayıs 2027';
- $('cd').innerHTML=n>0?`<b>${n}</b>gün kaldı`:n===0?'<b>AGS</b>bugün':'<b>Bitti</b>geçmiş olsun';
+ $('cd').innerHTML=n>0?`<b>${n}</b>gün kaldı`:n===0?'<b class="w">AGS</b>bugün':'<b class="w">Bitti</b>geçmiş olsun';
  for(const a of document.querySelectorAll('nav a'))a.hash==='#'+({yanlislar:'calis',soru:'calis'}[tab]||tab)?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');
  V.innerHTML=VIEW[tab]();
- if(tab==='bugun')road();live();
+ if(tab==='bugun'){strip();road()}live();
  if(f)$(f)?.focus({preventScroll:true});
  clearTimeout(pt);pt=setTimeout(planN,800);
 }
