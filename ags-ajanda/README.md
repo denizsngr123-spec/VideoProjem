@@ -5,7 +5,7 @@
 - **Bugün:** günün oturumları, işaretleme, süre sayacı, not, başka güne taşıma, alışkanlıklar, telafi listesi
 - **Plan:** haftalık ajanda ve altı aylık takvim
 - **Deneme:** 21 denemenin puanı, hedef çizgisi, derslere göre doğruluk
-- **Çalış:** 43 konunun her birinde 6 bilgi kartı, 6 doğru/yanlış ve 5 mini deneme sorusu; her konunun son oturumunun son 45 dakikasında kendi soru bankasından çözülen 30 soruluk konu testi ve sonucu; karışık 20 soruluk deneme, bilemediklerini yeniden çözme, yanlış defteri. Aynı çalışmalar Bugün sekmesinde o günün konusunun altında da var.
+- **Çalış:** 43 konunun her birinde 6 bilgi kartı, 6 doğru/yanlış ve 5 mini deneme sorusu; konu anlatılan her oturumun son 45 dakikasında kendi soru bankasından çözülen 30 soruluk konu testi ve sonucu; karışık 20 soruluk deneme, bilemediklerini yeniden çözme, yanlış defteri. Aynı çalışmalar Bugün sekmesinde o günün konusunun altında da var.
 - **İlerleme:** saat, seri, konu listesi, telefon takvimi için `.ics` dosyası, yedek alma ve yükleme
 
 Telefon uygulaması (iOS ve Android): [`mobil/`](mobil/README.md).
