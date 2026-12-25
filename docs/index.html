@@ -409,7 +409,7 @@ const TEMA={
 const DAY=['Pazar','Pazartesi','Salı','Çarşamba','Perşembe','Cuma','Cumartesi'],DS=['Pt','Sa','Ça','Pe','Cu','Ct','Pz'];
 const HAB=['Telefonsuz çalıştım','Yanlış defteri','Zamanında uyudum'];
 // Her günün görevleri. Alışkanlıklarla aynı kayıtta dururlar: sıra numaraları 3-6. Dördüncü değer: süre (dk), beşincisi sayacın kayıt harfi.
-const GUN=[[3,'20 dk kitap okuma','İstediğin bir kitaptan',20,'g'],[4,'20 paragraf sorusu','Kendi soru bankandan'],[5,'Toplam 60–80 soru','Paragraf ve konu testi dahil'],[6,'15 dk yanlış tekrarı','Yatmadan önce, yanlış defterinden',15,'y']];
+const GUN=[[3,'20 dk kitap okuma','İstediğin bir kitaptan',20,'g'],[4,'20 paragraf sorusu','Kendi soru bankandan'],[5,'Konu testi, 30 soru','O günün konusundan'],[6,'15 dk yanlış tekrarı','Yatmadan önce, yanlış defterinden',15,'y']];
 const gt=id=>GUN.find(g=>g[4]&&id?.startsWith(g[4]+'-2'));
 /* Tam gün müsait olunan günler: PLAN'daki iki oturuma ek olarak 09-11, 11-13 ve 14-16. Kayıtlarda sıra numaraları 2, 3, 4. */
 const EK={
