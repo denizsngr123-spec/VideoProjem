@@ -408,8 +408,9 @@ const TEMA={
 };
 const DAY=['Pazar','Pazartesi','Salı','Çarşamba','Perşembe','Cuma','Cumartesi'],DS=['Pt','Sa','Ça','Pe','Cu','Ct','Pz'];
 const HAB=['Telefonsuz çalıştım','Yanlış defteri','Zamanında uyudum'];
-// Her günün görevleri. Alışkanlıklarla aynı kayıtta dururlar: sıra numaraları 3 ve 4.
-const GUN=[[3,'20 dk kitap okuma','İstediğin bir kitaptan'],[4,'20 paragraf sorusu','Kendi soru bankandan']];
+// Her günün görevleri. Alışkanlıklarla aynı kayıtta dururlar: sıra numaraları 3-6. Dördüncü değer: süre (dk), beşincisi sayacın kayıt harfi.
+const GUN=[[3,'20 dk kitap okuma','İstediğin bir kitaptan',20,'g'],[4,'20 paragraf sorusu','Kendi soru bankandan'],[5,'Toplam 60–80 soru','Paragraf ve konu testi dahil'],[6,'15 dk yanlış tekrarı','Yatmadan önce, yanlış defterinden',15,'y']];
+const gt=id=>GUN.find(g=>g[4]&&id?.startsWith(g[4]+'-2'));
 /* Tam gün müsait olunan günler: PLAN'daki iki oturuma ek olarak 09-11, 11-13 ve 14-16. Kayıtlarda sıra numaraları 2, 3, 4. */
 const EK={
 "2027-01-25":[[0,"Soru: Eğitimin Temelleri (40 soru + analiz)"],[1,"Soru: Sayılar ve basamaklar"],[4,"Soru: İslamiyet öncesi ve Türk-İslam devletleri"]],
@@ -1369,7 +1370,7 @@ function card({s,x,e}){
 }
 const habits=d=>`<div class="hab">${HAB.map((h,i)=>`<button id="h-${d}-${i}" data-a="hab" data-v="${d}|${i}" aria-pressed="${hab(d,i)}"><span class="o"></span>${h}</button>`).join('')}</div>`;
 
-const daily=d=>`<div class="list" style="--c:var(--m)">${GUN.map(([i,n,m])=>`<div class="li"><button class="tick" id="h-${d}-${i}" data-a="hab" data-v="${d}|${i}" aria-pressed="${hab(d,i)}" aria-label="${n}: tamamlandı">${CK}</button><div><b>${n}</b><small>${m}</small></div>${i===3&&d===today()&&!hab(d,i)?`<button class="btn" id="gs-${d}" data-a="read" data-v="${d}">20 dk başlat</button>`:''}</div>`).join('')}</div>`;
+const daily=d=>`<div class="list" style="--c:var(--m)">${GUN.map(([i,n,m,dk,c])=>`<div class="li"><button class="tick" id="h-${d}-${i}" data-a="hab" data-v="${d}|${i}" aria-pressed="${hab(d,i)}" aria-label="${n}: tamamlandı">${CK}</button><div><b>${n}</b><small>${m}</small></div>${dk&&d===today()&&!hab(d,i)?`<button class="btn" id="${c}s-${d}" data-a="read" data-v="${c}-${d}">${dk} dk başlat</button>`:''}</div>`).join('')}</div>`;
 
 const seg2=()=>`<div class="seg">${[['calis','Konular'],['yanlislar','Yanlış defteri']].map(([v,l])=>`<button id="sg-${v}" data-a="tab" data-v="${v}" aria-pressed="${tab===v}">${l}</button>`).join('')}</div>`;
 let openK='';
@@ -1685,7 +1686,7 @@ function toast(m,undo){
 
 /* Süre sayacı */
 let ac;
-const tn=id=>BY[id]?.t||(/^g-\d/.test(id)?GUN[0][1]:'');
+const tn=id=>BY[id]?.t||gt(id)?.[1]||'';
 const left=()=>T?T.end?Math.max(0,T.end-Date.now()):T.left:0;
 const saveT=()=>{mem.set('ags-timer',T);if(!T?.rang)window.ajanda?.timer(T?.end||0,T?tn(T.id):'')};
 function beep(){try{for(let i=0;i<3;i++){const o=ac.createOscillator(),g=ac.createGain();o.frequency.value=880;g.gain.value=.15;o.connect(g).connect(ac.destination);o.start(ac.currentTime+i*.4);o.stop(ac.currentTime+i*.4+.2)}}catch{}}
@@ -1767,7 +1768,7 @@ const ACT={
  qagain(){begin(Q.m,Q.n,mix(Q.L))},
  qclose(){const f=Q.from||'calis';if(Q.end||!Q.A.some(a=>a!=null)&&!Q.re)Q=null;saveQ();go(f)},
  tick(v){const s=BY[v],o=sd(s).done;setS(s,{done:o?null:Date.now()});window.ajanda?.tap();if(!o&&T?.id===v){T=null;saveT();drawT()}render()},
- hab(v){const[d,i]=v.split('|');put('d-'+d,{h:{[i]:!hab(d,i)}});if(+i===3&&T?.id==='g-'+d&&hab(d,3)){T=null;saveT();drawT()}render()},
+ hab(v){const[d,i]=v.split('|');put('d-'+d,{h:{[i]:!hab(d,i)}});if(T&&gt(T.id)?.[0]===+i&&T.id.slice(2)===d&&hab(d,i)){T=null;saveT();drawT()}render()},
  day(v){sel=clamp(add(sel,+v));render()},
  goday(v){sel=v;tab==='bugun'?render():go('bugun')},
  wk(v){wk=Math.max(1,Math.min(20,+v));render()},
@@ -1777,9 +1778,9 @@ const ACT={
  back(v){const s=BY[v],old=sd(s).to;setS(s,{to:null});render();toast('Eski gününe alındı.',()=>setS(s,{to:old}))},
  totoday(v){const s=BY[v],old=sd(s).to||null,t=clamp(today());setS(s,{to:t===s.d?null:t});sel=t;render();toast('Bugüne eklendi.',()=>setS(s,{to:old}))},
  start(v){try{ac??=new AudioContext();ac.resume()}catch{}const ms=(dur||BY[v].h*60)*6e4;T={id:v,end:Date.now()+ms,left:ms};saveT();drawT(true)},
- read(v){try{ac??=new AudioContext();ac.resume()}catch{}T={id:'g-'+v,end:Date.now()+12e5,left:12e5};saveT();drawT(true)},
+ read(v){try{ac??=new AudioContext();ac.resume()}catch{}const ms=gt(v)[3]*6e4;T={id:v,end:Date.now()+ms,left:ms};saveT();drawT(true)},
  pause(){if(T.end){T.left=left();T.end=0}else T.end=Date.now()+T.left;saveT();drawT(true)},
- tdone(){const g=!BY[T.id];if(g)put('d-'+T.id.slice(2),{h:{3:true}});else setS(BY[T.id],{done:Date.now()});T=null;saveT();drawT();render();toast(g?'Kitap okuma tamamlandı.':'Oturum tamamlandı.')},
+ tdone(){const g=gt(T.id);if(g)put('d-'+T.id.slice(2),{h:{[g[0]]:true}});else setS(BY[T.id],{done:Date.now()});T=null;saveT();drawT();render();toast(g?g[1]+' tamamlandı.':'Oturum tamamlandı.')},
  tstop(){const o=T;T=null;saveT();drawT();toast('Sayaç kapatıldı.',()=>{T=o;saveT();drawT(true)})},
  fx(){fxOn=!fxOn;mem.set('ags-fx',fxOn);fxStart();render()},
  ics:saveIcs,
