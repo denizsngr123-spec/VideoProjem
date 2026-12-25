@@ -1218,14 +1218,17 @@ const weekOf=s=>Math.floor(diff('2026-12-21',s)/7)+1;
 const phase=s=>s<'2027-03-01'?'1. faz: konu':s<'2027-04-12'?'2. faz: soru':'3. faz: deneme';
 const num=n=>String(Math.round(n*10)/10).replace('.',',');
 
-/* Oturumlar */
+/* Oturumlar. d + i kayıttaki kimliktir ve değişmez; p programdaki gün, a başlangıç saatidir. */
+// Akşamı boş Cumartesiler: 20.00 oturumu ertesi güne geçer. Nisan'dan sonra Pazar denemesi 10.00'da, haftalık tekrar 15.00'te.
+const REST=['2027-01-09','2027-01-23','2027-02-06','2027-02-20','2027-03-06','2027-03-20','2027-04-03','2027-04-17','2027-05-01'];
 const SES=[];
 for(const[d,...cs]of PLAN)[...(EK[d]||[]).map((c,i)=>[...c,i+2]),...cs.map((c,i)=>[...c,i])].forEach(([k,raw,i])=>{
  const we=[0,6].includes(pd(d).getDay());
  const[main,ex]=raw.split(' · son saat: ');
  const m=/^(Konu|Soru): (.+?)(?: \((\d)\/(\d)\))?$/.exec(main);
- SES.push({id:d+'/'+i,d,i,k,t:m?m[2]:main,kind:m?.[1]||'',part:+m?.[3]||(m?.[1]==='Konu'?1:0),of:+m?.[4]||(m?.[1]==='Konu'?1:0),ex:ex||'',
-  a:i>1?[9,11,14][i-2]:we?(i?20:12):(i?22:16),h:k===8?0:(we&&i?3:2),no:+/^Deneme (\d+)/.exec(main)?.[1]||0});
+ const bos=i===1&&REST.includes(d),sab=d>='2027-04-01',pz=sab&&!pd(d).getDay();
+ SES.push({id:d+'/'+i,d,p:bos?add(d,1):d,i,k,t:m?m[2]:main,kind:m?.[1]||'',part:+m?.[3]||(m?.[1]==='Konu'?1:0),of:+m?.[4]||(m?.[1]==='Konu'?1:0),ex:ex||'',
+  a:i>1?[9,11,14][i-2]:bos?(sab?20:15):pz?(i?10:15):we?(i?20:12):(i?22:16),h:k===8?0:(we&&i?3:2),no:+/^Deneme (\d+)/.exec(main)?.[1]||0});
 });
 const BY=Object.fromEntries(SES.map(s=>[s.id,s])),EXAMS=SES.filter(s=>s.no).sort((a,b)=>a.no-b.no);
 const HRS=SES.reduce((n,s)=>n+s.h,0),WORK=SES.filter(s=>s.h);
@@ -1280,10 +1283,11 @@ async function connect(){
 const sd=s=>doc('d-'+s.d).s?.[s.i]||{};
 const setS=(s,p,w)=>put('d-'+s.d,{s:{[s.i]:p}},w);
 const on=s=>!!sd(s).done;
-const eff=s=>sd(s).to||s.d;
-const all=()=>SES.map(s=>({s,x:sd(s)})).map(o=>({...o,e:o.x.to||o.s.d}));
+const eff=s=>sd(s).to||s.p;
+const all=()=>SES.map(s=>({s,x:sd(s)})).map(o=>({...o,e:o.x.to||o.s.p}));
 let A=all();
-const onDay=d=>A.filter(o=>o.e===d).sort((a,b)=>(a.s.d!==d)-(b.s.d!==d)||a.s.a-b.s.a);
+const onDay=d=>A.filter(o=>o.e===d).sort((a,b)=>(a.s.p!==d)-(b.s.p!==d)||a.s.a-b.s.a);
+const rest=d=>REST.includes(d)&&!onDay(d).some(o=>o.s.a>13);
 const hab=(d,i)=>!!doc('d-'+d).h?.[i];
 const missed=()=>{const t=today();return A.filter(o=>o.s.h&&!o.x.done&&o.e<t)};
 const cfg=()=>({a:67,b:95,...doc('y')});
@@ -1356,10 +1360,10 @@ const when=s=>{
  return'';
 };
 function card({s,x,e}){
- const w=when(s),mv=e!==s.d;
+ const w=when(s),mv=e!==s.p;
  return`<article class="ses ${x.done?'done':''}" ${st(s.k)}><div class="top">${chip(s.k)}<span class="time">${slot(s)}</span>${tick(s)}</div>
  <h3>${esc(s.t)}</h3>
- ${kind(s)?`<p>${kind(s)}</p>`:''}${s.ex?`<p>Son saat: ${esc(s.ex)}</p>`:''}${mv?`<p>${dm(s.d)} gününden taşındı</p>`:''}${w?`<p class="now">${w}</p>`:''}
+ ${kind(s)?`<p>${kind(s)}</p>`:''}${s.ex?`<p>Son saat: ${esc(s.ex)}</p>`:''}${mv?`<p>${dm(s.p)} gününden taşındı</p>`:''}${w?`<p class="now">${w}</p>`:''}
  <label for="n-${s.id}">Not<textarea id="n-${s.id}" data-n="${s.id}" rows="2" placeholder="Kaynak, sayfa, takıldığın yer">${esc(x.note)}</textarea></label>
  <div class="acts">${s.h&&!x.done?`<button class="sub" id="go-${s.id}" data-a="start" data-v="${s.id}">Süreyi başlat</button><select id="du-${s.id}" data-du aria-label="Süre">${[0,50,25].map(m=>`<option value="${m}" ${m===dur?'selected':''}>${m?m+' dk':s.h+' saat'}</option>`).join('')}</select>`:''}
  ${s.no?`<button class="btn" id="ex-${s.id}" data-a="exam" data-v="${s.no}">Sonucu gir</button>`:''}</div>
@@ -1410,7 +1414,7 @@ const VIEW={
   <button class="ic" id="dp" data-a="day" data-v="-1" aria-label="Önceki gün" ${d<=START?'disabled':''}>‹</button><button class="ic" id="dn" data-a="day" data-v="1" aria-label="Sonraki gün" ${d>=EXAM?'disabled':''}>›</button>
   ${d!==clamp(t)?`<button class="btn" id="d0" data-a="goday" data-v="${clamp(t)}">${n>0?'İlk gün':'Bugün'}</button>`:''}
   <p>${lead}${d===EXAM?'':`Hafta ${weekOf(d)} / 20, ${phase(d)}${EK[d]?'. Tam gün: 09.00–16.00 ek oturumlar, 13.00–14.00 öğle arası.':''}`}</p></div>
-  ${d===EXAM?'<div class="exam">AGS sınav günü!<br>Başarılar</div>':`<div class="two">${os.map(card).join('')||'<p class="mut">Bu günün oturumları başka güne taşındı.</p>'}</div>
+  ${d===EXAM?'<div class="exam">AGS sınav günü!<br>Başarılar</div>':`<div class="two">${os.map(card).join('')||'<p class="mut">Bu günün oturumları başka güne taşındı.</p>'}${rest(d)?`<div class="box" style="align-self:start"><h3>Dinlenme akşamı</h3><p>Saat 14.00'ten sonra ders yok. Bu akşamın oturumu yarına alındı.</p></div>`:''}</div>
   <h2 class="sec">Her gün</h2>${daily(d)}
   <h2 class="sec">Alışkanlık takibi</h2>${habits(d)}`}
   ${ms.length?`<h2 class="sec">Telafi listesi</h2><p class="mut" style="margin:-6px 0 12px">Günü geçmiş ${ms.length} oturum işaretlenmedi.</p><div class="list">${ms.slice(-30).reverse().map(({s,e})=>`<div class="li" ${st(s.k)}>${tick(s,'m')}<div><b>${esc(nm(s))}</b><small>${SUB[s.k][0]}, ${dm(e)}, ${s.h} saat</small></div>${t<=LAST?`<button class="btn" id="tb-${s.id}" data-a="totoday" data-v="${s.id}">Bugüne al</button>`:''}</div>`).join('')}</div>`:''}`;
@@ -1429,7 +1433,7 @@ const VIEW={
   return`<div class="bar"><h2>${dm(days[0])} – ${dm(days.at(-1))}</h2>${seg}<button class="ic" id="wp" data-a="wk" data-v="${wk-1}" aria-label="Önceki hafta" ${wk<2?'disabled':''}>‹</button><button class="ic" id="wn" data-a="wk" data-v="${wk+1}" aria-label="Sonraki hafta" ${wk>19?'disabled':''}>›</button>
   <p>Hafta ${wk} / 20, ${phase(days[0])}. ${dn} / ${os.length} oturum tamam.</p></div>
   <div class="mos">${MON.map(m=>`<button id="mo-${m[1]}" data-a="wk" data-v="${m[1]===11?1:weekOf(iso(new Date(m[0],m[1],1)))}" aria-pressed="${m===cur}" aria-label="${m[2]}" style="--m2:${m[4]}">${m[3]}</button>`).join('')}</div>
-  <div class="week">${days.map(d=>`<section class="day ${d===today()?'today':''}" style="--m2:${d===EXAM?'#946200':mon(d)[4]}"><button id="w-${d}" data-a="goday" data-v="${d}" aria-label="${dm(d)} gününü aç"><b>${pd(d).getDate()}</b>${DAY[pd(d).getDay()]}</button><div class="in">${d===EXAM?'<p style="padding:20px 12px;font-size:19px;line-height:1.25;font-weight:800">AGS sınav günü!</p>':onDay(d).map(({s,x})=>`<div class="mini ${x.done?'done':''}" ${st(s.k)}><div class="top">${chip(s.k)}${tick(s,'w')}</div><span class="t">${slot(s)}</span>${esc(nm(s))}${s.test?`<span class="t">${tslot(s)} konu testi, 30 soru</span>`:''}${s.ex?`<span class="t">Son saat: ${esc(s.ex)}</span>`:''}</div>`).join('')}</div>${d===EXAM?'':`<div class="gun">${GUN.map(([i,n])=>`<button id="u-${d}-${i}" data-a="hab" data-v="${d}|${i}" aria-pressed="${hab(d,i)}"><span class="o"></span>${n}</button>`).join('')}</div>`}</section>`).join('')}</div>
+  <div class="week">${days.map(d=>`<section class="day ${d===today()?'today':''}" style="--m2:${d===EXAM?'#946200':mon(d)[4]}"><button id="w-${d}" data-a="goday" data-v="${d}" aria-label="${dm(d)} gününü aç"><b>${pd(d).getDate()}</b>${DAY[pd(d).getDay()]}</button><div class="in">${d===EXAM?'<p style="padding:20px 12px;font-size:19px;line-height:1.25;font-weight:800">AGS sınav günü!</p>':onDay(d).map(({s,x})=>`<div class="mini ${x.done?'done':''}" ${st(s.k)}><div class="top">${chip(s.k)}${tick(s,'w')}</div><span class="t">${slot(s)}</span>${esc(nm(s))}${s.test?`<span class="t">${tslot(s)} konu testi, 30 soru</span>`:''}${s.ex?`<span class="t">Son saat: ${esc(s.ex)}</span>`:''}</div>`).join('')+(rest(d)?`<div class="mini" style="--c:var(--m)"><span class="t">14.00'ten sonra</span>Dinlenme akşamı</div>`:'')}</div>${d===EXAM?'':`<div class="gun">${GUN.map(([i,n])=>`<button id="u-${d}-${i}" data-a="hab" data-v="${d}|${i}" aria-pressed="${hab(d,i)}"><span class="o"></span>${n}</button>`).join('')}</div>`}</section>`).join('')}</div>
   <div class="foot"><div class="box"><h3>Bu haftanın hedefi</h3><textarea id="wg" data-w="goal" aria-label="Bu haftanın hedefi">${esc(W.goal)}</textarea></div>
   <div class="box"><h3>Alışkanlık takibi</h3><div class="hg"><i></i>${DS.map(x=>`<i>${x}</i>`).join('')}${HAB.map((h,i)=>`<span>${h}</span>`+[...Array(7)].map((_,j)=>{const d=add(a,j),off=d<START||d>LAST;return`<button id="g-${d}-${i}" data-a="hab" data-v="${d}|${i}" aria-pressed="${hab(d,i)}" aria-label="${h}, ${DAY[pd(d).getDay()]}" ${off?'disabled':''}><span class="o"></span></button>`}).join('')).join('')}</div></div>
   <div class="box"><h3>Deneme / notlar</h3><textarea id="wt" data-w="note" aria-label="Deneme ve notlar">${esc(W.note)}</textarea></div></div>`;
@@ -1455,7 +1459,7 @@ const VIEW={
   <div class="list" id="ml">${L.map(m=>{const k=SUB[m.k]?m.k:0;return`<div class="li" ${st(k)}><div>${chip(k)}<b style="margin-top:6px">${esc(m.t)}</b>${m.n?`<p>${esc(m.n)}</p>`:''}</div><button class="${m.ok?'btn':'sub'}" id="ok-${m.i}" data-a="mok" data-v="${m.i}">${m.ok?'Tekrar aç':'Öğrendim'}</button><button class="btn" id="ed-${m.i}" data-a="medit" data-v="${m.i}">Düzenle</button><button class="btn" id="dl-${m.i}" data-a="mdel" data-v="${m.i}">Sil</button></div>`}).join('')||`<p class="mut">${ms.length?'Bu süzgece uyan kayıt yok.':'Defter henüz boş.'}</p>`}</div></div></div>`;
  },
  ilerleme(){
-  const t=today(),done=A.filter(o=>o.x.done&&o.s.h),h=done.reduce((n,o)=>n+o.s.h,0),due=WORK.filter(s=>s.d<t).reduce((n,s)=>n+s.h,0);
+  const t=today(),done=A.filter(o=>o.x.done&&o.s.h),h=done.reduce((n,o)=>n+o.s.h,0),due=WORK.filter(s=>s.p<t).reduce((n,s)=>n+s.h,0);
   let sr=0;for(let d=onDay(t).some(o=>o.x.done)?t:add(t,-1);d>=START&&onDay(d).some(o=>o.x.done);d=add(d,-1))sr++;
   const g=h-due,tp={};
   for(const s of SES)if(s.kind==='Konu')((tp[s.k]??={})[s.t]??=[]).push(s);
@@ -1774,9 +1778,9 @@ const ACT={
  wk(v){wk=Math.max(1,Math.min(20,+v));render()},
  pv(v){pv=v;render()},
  exam(v){openE=+v;go('denemeler');setTimeout(()=>{$('es-'+v)?.scrollIntoView({block:'center'});$('p-'+v)?.focus({preventScroll:true})},60)},
- move(v){const s=BY[v],d=$('mv-'+v).value,old=sd(s).to||null;if(!d||d<START||d>LAST)return toast(`${dm(START)} ile ${dm(LAST)} arasında bir gün seç.`);if(d===eff(s))return;setS(s,{to:d===s.d?null:d});render();toast(dm(d)+' gününe taşındı.',()=>setS(s,{to:old}))},
+ move(v){const s=BY[v],d=$('mv-'+v).value,old=sd(s).to||null;if(!d||d<START||d>LAST)return toast(`${dm(START)} ile ${dm(LAST)} arasında bir gün seç.`);if(d===eff(s))return;setS(s,{to:d===s.p?null:d});render();toast(dm(d)+' gününe taşındı.',()=>setS(s,{to:old}))},
  back(v){const s=BY[v],old=sd(s).to;setS(s,{to:null});render();toast('Eski gününe alındı.',()=>setS(s,{to:old}))},
- totoday(v){const s=BY[v],old=sd(s).to||null,t=clamp(today());setS(s,{to:t===s.d?null:t});sel=t;render();toast('Bugüne eklendi.',()=>setS(s,{to:old}))},
+ totoday(v){const s=BY[v],old=sd(s).to||null,t=clamp(today());setS(s,{to:t===s.p?null:t});sel=t;render();toast('Bugüne eklendi.',()=>setS(s,{to:old}))},
  start(v){try{ac??=new AudioContext();ac.resume()}catch{}const ms=(dur||BY[v].h*60)*6e4;T={id:v,end:Date.now()+ms,left:ms};saveT();drawT(true)},
  read(v){try{ac??=new AudioContext();ac.resume()}catch{}const ms=gt(v)[3]*6e4;T={id:v,end:Date.now()+ms,left:ms};saveT();drawT(true)},
  pause(){if(T.end){T.left=left();T.end=0}else T.end=Date.now()+T.left;saveT();drawT(true)},
