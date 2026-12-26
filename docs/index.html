@@ -1227,12 +1227,14 @@ for(const[d,...cs]of PLAN)[...(EK[d]||[]).map((c,i)=>[...c,i+2]),...cs.map((c,i)
  const[main,ex]=raw.split(' · son saat: ');
  const m=/^(Konu|Soru): (.+?)(?: \((\d)\/(\d)\))?$/.exec(main);
  const bos=i===1&&REST.includes(d),sab=d>='2027-04-01',pz=sab&&!pd(d).getDay();
- SES.push({id:d+'/'+i,d,p:bos?add(d,1):d,i,k,t:m?m[2]:main,kind:m?.[1]||'',part:+m?.[3]||(m?.[1]==='Konu'?1:0),of:+m?.[4]||(m?.[1]==='Konu'?1:0),ex:ex||'',
+ SES.push({id:d+'/'+i,d,p:bos?add(d,1):d,i,k,t:m?m[2]:main,kind:m?.[1]||'',ek:i>1,part:+m?.[3]||(m?.[1]==='Konu'?1:0),of:+m?.[4]||(m?.[1]==='Konu'?1:0),
   a:i>1?[9,11,14][i-2]:bos?(sab?20:15):pz?(i?10:15):we?(i?20:12):(i?22:16),h:k===8?0:(we&&i?3:2),no:+/^Deneme (\d+)/.exec(main)?.[1]||0});
+ // 3 saatlik oturumun son saati ayrı kutudur: sıra 5, kendi işareti ve notu olur
+ if(ex){const o=SES.at(-1),mn=ex.includes('mantık');o.h=2;SES.push({...o,id:d+'/5',i:5,k:mn?2:7,t:mn?'Mantık seti: sözel ve sayısal':'Ek soru',kind:mn?'Soru':'',ek:false,part:0,of:0,a:o.a+2,h:1,no:0})}
 });
 const BY=Object.fromEntries(SES.map(s=>[s.id,s])),EXAMS=SES.filter(s=>s.no).sort((a,b)=>a.no-b.no);
 const HRS=SES.reduce((n,s)=>n+s.h,0),WORK=SES.filter(s=>s.h);
-const nm=s=>(s.i>1&&s.kind==='Soru'&&!s.t.includes('40 soru')?'Soru: ':'')+s.t+(s.of>1?` (${s.part}/${s.of})`:'');
+const nm=s=>(s.ek&&s.kind==='Soru'&&!s.t.includes('40 soru')?'Soru: ':'')+s.t+(s.of>1?` (${s.part}/${s.of})`:'');
 const slot=s=>String(s.a).padStart(2,'0')+'.00–'+(s.a+(s.h||2))+'.00';
 
 /* Kayıt: base = sunucudaki hal, fly = gönderilen, pend = bekleyen. Ekran üçünün toplamını gösterir. */
@@ -1305,7 +1307,7 @@ for(const l of BANKA.trim().split('\n')){
  else t.D.push({q:p[0],ok:l[0]==='D',e:p[1]||''});
 }
 const TB=Object.fromEntries(TP.map(t=>[t.id,t])),TN=Object.fromEntries(TP.map(t=>[t.n,t.id]));
-const SET=[[/^Maarif Modeli/,'eb11'],[/^İslamiyet öncesi ve/,'ta1 ta2'],[/^Temel haklar ve/,'me2 me3'],[/^Gelişim ve Öğr/,'eb2 eb3'],[/^Türkiye'nin konumu ve/,'co1 co2'],[/^İklim, su/,'co3 co4'],[/: İslamiyet öncesi, /,'ta1 ta2'],[/^1739 ve 222/,'me4 me5'],[/^Öğretim Yöntemleri ve/,'eb4 eb5'],[/^Program Okuryazarlığı ve/,'eb6 eb7'],[/^Cümlede anlam \+/,'so3 so4'],[/^Sözcük, deyim/,'so1 so2'],[/^Grafik ve tablo/,'sa6'],[/^Sayılar, böl/,'sa1 sa2 sa3'],[/mantık setleri/,'sa7 so6'],[/^Paragraf \+/,'so5 so6'],[/: Osmanlı, /,'ta3 ta4'],[/: Atatürk ilkeleri, /,'ta5 ta6'],[/: Anayasa, /,'me1 me2 me3'],[/: 1739, /,'me4 me5 me6'],[/: iklim, /,'co3 co5 co6 co7'],[/: konum, /,'co1 co2 co4'],[/^Tarih ve coğrafya/,TP.filter(t=>t.k===4||t.k===5).map(t=>t.id).join(' ')]];
+const SET=[[/^Maarif Modeli/,'eb11'],[/^İslamiyet öncesi ve/,'ta1 ta2'],[/^Temel haklar ve/,'me2 me3'],[/^Gelişim ve Öğr/,'eb2 eb3'],[/^Türkiye'nin konumu ve/,'co1 co2'],[/^İklim, su/,'co3 co4'],[/: İslamiyet öncesi, /,'ta1 ta2'],[/^1739 ve 222/,'me4 me5'],[/^Öğretim Yöntemleri ve/,'eb4 eb5'],[/^Program Okuryazarlığı ve/,'eb6 eb7'],[/^Cümlede anlam \+/,'so3 so4'],[/^Sözcük, deyim/,'so1 so2'],[/^Grafik ve tablo/,'sa6'],[/^Sayılar, böl/,'sa1 sa2 sa3'],[/mantık setleri/,'sa7 so6'],[/^Mantık seti:/,'so6 sa7'],[/^Paragraf \+/,'so5 so6'],[/: Osmanlı, /,'ta3 ta4'],[/: Atatürk ilkeleri, /,'ta5 ta6'],[/: Anayasa, /,'me1 me2 me3'],[/: 1739, /,'me4 me5 me6'],[/: iklim, /,'co3 co5 co6 co7'],[/: konum, /,'co1 co2 co4'],[/^Tarih ve coğrafya/,TP.filter(t=>t.k===4||t.k===5).map(t=>t.id).join(' ')]];
 const kv=(t,y,i)=>doc('q-'+t)[y]?.[i];
 const TY=['K','D','S'],knows=(t,ys=TY)=>ys.reduce((n,y)=>n+TB[t][y].filter((_,i)=>kv(t,y,i)===1).length,0);
 const weak=()=>TP.flatMap(t=>['D','S'].flatMap(y=>t[y].map((_,i)=>[t.id,y,i]))).filter(([t,y,i])=>kv(t,y,i)===0);
@@ -1315,7 +1317,7 @@ function topics(s){
  const n=s.t.replace(/ \(40 soru.*$/,''),r=SET.find(x=>x[0].test(n));
  if(TN[n])return[TN[n]];
  if(r)return r[1].split(' ');
- if(n.includes('bu haftanın')){const L=[...new Set(SES.filter(o=>o.k<6&&weekOf(o.d)===weekOf(s.d)).flatMap(topics))].filter(t=>!n.includes('EB')||TB[t].k===0);if(L.length)return L}
+ if(n.includes('bu haftanın')){const L=[...new Set(SES.filter(o=>o.k<6&&o.i<5&&weekOf(o.d)===weekOf(s.d)).flatMap(topics))].filter(t=>!n.includes('EB')||TB[t].k===0);if(L.length)return L}
  if(s.k<6&&!n.includes('yanlış'))return TP.filter(t=>t.k===s.k).map(t=>t.id);
  const ok=t=>s.k===7||TB[t].k===s.k,w=[...new Set([...TP.filter(t=>low(t.id)).map(t=>t.id),...weak().map(x=>x[0])])].filter(ok);
  return w.length?w:[...new Set(SES.filter(o=>o.kind==='Konu'&&o.d<=s.d).map(o=>TN[o.t]))].filter(ok);
@@ -1324,7 +1326,7 @@ function topics(s){
 const TS={};
 for(const s of SES)if(s.kind==='Konu'){s.test=TN[s.t];s.tk=s.part===s.of?'t':'t'+s.part;(TS[s.test]??=[]).push(s)}
 const TALL=Object.values(TS).flat();
-const tslot=s=>{const e=s.a+s.h-(s.ex?1:0);return`${e-1}.15–${e}.00`};
+const tslot=s=>{const e=s.a+s.h;return`${e-1}.15–${e}.00`};
 const tr=s=>{const D=doc('q-'+s.test),r=D[s.tk]||D['t'+s.part]||{},n=v=>v==null||!(+v>=0&&+v<=30)?null:+v;return{d:n(r.d),y:n(r.y)}};
 // Konunun sonucu girilmiş en son testi 21 doğrunun altındaysa konu zayıf sayılır
 const low=id=>{const r=(TS[id]||[]).map(s=>tr(s).d).filter(d=>d!=null);return r.length>0&&r.at(-1)<21};
@@ -1352,7 +1354,7 @@ let draft=mem.get('ags-draft')||{},T=mem.get('ags-timer'),dur=mem.get('ags-dur')
 const V=$('view'),st=k=>`style="--c:${SUB[k][1]}"`,chip=k=>`<span class="chip">${SUB[k][0]}</span>`;
 const CK='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg>';
 const tick=(s,p='t')=>`<button class="tick" id="${p}-${s.id}" data-a="tick" data-v="${s.id}" aria-pressed="${on(s)}" aria-label="${esc(SUB[s.k][0]+', '+s.t)}: tamamlandı">${CK}</button>`;
-const kind=s=>s.kind==='Konu'?'Konu anlatımı'+(s.of>1?`, ${s.part}. bölüm (toplam ${s.of})`:''):s.kind==='Soru'?'Soru çözümü'+(s.i>1?', ek oturum':''):s.i>1?'Ek oturum':'';
+const kind=s=>s.kind==='Konu'?'Konu anlatımı'+(s.of>1?`, ${s.part}. bölüm (toplam ${s.of})`:''):s.kind==='Soru'?'Soru çözümü'+(s.ek?', ek oturum':''):s.ek?'Ek oturum':'';
 const when=s=>{
  if(eff(s)!==today()||on(s))return'';
  const n=new Date(),h=n.getHours()+n.getMinutes()/60,e=s.a+(s.h||2);
@@ -1365,7 +1367,7 @@ function card({s,x,e}){
  const w=when(s),mv=e!==s.p;
  return`<article class="ses ${x.done?'done':''}" ${st(s.k)}><div class="top">${chip(s.k)}<span class="time">${slot(s)}</span>${tick(s)}</div>
  <h3>${esc(s.t)}</h3>
- ${kind(s)?`<p>${kind(s)}</p>`:''}${s.ex?`<p>Son saat: ${esc(s.ex)}</p>`:''}${mv?`<p>${dm(s.p)} gününden taşındı</p>`:''}${w?`<p class="now">${w}</p>`:''}
+ ${kind(s)?`<p>${kind(s)}</p>`:''}${mv?`<p>${dm(s.p)} gününden taşındı</p>`:''}${w?`<p class="now">${w}</p>`:''}
  <label for="n-${s.id}">Not<textarea id="n-${s.id}" data-n="${s.id}" rows="2" placeholder="Kaynak, sayfa, takıldığın yer">${esc(x.note)}</textarea></label>
  <div class="acts">${s.h&&!x.done?`<button class="sub" id="go-${s.id}" data-a="start" data-v="${s.id}">Süreyi başlat</button><select id="du-${s.id}" data-du aria-label="Süre">${[0,50,25].map(m=>`<option value="${m}" ${m===dur?'selected':''}>${m?m+' dk':s.h+' saat'}</option>`).join('')}</select>`:''}
  ${s.no?`<button class="btn" id="ex-${s.id}" data-a="exam" data-v="${s.no}">Sonucu gir</button>`:''}</div>
@@ -1435,7 +1437,7 @@ const VIEW={
   return`<div class="bar"><h2>${dm(days[0])} – ${dm(days.at(-1))}</h2>${seg}<button class="ic" id="wp" data-a="wk" data-v="${wk-1}" aria-label="Önceki hafta" ${wk<2?'disabled':''}>‹</button><button class="ic" id="wn" data-a="wk" data-v="${wk+1}" aria-label="Sonraki hafta" ${wk>19?'disabled':''}>›</button>
   <p>Hafta ${wk} / 20, ${phase(days[0])}. ${dn} / ${os.length} oturum tamam.</p></div>
   <div class="mos">${MON.map(m=>`<button id="mo-${m[1]}" data-a="wk" data-v="${m[1]===11?1:weekOf(iso(new Date(m[0],m[1],1)))}" aria-pressed="${m===cur}" aria-label="${m[2]}" style="--m2:${m[4]}">${m[3]}</button>`).join('')}</div>
-  <div class="week">${days.map(d=>`<section class="day ${d===today()?'today':''}" style="--m2:${d===EXAM?'#946200':mon(d)[4]}"><button id="w-${d}" data-a="goday" data-v="${d}" aria-label="${dm(d)} gününü aç"><b>${pd(d).getDate()}</b>${DAY[pd(d).getDay()]}</button><div class="in">${d===EXAM?'<p style="padding:20px 12px;font-size:19px;line-height:1.25;font-weight:800">AGS sınav günü!</p>':onDay(d).map(({s,x})=>`<div class="mini ${x.done?'done':''}" ${st(s.k)}><div class="top">${chip(s.k)}${tick(s,'w')}</div><span class="t">${slot(s)}</span>${esc(nm(s))}${s.test?`<span class="t">${tslot(s)} konu testi, 30 soru</span>`:''}${s.ex?`<span class="t">Son saat: ${esc(s.ex)}</span>`:''}</div>`).join('')+(rest(d)?`<div class="mini" style="--c:var(--m)"><span class="t">14.00'ten sonra</span>Dinlenme akşamı</div>`:'')}</div>${d===EXAM?'':`<div class="gun">${gun(d).map(([i,n])=>`<button id="u-${d}-${i}" data-a="hab" data-v="${d}|${i}" aria-pressed="${hab(d,i)}"><span class="o"></span>${n}</button>`).join('')}</div>`}</section>`).join('')}</div>
+  <div class="week">${days.map(d=>`<section class="day ${d===today()?'today':''}" style="--m2:${d===EXAM?'#946200':mon(d)[4]}"><button id="w-${d}" data-a="goday" data-v="${d}" aria-label="${dm(d)} gününü aç"><b>${pd(d).getDate()}</b>${DAY[pd(d).getDay()]}</button><div class="in">${d===EXAM?'<p style="padding:20px 12px;font-size:19px;line-height:1.25;font-weight:800">AGS sınav günü!</p>':onDay(d).map(({s,x})=>`<div class="mini ${x.done?'done':''}" ${st(s.k)}><div class="top">${chip(s.k)}${tick(s,'w')}</div><span class="t">${slot(s)}</span>${esc(nm(s))}${s.test?`<span class="t">${tslot(s)} konu testi, 30 soru</span>`:''}</div>`).join('')+(rest(d)?`<div class="mini" style="--c:var(--m)"><span class="t">14.00'ten sonra</span>Dinlenme akşamı</div>`:'')}</div>${d===EXAM?'':`<div class="gun">${gun(d).map(([i,n])=>`<button id="u-${d}-${i}" data-a="hab" data-v="${d}|${i}" aria-pressed="${hab(d,i)}"><span class="o"></span>${n}</button>`).join('')}</div>`}</section>`).join('')}</div>
   <div class="foot"><div class="box"><h3>Bu haftanın hedefi</h3><textarea id="wg" data-w="goal" aria-label="Bu haftanın hedefi">${esc(W.goal)}</textarea></div>
   <div class="box"><h3>Alışkanlık takibi</h3><div class="hg"><i></i>${DS.map(x=>`<i>${x}</i>`).join('')}${HAB.map((h,i)=>`<span>${h}</span>`+[...Array(7)].map((_,j)=>{const d=add(a,j),off=d<START||d>LAST;return`<button id="g-${d}-${i}" data-a="hab" data-v="${d}|${i}" aria-pressed="${hab(d,i)}" aria-label="${h}, ${DAY[pd(d).getDay()]}" ${off?'disabled':''}><span class="o"></span></button>`}).join('')).join('')}</div></div>
   <div class="box"><h3>Deneme / notlar</h3><textarea id="wt" data-w="note" aria-label="Deneme ve notlar">${esc(W.note)}</textarea></div></div>`;
@@ -1528,6 +1530,7 @@ function road(){
  let d='M'+K[0];for(let i=0;i<K.length-1;i++){const[a,b,c,e]=[K[i-1]||K[i],K[i],K[i+1],K[i+2]||K[i+1]];d+=`C${b[0]+(c[0]-a[0])/6} ${b[1]+(c[1]-a[1])/6} ${c[0]-(e[0]-b[0])/6} ${c[1]-(e[1]-b[1])/6} ${c}`}
  S.innerHTML=`<path d="${d}" fill="none"/>`;
  const path=S.firstChild,L=path.getTotalLength(),P=[...Array(N+1)].map((_,j)=>path.getPointAtLength(L*j/N)),wy=y=>Math.max(0,(y-hz)/(B-hz)),j0=P.findIndex(p=>p.x>=Math.max(34,X(.075))),cum=[0];
+ if(j0<0)return void setTimeout(road,200); // tarayıcı yolu henüz ölçemedi
  for(let j=j0;j<N;j++)cum.push(cum[j-j0]+1/(wy(P[j].y)*.75+.25));
  const t=today(),n=t<=START?0:t>=EXAM?135:Math.round((pd(t)-pd(START))/864e5);
  let j=0;pts=[...Array(136)].map((_,i)=>{while(j<N-j0&&cum[j]<cum[N-j0]*i/135)j++;const p=P[j+j0];return[p.x,p.y,add(START,i)]});
@@ -1709,7 +1712,7 @@ setInterval(()=>T&&drawT(),500);
 function ics(ek){
  const t=today(),q=s=>s.replace(/([,;\\])/g,'\\$1'),z=d=>d.replace(/-/g,''),hh=(d,h)=>h>=24?z(add(d,1))+'T000000':z(d)+'T'+String(h).padStart(2,'0')+'0000',now=new Date().toISOString().replace(/[-:]|\.\d+/g,'');
  const L=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//AGS ajanda//TR','CALSCALE:GREGORIAN'];
- for(const{s,x,e}of A)if(!x.done&&e>=t&&(ek!==true||s.i>1))L.push('BEGIN:VEVENT','UID:'+s.id.replace('/','-')+'@ags-ajanda','DTSTAMP:'+now,'DTSTART:'+hh(e,s.a),'DTEND:'+hh(e,s.a+(s.h||2)),'SUMMARY:'+q(s.no||s.k>6?s.t:SUB[s.k][0]+': '+nm(s)),...(s.ex||s.test?['DESCRIPTION:'+q([s.test?tslot(s)+' konu testi, 30 soru':'',s.ex?'Son saat: '+s.ex:''].filter(Boolean).join('. '))]:[]),'BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:Oturum 10 dakika sonra','TRIGGER:-PT10M','END:VALARM','END:VEVENT');
+ for(const{s,x,e}of A)if(!x.done&&e>=t&&(ek!==true||s.ek))L.push('BEGIN:VEVENT','UID:'+s.id.replace('/','-')+'@ags-ajanda','DTSTAMP:'+now,'DTSTART:'+hh(e,s.a),'DTEND:'+hh(e,s.a+(s.h||2)),'SUMMARY:'+q(s.no||s.k>6?s.t:SUB[s.k][0]+': '+nm(s)),...(s.test?['DESCRIPTION:'+q(tslot(s)+' konu testi, 30 soru')]:[]),'BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:Oturum 10 dakika sonra','TRIGGER:-PT10M','END:VALARM','END:VEVENT');
  if(ek===true)L.push('END:VCALENDAR');else L.push('BEGIN:VEVENT','UID:sinav@ags-ajanda','DTSTAMP:'+now,'DTSTART;VALUE=DATE:20270508','SUMMARY:AGS sınav günü','END:VEVENT','END:VCALENDAR');
  // RFC 5545: satırlar 75 baytı geçmesin
  const enc=new TextEncoder();
