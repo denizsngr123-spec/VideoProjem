@@ -205,6 +205,7 @@ form{display:grid;gap:12px}
 .kl summary{color:var(--ink);gap:12px;min-height:50px;line-height:1.3}.kl summary span{flex:1}.kl summary small{color:var(--soft);font-size:14px;white-space:nowrap}
 .kl .pk{padding-bottom:14px}
 .kt{background:var(--card);border:1.5px solid color-mix(in srgb,var(--c) 40%,transparent);border-radius:14px;padding:12px 14px;display:grid;gap:4px}
+.kit{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;margin:0;font-size:15px;line-height:1.35}.kit dt{font-weight:800;color:var(--c)}.kit dd{margin:0;font-weight:600}
 .kt>span,.kt p{color:var(--soft);font-weight:600;font-size:15px}.kt .pair{margin:6px 0 4px}
 .tl{padding-bottom:10px}.tl button{display:flex;width:100%;align-items:center;justify-content:space-between;gap:12px;text-align:left;padding:4px 2px;font-weight:600;border-top:1px solid var(--line);border-radius:0;line-height:1.3}.tl small{color:var(--soft);font-size:14px;white-space:nowrap}
 .qz{max-width:680px;margin:auto;display:grid;gap:14px}
@@ -406,7 +407,7 @@ const TEMA={
 const DAY=['Pazar','Pazartesi','Salı','Çarşamba','Perşembe','Cuma','Cumartesi'],DS=['Pt','Sa','Ça','Pe','Cu','Ct','Pz'];
 const HAB=['Telefonsuz çalıştım','Yanlış defteri','Zamanında uyudum'];
 // Her günün görevleri. Alışkanlıklarla aynı kayıtta dururlar: sıra numaraları 3-6. Dördüncü değer: süre (dk), beşincisi sayacın kayıt harfi.
-const GUN=[[3,'20 dk kitap okuma','İstediğin bir kitaptan',20,'g'],[4,'20 paragraf sorusu','Kendi soru bankandan'],[5,'Konu testi, 30 soru','O günün konusundan'],[6,'15 dk yanlış tekrarı','Yatmadan önce, yanlış defterinden',15,'y']];
+const GUN=[[3,'20 dk kitap okuma','İstediğin bir kitaptan',20,'g'],[4,'20 paragraf sorusu','Marka Paragraf Soru Bankası'],[5,'Konu testi, 30 soru','O günün konusundan'],[6,'15 dk yanlış tekrarı','Yatmadan önce, yanlış defterinden',15,'y']];
 const gt=id=>GUN.find(g=>g[4]&&id?.startsWith(g[4]+'-2'));
 /* Tam gün müsait olunan günler: PLAN'daki iki oturuma ek olarak 09-11, 11-13 ve 14-16. Kayıtlarda sıra numaraları 2, 3, 4. */
 const EK={
@@ -1319,7 +1320,7 @@ function topics(s){
  const ok=t=>s.k===7||TB[t].k===s.k,w=[...new Set([...TP.filter(t=>low(t.id)).map(t=>t.id),...weak().map(x=>x[0])])].filter(ok);
  return w.length?w:[...new Set(SES.filter(o=>o.kind==='Konu'&&o.d<=s.d).map(o=>TN[o.t]))].filter(ok);
 }
-// Konu testi: konu anlatılan her oturumun son 45 dakikası, kendi soru bankasından 30 soru. Sonuç { d, y }: son bölüm q-<konu>.t, ara bölümler q-<konu>.t1, t2...
+// Konu testi: konu anlatılan her oturumun son 45 dakikası, o dersin soru bankasından 30 soru. Sonuç { d, y }: son bölüm q-<konu>.t, ara bölümler q-<konu>.t1, t2...
 const TS={};
 for(const s of SES)if(s.kind==='Konu'){s.test=TN[s.t];s.tk=s.part===s.of?'t':'t'+s.part;(TS[s.test]??=[]).push(s)}
 const TALL=Object.values(TS).flat();
@@ -1328,7 +1329,19 @@ const tr=s=>{const D=doc('q-'+s.test),r=D[s.tk]||D['t'+s.part]||{},n=v=>v==null|
 // Konunun sonucu girilmiş en son testi 21 doğrunun altındaysa konu zayıf sayılır
 const low=id=>{const r=(TS[id]||[]).map(s=>tr(s).d).filter(d=>d!=null);return r.length>0&&r.at(-1)<21};
 const tsum=s=>{const{d,y}=tr(s);return d==null?'Bitirince sonucunu yaz.':`30 soruda ${d} doğru, ${y||0} yanlış, ${Math.max(0,30-d-(y||0))} boş.${d<21?' Bu konu zayıf konu tekrarlarında karşına çıkacak.':''}`};
-const tbox=s=>{const r=tr(s);return`<div class="kt"><b>Konu testi${s.of>1?` ${s.part}/${s.of}`:''}, 30 soru</b><span>${tslot(s)}, kendi soru bankandan. ${s.part===s.of?(s.of>1?'Konunun tamamından çöz.':'Bu konudan çöz.'):'Bugün çalıştığın bölümden çöz.'}</span><div class="pair">${[['d','Doğru'],['y','Yanlış']].map(([q,l])=>`<label for="kt-${s.id}-${q}">${l}<input id="kt-${s.id}-${q}" data-kt="${s.id}|${q}" inputmode="numeric" maxlength="2" value="${r[q]??''}"></label>`).join('')}</div><p id="kr-${s.id}">${tsum(s)}</p></div>`};
+const tbox=s=>{const r=tr(s);return`<div class="kt"><b>Konu testi${s.of>1?` ${s.part}/${s.of}`:''}, 30 soru</b><span>${tslot(s)}, soru bankasından. ${s.part===s.of?(s.of>1?'Konunun tamamından çöz.':'Bu konudan çöz.'):'Bugün çalıştığın bölümden çöz.'}</span><div class="pair">${[['d','Doğru'],['y','Yanlış']].map(([q,l])=>`<label for="kt-${s.id}-${q}">${l}<input id="kt-${s.id}-${q}" data-kt="${s.id}|${q}" inputmode="numeric" maxlength="2" value="${r[q]??''}"></label>`).join('')}</div><p id="kr-${s.id}">${tsum(s)}</p></div>`};
+// Kitaplar. Eğitim bilimlerini iki hoca paylaşır; öteki derslerin birer hocası var. Tekrar oturumlarında kitap yazmaz.
+const HOCA=[['Eğitim Bilimleri','Ayşegül Aldemir'],['Eğitim Bilimleri','Sabri Zahit'],['Sayısal Yetenek','Şenol Aydın'],['Sözel Yetenek','Kadir Gümüş'],['Mevzuat','Erdal Kesekler'],['Tarih','Ramazan Yetgin'],['Türkiye Coğrafyası','Bayram Meral']];
+const ho=t=>{const k=TB[t].k;return k?k+1:/^eb(2|3|8|10|11)$/.test(t)?0:1};
+function kitap(s){
+ if(s.no)return[['Deneme',s.no<11?`Pegem Tüm Dersler 10 Deneme, ${s.no}. deneme`:s.no<21?'Yeni deneme kitabı (Mart sonunda al)':'Çıkmış AGS soruları']];
+ if(s.t==='Ek soru')return[['Soru','Zorlandığın dersin soru bankası']];
+ if(s.k>5)return[];
+ const ts=s.t.includes('yanlış')?TP.filter(t=>t.k===s.k).map(t=>t.id):topics(s),L=[...new Set(ts.map(ho))].sort(),D=[...new Set(L.map(i=>HOCA[i][0]))];
+ const ad=w=>D.map(d=>`${d} ${w}, ${L.filter(i=>HOCA[i][0]===d).map(i=>HOCA[i][1]).join(' ve ')}`).join('; ')+(s.t.startsWith('Mantık seti')?' (mantık soruları)':'');
+ return[...(s.kind==='Konu'||/özet/.test(s.t)?[['Konu',ad('ders notları')]]:[]),...(/özet/.test(s.t)?[]:[['Soru',ad('soru bankası')+(s.kind!=='Konu'&&ts.length<3&&ts.includes('so5')?'; Marka Paragraf Soru Bankası':'')]])];
+}
+const kbox=s=>(L=>L.length?`<dl class="kit">${L.map(([a,b])=>`<dt>${a}</dt><dd>${esc(b)}</dd>`).join('')}</dl>`:'')(kitap(s));
 const mix=L=>L.map(x=>[Math.random(),x]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);
 // Bilinmeyenler önce, konular arasında eşit dağılsın
 const pick=(ts,y,n)=>mix(ts.flatMap(t=>mix(TB[t][y].map((_,i)=>[t,y,i])).sort((a,b)=>(kv(...a)===1)-(kv(...b)===1)).map((x,r)=>({x,r:r+(kv(...x)===1?99:0)})))).sort((a,b)=>a.r-b.r).slice(0,n).map(o=>o.x);
@@ -1365,6 +1378,7 @@ function card({s,x,e}){
  return`<article class="ses ${x.done?'done':''}" ${st(s.k)}><div class="top">${chip(s.k)}<span class="time">${slot(s)}</span>${tick(s)}</div>
  <h3>${esc(s.t)}</h3>
  ${kind(s)?`<p>${kind(s)}</p>`:''}${mv?`<p>${dm(s.p)} gününden taşındı</p>`:''}${w?`<p class="now">${w}</p>`:''}
+ ${kbox(s)}
  <label for="n-${s.id}">Not<textarea id="n-${s.id}" data-n="${s.id}" rows="2" placeholder="Kaynak, sayfa, takıldığın yer">${esc(x.note)}</textarea></label>
  <div class="acts">${s.h&&!x.done?`<button class="sub" id="go-${s.id}" data-a="start" data-v="${s.id}">Süreyi başlat</button><select id="du-${s.id}" data-du aria-label="Süre">${[0,50,25].map(m=>`<option value="${m}" ${m===dur?'selected':''}>${m?m+' dk':s.h+' saat'}</option>`).join('')}</select>`:''}
  ${s.no?`<button class="btn" id="ex-${s.id}" data-a="exam" data-v="${s.no}">Sonucu gir</button>`:''}</div>
@@ -1709,7 +1723,7 @@ setInterval(()=>T&&drawT(),500);
 function ics(ek){
  const t=today(),q=s=>s.replace(/([,;\\])/g,'\\$1'),z=d=>d.replace(/-/g,''),hh=(d,h)=>h>=24?z(add(d,1))+'T000000':z(d)+'T'+String(h).padStart(2,'0')+'0000',now=new Date().toISOString().replace(/[-:]|\.\d+/g,'');
  const L=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//AGS ajanda//TR','CALSCALE:GREGORIAN'];
- for(const{s,x,e}of A)if(!x.done&&e>=t&&(ek!==true||s.ek))L.push('BEGIN:VEVENT','UID:'+s.id.replace('/','-')+'@ags-ajanda','DTSTAMP:'+now,'DTSTART:'+hh(e,s.a),'DTEND:'+hh(e,s.a+(s.h||2)),'SUMMARY:'+q(s.no||s.k>6?s.t:SUB[s.k][0]+': '+nm(s)),...(s.test?['DESCRIPTION:'+q(tslot(s)+' konu testi, 30 soru')]:[]),'BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:Oturum 10 dakika sonra','TRIGGER:-PT10M','END:VALARM','END:VEVENT');
+ for(const{s,x,e}of A)if(!x.done&&e>=t&&(ek!==true||s.ek))L.push('BEGIN:VEVENT','UID:'+s.id.replace('/','-')+'@ags-ajanda','DTSTAMP:'+now,'DTSTART:'+hh(e,s.a),'DTEND:'+hh(e,s.a+(s.h||2)),'SUMMARY:'+q(s.no||s.k>6?s.t:SUB[s.k][0]+': '+nm(s)),...(n=>n.length?['DESCRIPTION:'+q(n.join('. '))]:[])([...(s.test?[tslot(s)+' konu testi, 30 soru']:[]),...kitap(s).map(x=>x.join(': '))]),'BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:Oturum 10 dakika sonra','TRIGGER:-PT10M','END:VALARM','END:VEVENT');
  if(ek===true)L.push('END:VCALENDAR');else L.push('BEGIN:VEVENT','UID:sinav@ags-ajanda','DTSTAMP:'+now,'DTSTART;VALUE=DATE:20270508','SUMMARY:AGS sınav günü','END:VEVENT','END:VCALENDAR');
  // RFC 5545: satırlar 75 baytı geçmesin
  const enc=new TextEncoder();
