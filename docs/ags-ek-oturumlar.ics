@@ -103,7 +103,7 @@ UID:2027-01-27-4@ags-ajanda
 DTSTAMP:20261223T090001Z
 DTSTART:20270127T140000
 DTEND:20270127T160000
-SUMMARY:Coğrafya: Soru: Türkiye'nin konumu
+SUMMARY:Coğrafya: Soru: Türkiye'nin konumu ve yer şekilleri
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -248,7 +248,7 @@ UID:2027-02-02-4@ags-ajanda
 DTSTAMP:20261223T090001Z
 DTSTART:20270202T140000
 DTEND:20270202T160000
-SUMMARY:Coğrafya: Soru: Yer şekilleri ve iklim
+SUMMARY:Coğrafya: Soru: İklim\, su kaynakları ve topraklar
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra

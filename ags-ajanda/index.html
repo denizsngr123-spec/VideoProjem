@@ -317,14 +317,14 @@ const PLAN=[
 ["2027-02-22",[0,"Eğitim Bilimleri karışık soru + tekrar"],[1,"Sayısal karışık soru"]],
 ["2027-02-23",[0,"Eğitim Bilimleri karışık soru + tekrar"],[2,"Paragraf + sözel mantık seti"]],
 ["2027-02-24",[0,"Eğitim Bilimleri karışık soru + tekrar"],[3,"Mevzuat tekrar + soru"]],
-["2027-02-25",[0,"Eğitim Bilimleri karışık soru + tekrar"],[5,"Konu: Maden, enerji, sanayi, ulaşım, turizm"]],
+["2027-02-25",[0,"Eğitim Bilimleri karışık soru + tekrar"],[5,"Konu: Maden, enerji, sanayi, ulaşım, turizm (1/2)"]],
 ["2027-02-26",[0,"Eğitim Bilimleri karışık soru + tekrar"],[1,"Sayısal karışık soru"]],
 ["2027-02-27",[2,"Paragraf + sözel mantık seti"],[4,"Tarih tekrar + soru · son saat: sözel/sayısal mantık seti"]],
 ["2027-02-28",[7,"Haftalık tekrar: bu haftanın konuları"],[6,"Deneme 5 (süre tutarak) + ilk analiz"]],
 ["2027-03-01",[0,"Soru: Eğitimin Temelleri (40 soru + analiz)"],[1,"Soru: Problemler"]],
 ["2027-03-02",[0,"Soru: Gelişim Psikolojisi (40 soru + analiz)"],[2,"Soru: Paragrafta anlam"]],
 ["2027-03-03",[0,"Soru: Öğrenme Psikolojisi (40 soru + analiz)"],[3,"Mevzuat soru + madde tekrarı"]],
-["2027-03-04",[0,"Soru: Öğretim Yöntem ve Teknikleri (40 soru + analiz)"],[4,"Tarih soru + tekrar: Osmanlı, Millî Mücadele"]],
+["2027-03-04",[0,"Soru: Öğretim Yöntem ve Teknikleri (40 soru + analiz)"],[5,"Konu: Maden, enerji, sanayi, ulaşım, turizm (2/2)"]],
 ["2027-03-05",[0,"Soru: Sınıf Yönetimi (40 soru + analiz)"],[1,"Sözel + sayısal mantık setleri (2+2)"]],
 ["2027-03-06",[7,"Haftanın en zayıf konusunu yeniden çalış"],[5,"Coğrafya soru + tekrar: iklim, nüfus, ekonomi · son saat: sözel/sayısal mantık seti"]],
 ["2027-03-07",[7,"Haftalık tekrar: bu haftanın konuları"],[6,"Deneme 6 (süre tutarak) + ilk analiz"]],
@@ -345,7 +345,7 @@ const PLAN=[
 ["2027-03-22",[0,"Soru: Sınıf Yönetimi (40 soru + analiz)"],[1,"Soru: Grafik ve tablo"]],
 ["2027-03-23",[0,"Soru: Program Okuryazarlığı (40 soru + analiz)"],[2,"Soru: Sözcük, deyim, söz sanatları"]],
 ["2027-03-24",[0,"Soru: Ölçme ve Değerlendirme (40 soru + analiz)"],[3,"Mevzuat soru + madde tekrarı"]],
-["2027-03-25",[0,"Soru: Rehberlik (40 soru + analiz)"],[4,"Tarih soru + tekrar: Atatürk ilkeleri, çağdaş tarih"]],
+["2027-03-25",[0,"Soru: Rehberlik (40 soru + analiz)"],[4,"Tarih soru + tekrar: İslamiyet öncesi, Türk-İslam devletleri"]],
 ["2027-03-26",[0,"Soru: Öğretim Teknolojileri (40 soru + analiz)"],[1,"Sözel + sayısal mantık setleri (2+2)"]],
 ["2027-03-27",[7,"Haftanın en zayıf konusunu yeniden çalış"],[5,"Coğrafya soru + tekrar: konum, yer şekilleri, su · son saat: sözel/sayısal mantık seti"]],
 ["2027-03-28",[7,"Haftalık tekrar: bu haftanın konuları"],[6,"Deneme 9 (süre tutarak) + ilk analiz"]],
@@ -412,11 +412,11 @@ const gt=id=>GUN.find(g=>g[4]&&id?.startsWith(g[4]+'-2'));
 const EK={
 "2027-01-25":[[0,"Soru: Eğitimin Temelleri (40 soru + analiz)"],[1,"Soru: Sayılar ve basamaklar"],[4,"Soru: İslamiyet öncesi ve Türk-İslam devletleri"]],
 "2027-01-26":[[0,"Soru: Gelişim Psikolojisi (40 soru + analiz)"],[2,"Soru: Sözcükte anlam"],[3,"Soru: Anayasa: genel yapı ve ilkeler"]],
-"2027-01-27":[[0,"Soru: Öğrenme Psikolojisi (40 soru + analiz)"],[1,"Soru: Bölünebilme, EBOB-EKOK"],[5,"Soru: Türkiye'nin konumu"]],
+"2027-01-27":[[0,"Soru: Öğrenme Psikolojisi (40 soru + analiz)"],[1,"Soru: Bölünebilme, EBOB-EKOK"],[5,"Soru: Türkiye'nin konumu ve yer şekilleri"]],
 "2027-01-28":[[0,"Soru: Öğretim Yöntem ve Teknikleri (40 soru + analiz)"],[2,"Soru: Deyim, atasözü, söz sanatları"],[3,"Soru: Temel haklar ve insan hakları"]],
 "2027-01-29":[[0,"Soru: Sınıf Yönetimi (40 soru + analiz)"],[1,"Soru: Kesirler, üslü ve köklü sayılar"],[7,"Haftanın en zayıf konusunu yeniden çalış"]],
 "2027-02-01":[[0,"Soru: Program Okuryazarlığı (40 soru + analiz)"],[2,"Soru: Cümlede anlam"],[4,"Soru: Osmanlı tarihi"]],
-"2027-02-02":[[0,"Soru: Gelişim ve Öğrenme Psikolojisi"],[1,"Soru: Oran-orantı ve denklemler"],[5,"Soru: Yer şekilleri ve iklim"]],
+"2027-02-02":[[0,"Soru: Gelişim ve Öğrenme Psikolojisi"],[1,"Soru: Oran-orantı ve denklemler"],[5,"Soru: İklim, su kaynakları ve topraklar"]],
 "2027-02-03":[[0,"Soru: Ölçme ve Değerlendirme (40 soru + analiz)"],[2,"Soru: Anlatımın oluşması"],[3,"Soru: 1739 ve 222 sayılı kanunlar"]],
 "2027-02-04":[[0,"Soru: Öğretim Yöntemleri ve Sınıf Yönetimi"],[1,"Soru: Sayılar, bölünebilme, kesirler"],[4,"Soru: Millî Mücadele"]],
 "2027-02-05":[[0,"Soru: Program Okuryazarlığı ve Ölçme"],[2,"Soru: Cümlede anlam + anlatım bozukluğu"],[7,"Haftanın en zayıf konusunu yeniden çalış"]]
@@ -1302,7 +1302,7 @@ for(const l of BANKA.trim().split('\n')){
  else t.D.push({q:p[0],ok:l[0]==='D',e:p[1]||''});
 }
 const TB=Object.fromEntries(TP.map(t=>[t.id,t])),TN=Object.fromEntries(TP.map(t=>[t.n,t.id]));
-const SET=[[/^Maarif Modeli/,'eb11'],[/^İslamiyet öncesi ve/,'ta1 ta2'],[/^Temel haklar ve/,'me2 me3'],[/^Gelişim ve Öğr/,'eb2 eb3'],[/^Yer şekilleri ve/,'co2 co3'],[/^1739 ve 222/,'me4 me5'],[/^Öğretim Yöntemleri ve/,'eb4 eb5'],[/^Program Okuryazarlığı ve/,'eb6 eb7'],[/^Cümlede anlam \+/,'so3 so4'],[/^Sözcük, deyim/,'so1 so2'],[/^Grafik ve tablo/,'sa6'],[/^Sayılar, böl/,'sa1 sa2 sa3'],[/mantık setleri/,'sa7 so6'],[/^Paragraf \+/,'so5 so6'],[/: Osmanlı, /,'ta3 ta4'],[/: Atatürk ilkeleri, /,'ta5 ta6'],[/: iklim, /,'co3 co5 co6 co7'],[/: konum, /,'co1 co2 co4'],[/^Tarih ve coğrafya/,TP.filter(t=>t.k===4||t.k===5).map(t=>t.id).join(' ')]];
+const SET=[[/^Maarif Modeli/,'eb11'],[/^İslamiyet öncesi ve/,'ta1 ta2'],[/^Temel haklar ve/,'me2 me3'],[/^Gelişim ve Öğr/,'eb2 eb3'],[/^Türkiye'nin konumu ve/,'co1 co2'],[/^İklim, su/,'co3 co4'],[/: İslamiyet öncesi, /,'ta1 ta2'],[/^1739 ve 222/,'me4 me5'],[/^Öğretim Yöntemleri ve/,'eb4 eb5'],[/^Program Okuryazarlığı ve/,'eb6 eb7'],[/^Cümlede anlam \+/,'so3 so4'],[/^Sözcük, deyim/,'so1 so2'],[/^Grafik ve tablo/,'sa6'],[/^Sayılar, böl/,'sa1 sa2 sa3'],[/mantık setleri/,'sa7 so6'],[/^Paragraf \+/,'so5 so6'],[/: Osmanlı, /,'ta3 ta4'],[/: Atatürk ilkeleri, /,'ta5 ta6'],[/: iklim, /,'co3 co5 co6 co7'],[/: konum, /,'co1 co2 co4'],[/^Tarih ve coğrafya/,TP.filter(t=>t.k===4||t.k===5).map(t=>t.id).join(' ')]];
 const kv=(t,y,i)=>doc('q-'+t)[y]?.[i];
 const TY=['K','D','S'],knows=(t,ys=TY)=>ys.reduce((n,y)=>n+TB[t][y].filter((_,i)=>kv(t,y,i)===1).length,0);
 const weak=()=>TP.flatMap(t=>['D','S'].flatMap(y=>t[y].map((_,i)=>[t.id,y,i]))).filter(([t,y,i])=>kv(t,y,i)===0);
