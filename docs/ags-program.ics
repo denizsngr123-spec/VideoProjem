@@ -176,7 +176,7 @@ UID:2026-12-30-1@ags-ajanda
 DTSTAMP:20261223T090000Z
 DTSTART:20261230T220000
 DTEND:20261231T000000
-SUMMARY:Mevzuat: Temel hak ve ödevler\, eğitim hakkı (1/2)
+SUMMARY:Mevzuat: Temel hak ve ödevler\, eğitim hakkı
 DESCRIPTION:23.15–24.00 konu testi\, 30 soru
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -357,7 +357,7 @@ UID:2027-01-06-1@ags-ajanda
 DTSTAMP:20261223T090000Z
 DTSTART:20270106T220000
 DTEND:20270107T000000
-SUMMARY:Mevzuat: Temel hak ve ödevler\, eğitim hakkı (2/2)
+SUMMARY:Mevzuat: İnsan hakları hukuku
 DESCRIPTION:23.15–24.00 konu testi\, 30 soru
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -435,7 +435,7 @@ UID:2027-01-09-1@ags-ajanda
 DTSTAMP:20261223T090000Z
 DTSTART:20270110T150000
 DTEND:20270110T180000
-SUMMARY:Mevzuat: İnsan hakları hukuku
+SUMMARY:Mevzuat: 1739 Millî Eğitim Temel Kanunu (1/2)
 DESCRIPTION:16.15–17.00 konu testi\, 30 soru. Son saat: sözel/sayısal 
  mantık seti
 BEGIN:VALARM
@@ -526,7 +526,7 @@ UID:2027-01-13-0@ags-ajanda
 DTSTAMP:20261223T090000Z
 DTSTART:20270113T160000
 DTEND:20270113T180000
-SUMMARY:Eğitim Bilimleri: Öğretim Yöntem ve Teknikleri (1/4)
+SUMMARY:Eğitim Bilimleri: Öğretim Yöntem ve Teknikleri (1/5)
 DESCRIPTION:17.15–18.00 konu testi\, 30 soru
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -539,7 +539,7 @@ UID:2027-01-13-1@ags-ajanda
 DTSTAMP:20261223T090000Z
 DTSTART:20270113T220000
 DTEND:20270114T000000
-SUMMARY:Mevzuat: 1739 Millî Eğitim Temel Kanunu (1/2)
+SUMMARY:Mevzuat: 1739 Millî Eğitim Temel Kanunu (2/2)
 DESCRIPTION:23.15–24.00 konu testi\, 30 soru
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -552,7 +552,7 @@ UID:2027-01-14-0@ags-ajanda
 DTSTAMP:20261223T090000Z
 DTSTART:20270114T160000
 DTEND:20270114T180000
-SUMMARY:Eğitim Bilimleri: Öğretim Yöntem ve Teknikleri (2/4)
+SUMMARY:Eğitim Bilimleri: Öğretim Yöntem ve Teknikleri (2/5)
 DESCRIPTION:17.15–18.00 konu testi\, 30 soru
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -578,7 +578,7 @@ UID:2027-01-15-0@ags-ajanda
 DTSTAMP:20261223T090000Z
 DTSTART:20270115T160000
 DTEND:20270115T180000
-SUMMARY:Eğitim Bilimleri: Öğretim Yöntem ve Teknikleri (3/4)
+SUMMARY:Eğitim Bilimleri: Öğretim Yöntem ve Teknikleri (3/5)
 DESCRIPTION:17.15–18.00 konu testi\, 30 soru
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -655,7 +655,7 @@ UID:2027-01-18-0@ags-ajanda
 DTSTAMP:20261223T090000Z
 DTSTART:20270118T160000
 DTEND:20270118T180000
-SUMMARY:Eğitim Bilimleri: Öğretim Yöntem ve Teknikleri (4/4)
+SUMMARY:Eğitim Bilimleri: Öğretim Yöntem ve Teknikleri (4/5)
 DESCRIPTION:17.15–18.00 konu testi\, 30 soru
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -681,7 +681,7 @@ UID:2027-01-19-0@ags-ajanda
 DTSTAMP:20261223T090000Z
 DTSTART:20270119T160000
 DTEND:20270119T180000
-SUMMARY:Eğitim Bilimleri: Sınıf Yönetimi (1/3)
+SUMMARY:Eğitim Bilimleri: Öğretim Yöntem ve Teknikleri (5/5)
 DESCRIPTION:17.15–18.00 konu testi\, 30 soru
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -707,7 +707,7 @@ UID:2027-01-20-0@ags-ajanda
 DTSTAMP:20261223T090000Z
 DTSTART:20270120T160000
 DTEND:20270120T180000
-SUMMARY:Eğitim Bilimleri: Sınıf Yönetimi (2/3)
+SUMMARY:Eğitim Bilimleri: Sınıf Yönetimi (1/2)
 DESCRIPTION:17.15–18.00 konu testi\, 30 soru
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -720,7 +720,7 @@ UID:2027-01-20-1@ags-ajanda
 DTSTAMP:20261223T090000Z
 DTSTART:20270120T220000
 DTEND:20270121T000000
-SUMMARY:Mevzuat: 1739 Millî Eğitim Temel Kanunu (2/2)
+SUMMARY:Mevzuat: 222 İlköğretim ve Eğitim Kanunu (1/2)
 DESCRIPTION:23.15–24.00 konu testi\, 30 soru
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -733,7 +733,7 @@ UID:2027-01-21-0@ags-ajanda
 DTSTAMP:20261223T090000Z
 DTSTART:20270121T160000
 DTEND:20270121T180000
-SUMMARY:Eğitim Bilimleri: Sınıf Yönetimi (3/3)
+SUMMARY:Eğitim Bilimleri: Sınıf Yönetimi (2/2)
 DESCRIPTION:17.15–18.00 konu testi\, 30 soru
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -798,7 +798,7 @@ UID:2027-01-23-1@ags-ajanda
 DTSTAMP:20261223T090000Z
 DTSTART:20270124T150000
 DTEND:20270124T180000
-SUMMARY:Mevzuat: 222 İlköğretim ve Eğitim Kanunu
+SUMMARY:Mevzuat: 222 İlköğretim ve Eğitim Kanunu (2/2)
 DESCRIPTION:16.15–17.00 konu testi\, 30 soru. Son saat: sözel/sayısal 
  mantık seti
 BEGIN:VALARM
@@ -1358,7 +1358,7 @@ UID:2027-02-03-0@ags-ajanda
 DTSTAMP:20261223T090000Z
 DTSTART:20270203T160000
 DTEND:20270203T180000
-SUMMARY:Eğitim Bilimleri: Rehberlik (1/4)
+SUMMARY:Eğitim Bilimleri: Rehberlik (1/3)
 DESCRIPTION:17.15–18.00 konu testi\, 30 soru
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1421,7 +1421,7 @@ UID:2027-02-04-0@ags-ajanda
 DTSTAMP:20261223T090000Z
 DTSTART:20270204T160000
 DTEND:20270204T180000
-SUMMARY:Eğitim Bilimleri: Rehberlik (2/4)
+SUMMARY:Eğitim Bilimleri: Rehberlik (2/3)
 DESCRIPTION:17.15–18.00 konu testi\, 30 soru
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1483,7 +1483,7 @@ UID:2027-02-05-0@ags-ajanda
 DTSTAMP:20261223T090000Z
 DTSTART:20270205T160000
 DTEND:20270205T180000
-SUMMARY:Eğitim Bilimleri: Rehberlik (3/4)
+SUMMARY:Eğitim Bilimleri: Rehberlik (3/3)
 DESCRIPTION:17.15–18.00 konu testi\, 30 soru
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1559,8 +1559,7 @@ UID:2027-02-08-0@ags-ajanda
 DTSTAMP:20261223T090000Z
 DTSTART:20270208T160000
 DTEND:20270208T180000
-SUMMARY:Eğitim Bilimleri: Rehberlik (4/4)
-DESCRIPTION:17.15–18.00 konu testi\, 30 soru
+SUMMARY:Eğitim Bilimleri: Rehberlik (40 soru + analiz)
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -1585,7 +1584,7 @@ UID:2027-02-09-0@ags-ajanda
 DTSTAMP:20261223T090000Z
 DTSTART:20270209T160000
 DTEND:20270209T180000
-SUMMARY:Eğitim Bilimleri: Rehberlik (40 soru + analiz)
+SUMMARY:Eğitim Bilimleri: Öğretim Teknolojileri (40 soru + analiz)
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -1609,7 +1608,8 @@ UID:2027-02-10-0@ags-ajanda
 DTSTAMP:20261223T090000Z
 DTSTART:20270210T160000
 DTEND:20270210T180000
-SUMMARY:Eğitim Bilimleri: Öğretim Teknolojileri (40 soru + analiz)
+SUMMARY:Eğitim Bilimleri: Türk Millî Eğitim Sistemi (1/4)
+DESCRIPTION:17.15–18.00 konu testi\, 30 soru
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -1633,7 +1633,7 @@ UID:2027-02-11-0@ags-ajanda
 DTSTAMP:20261223T090000Z
 DTSTART:20270211T160000
 DTEND:20270211T180000
-SUMMARY:Eğitim Bilimleri: Türk Millî Eğitim Sistemi (1/3)
+SUMMARY:Eğitim Bilimleri: Türk Millî Eğitim Sistemi (2/4)
 DESCRIPTION:17.15–18.00 konu testi\, 30 soru
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1659,7 +1659,7 @@ UID:2027-02-12-0@ags-ajanda
 DTSTAMP:20261223T090000Z
 DTSTART:20270212T160000
 DTEND:20270212T180000
-SUMMARY:Eğitim Bilimleri: Türk Millî Eğitim Sistemi (2/3)
+SUMMARY:Eğitim Bilimleri: Türk Millî Eğitim Sistemi (3/4)
 DESCRIPTION:17.15–18.00 konu testi\, 30 soru
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1736,7 +1736,7 @@ UID:2027-02-15-0@ags-ajanda
 DTSTAMP:20261223T090000Z
 DTSTART:20270215T160000
 DTEND:20270215T180000
-SUMMARY:Eğitim Bilimleri: Türk Millî Eğitim Sistemi (3/3)
+SUMMARY:Eğitim Bilimleri: Türk Millî Eğitim Sistemi (4/4)
 DESCRIPTION:17.15–18.00 konu testi\, 30 soru
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1801,7 +1801,7 @@ UID:2027-02-17-1@ags-ajanda
 DTSTAMP:20261223T090000Z
 DTSTART:20270217T220000
 DTEND:20270218T000000
-SUMMARY:Mevzuat: Mevzuat tekrar + soru
+SUMMARY:Sayısal: Problemler
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -1839,7 +1839,7 @@ UID:2027-02-19-0@ags-ajanda
 DTSTAMP:20261223T090000Z
 DTSTART:20270219T160000
 DTEND:20270219T180000
-SUMMARY:Eğitim Bilimleri: Eğitim Bilimleri karışık soru + tekrar
+SUMMARY:Eğitim Bilimleri: Türk Millî Eğitim Sistemi (40 soru + analiz)
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -1877,7 +1877,7 @@ UID:2027-02-20-1@ags-ajanda
 DTSTAMP:20261223T090000Z
 DTSTART:20270221T150000
 DTEND:20270221T180000
-SUMMARY:Mevzuat: Mevzuat tekrar + soru
+SUMMARY:Sayısal: Problemler
 DESCRIPTION:Son saat: sözel/sayısal mantık seti
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1915,7 +1915,7 @@ UID:2027-02-22-0@ags-ajanda
 DTSTAMP:20261223T090000Z
 DTSTART:20270222T160000
 DTEND:20270222T180000
-SUMMARY:Eğitim Bilimleri: Eğitim Bilimleri karışık soru + tekrar
+SUMMARY:Eğitim Bilimleri: Maarif Modeli (40 soru + analiz)
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -2145,7 +2145,8 @@ UID:2027-03-03-1@ags-ajanda
 DTSTAMP:20261223T090000Z
 DTSTART:20270303T220000
 DTEND:20270304T000000
-SUMMARY:Mevzuat: Mevzuat soru + madde tekrarı
+SUMMARY:Mevzuat: Mevzuat soru + madde tekrarı: Anayasa\, temel haklar\, i
+ nsan hakları
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -2316,7 +2317,7 @@ UID:2027-03-10-1@ags-ajanda
 DTSTAMP:20261223T090000Z
 DTSTART:20270310T220000
 DTEND:20270311T000000
-SUMMARY:Mevzuat: Mevzuat soru + madde tekrarı
+SUMMARY:Mevzuat: Mevzuat soru + madde tekrarı: 1739\, 222\, 7528
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -2485,7 +2486,8 @@ UID:2027-03-17-1@ags-ajanda
 DTSTAMP:20261223T090000Z
 DTSTART:20270317T220000
 DTEND:20270318T000000
-SUMMARY:Mevzuat: Mevzuat soru + madde tekrarı
+SUMMARY:Mevzuat: Mevzuat soru + madde tekrarı: Anayasa\, temel haklar\, i
+ nsan hakları
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -2655,7 +2657,7 @@ UID:2027-03-24-1@ags-ajanda
 DTSTAMP:20261223T090000Z
 DTSTART:20270324T220000
 DTEND:20270325T000000
-SUMMARY:Mevzuat: Mevzuat soru + madde tekrarı
+SUMMARY:Mevzuat: Mevzuat soru + madde tekrarı: 1739\, 222\, 7528
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -2825,7 +2827,8 @@ UID:2027-03-31-1@ags-ajanda
 DTSTAMP:20261223T090000Z
 DTSTART:20270331T220000
 DTEND:20270401T000000
-SUMMARY:Mevzuat: Mevzuat soru + madde tekrarı
+SUMMARY:Mevzuat: Mevzuat soru + madde tekrarı: Anayasa\, temel haklar\, i
+ nsan hakları
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -2959,7 +2962,7 @@ UID:2027-04-06-0@ags-ajanda
 DTSTAMP:20261223T090000Z
 DTSTART:20270406T160000
 DTEND:20270406T180000
-SUMMARY:Eğitim Bilimleri: Sınıf Yönetimi (40 soru + analiz)
+SUMMARY:Eğitim Bilimleri: Türk Millî Eğitim Sistemi (40 soru + analiz)
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -2995,7 +2998,7 @@ UID:2027-04-07-1@ags-ajanda
 DTSTAMP:20261223T090000Z
 DTSTART:20270407T220000
 DTEND:20270408T000000
-SUMMARY:Mevzuat: Mevzuat soru + madde tekrarı
+SUMMARY:Mevzuat: Mevzuat soru + madde tekrarı: 1739\, 222\, 7528
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
