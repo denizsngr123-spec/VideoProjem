@@ -152,6 +152,7 @@ details summary{cursor:pointer;min-height:44px;display:flex;align-items:center;f
 .mini span.t{display:block;font-size:13px;font-weight:700;color:var(--soft)}
 @media(min-width:560px) and (max-width:1023px){.day .in{grid-template-columns:repeat(2,minmax(0,1fr))}.mini:nth-child(2){border-top:0}.mini:nth-child(even){border-left:1px dashed var(--line)}}
 @media(min-width:1024px){.week{grid-template-columns:repeat(7,minmax(0,1fr));gap:9px}.day .in{grid-auto-rows:1fr}.mini{padding:10px 9px}.mini .chip{white-space:normal;line-height:1.25;border-radius:10px}}
+.oz .fig{grid-template-columns:repeat(2,minmax(0,1fr));margin-bottom:14px}.oz .fig b{font-size:36px}.oz .box>p{margin:0 0 8px}.oz .box>p b{color:var(--ink)}
 .foot{display:grid;gap:20px;margin-top:26px;grid-template-columns:minmax(0,1fr)}
 @media(min-width:900px){.foot{grid-template-columns:1fr 1.25fr 1fr}}
 .foot textarea{min-height:112px}
@@ -1405,6 +1406,23 @@ function card({s,x,e}){
  ${x.done?'':`<details><summary>Başka güne taşı</summary><div class="mv"><input type="date" id="mv-${s.id}" aria-label="Yeni gün" min="${START}" max="${LAST}" value="${e}"><button class="btn" id="mb-${s.id}" data-a="move" data-v="${s.id}">Taşı</button>${mv?`<button class="btn" id="mr-${s.id}" data-a="back" data-v="${s.id}">Eski gününe al</button>`:''}</div></details>`}
  </article>`;
 }
+// Haftalık özet: taşınan oturum yeni haftasında sayılır, geride kalan = saati geçmiş ama işaretlenmemiş
+const haftaO=w=>{const a=add('2026-12-21',(w-1)*7);return A.filter(o=>o.s.h&&o.e>=a&&o.e<=add(a,6))},sa=L=>L.reduce((n,o)=>n+o.s.h,0);
+function ozet(w,p){
+ const t=today(),a=add('2026-12-21',(w-1)*7);if((a<START?START:a)>t)return'';
+ const n=new Date(),hh=n.getHours()+n.getMinutes()/60,O=haftaO(w),D=O.filter(o=>o.x.done),bit=o=>o.e<t||o.e===t&&hh>=o.s.a+o.s.h,G=O.filter(o=>!o.x.done&&bit(o));
+ const T=O.filter(o=>o.s.test),R=T.map(o=>[o.s,tr(o.s).d]).filter(x=>x[1]!=null),days=[...Array(7)].map((_,i)=>add(a,i)).filter(d=>d>=START&&d<=LAST),P=days.map(prg),av=L=>L.length?L.reduce((x,y)=>x+y,0)/L.length:null;
+ const pg=days.filter(d=>hab(d,4)).length,pd1=av(P.map(x=>x.d).filter(x=>x!=null)),pm=av(P.map(x=>x.m).filter(x=>x!=null)),ge=SUB.map(([n],k)=>[n,sa(G.filter(o=>o.s.k===k))]).filter(x=>x[1]).sort((x,y)=>y[1]-x[1]);
+ const C=[];
+ if(!O.some(bit))C.push('Bu haftanın ilk oturumu henüz bitmedi.');
+ else C.push(ge.length?`<b>Geride kalan:</b> ${ge.map(([n,h])=>`${n} ${h} saat`).join(', ')}. ${t<=LAST?'Telafi listesi Bugün sayfasının altında.':''}`:'<b>Geride kalan dersin yok.</b>');
+ if(w>2&&O.every(bit)){const f=sa(D)-sa(haftaO(w-1).filter(o=>o.x.done));C.push(f?`Önceki haftadan ${Math.abs(f)} saat ${f>0?'fazla':'az'} çalıştın.`:'Önceki haftayla aynı süre çalıştın.')}
+ if(pd1!=null||pm!=null)C.push(`<b>Paragraf ortalaman:</b> ${[pd1!=null?num(pd1)+' / 20 doğru':'',pm!=null?num(pm)+' dakika':''].filter(Boolean).join(', ')}.`);
+ for(const o of O.filter(o=>o.s.no)){const x=doc('e-'+o.s.no).p;if(x!=null)C.push(`<b>Deneme ${o.s.no}:</b> ${num(x)} puan.`)}
+ const Z=R.filter(x=>x[1]<21).sort((x,y)=>x[1]-y[1]);
+ return`<h2 class="sec">Haftanın özeti</h2><div class="two oz"><div class="box"><div class="fig"><div><b>${sa(D)}</b><span>/ ${sa(O)} saat</span></div><div><b>${R.length}</b><span>/ ${T.length} konu testi</span></div><div><b>${pg}</b><span>/ ${days.length} gün paragraf</span></div><div><b>${R.length?num(av(R.map(x=>x[1]))):'–'}</b><span>/ 30 test ortalaması</span></div></div>${C.map(c=>`<p>${c}</p>`).join('')}${Z.length?`<div class="kt"><b>Bu hafta 21’in altında kalanlar</b>${Z.map(([q,d])=>`<button class="zk" id="${p}z-${q.id}" data-a="konu" data-v="${q.test}"><span>${esc(q.t)}${q.of>1?`, ${q.part}/${q.of}`:''}</span><small>${d} / 30</small></button>`).join('')}</div>`:''}</div>
+ <div class="box"><h3>Derslere göre saat</h3>${SUB.map(([n],k)=>{const x=O.filter(o=>o.s.k===k),b=sa(x),c=sa(x.filter(o=>o.x.done));return b?`<div class="pb" ${st(k)}><span>${n}</span><em>${c} / ${b}</em><div><i style="width:${c/b*100}%"></i></div></div>`:''}).join('')}</div></div>`;
+}
 const habits=d=>`<div class="hab">${HAB.map((h,i)=>`<button id="h-${d}-${i}" data-a="hab" data-v="${d}|${i}" aria-pressed="${hab(d,i)}"><span class="o"></span>${h}</button>`).join('')}</div>`;
 
 // Paragraf kaydı d-<gün>.pr içindedir: d doğru (0–20), m dakika
@@ -1453,6 +1471,7 @@ const VIEW={
   <p>${lead}${d===EXAM?'':`Hafta ${weekOf(d)} / 20, ${phase(d)}${EK[d]?'. Tam gün: 09.00–16.00 ek oturumlar, 13.00–14.00 öğle arası.':''}`}</p></div>
   ${hats(d).length?`<h2 class="sec" style="margin-top:0">Hatırlatma</h2><div style="margin-bottom:28px">${hbox(hats(d))}</div>`:''}
   ${d===EXAM?'<div class="exam">AGS sınav günü!<br>Başarılar</div>':`<div class="two">${os.map(card).join('')||'<p class="mut">Bu günün oturumları başka güne taşındı.</p>'}${rest(d)?`<div class="box" style="align-self:start"><h3>Dinlenme akşamı</h3><p>Saat 14.00'ten sonra ders yok. Bu akşamın oturumu yarına alındı.</p></div>`:''}</div>
+  ${pd(d).getDay()===0?ozet(weekOf(d),'b'):''}
   <h2 class="sec">Her gün</h2>${daily(d)}
   <h2 class="sec">Alışkanlık takibi</h2>${habits(d)}`}
   ${ms.length?`<h2 class="sec">Telafi listesi</h2><p class="mut" style="margin:-6px 0 12px">Günü geçmiş ${ms.length} oturum işaretlenmedi.</p><div class="list">${ms.slice(-30).reverse().map(({s,e})=>`<div class="li" ${st(s.k)}>${tick(s,'m')}<div><b>${esc(nm(s))}</b><small>${SUB[s.k][0]}, ${dm(e)}, ${s.h} saat</small></div>${t<=LAST?`<button class="btn" id="tb-${s.id}" data-a="totoday" data-v="${s.id}">Bugüne al</button>`:''}</div>`).join('')}</div>`:''}`;
@@ -1472,6 +1491,7 @@ const VIEW={
   <p>Hafta ${wk} / 20, ${phase(days[0])}. ${dn} / ${os.length} oturum tamam.</p></div>
   <div class="mos">${MON.map(m=>`<button id="mo-${m[1]}" data-a="wk" data-v="${m[1]===11?1:weekOf(iso(new Date(m[0],m[1],1)))}" aria-pressed="${m===cur}" aria-label="${m[2]}" style="--m2:${m[4]}">${m[3]}</button>`).join('')}</div>
   <div class="week">${days.map(d=>`<section class="day ${d===today()?'today':''}" style="--m2:${d===EXAM?'#946200':mon(d)[4]}"><button id="w-${d}" data-a="goday" data-v="${d}" aria-label="${dm(d)} gününü aç"><b>${pd(d).getDate()}</b>${DAY[pd(d).getDay()]}</button><div class="in">${hats(d).filter(([k,a,b])=>k!=='k'&&(d===a||d===b)&&!hon(k)).map(([k,a,b,n])=>`<div class="mini" style="--c:var(--m)"><span class="t">${a!==b&&d===b?'Son gün':'Hatırlatma'}</span>${n}</div>`).join('')}${d===EXAM?'<p style="padding:20px 12px;font-size:19px;line-height:1.25;font-weight:800">AGS sınav günü!</p>':onDay(d).map(({s,x})=>`<div class="mini ${x.done?'done':''}" ${st(s.k)}><div class="top">${chip(s.k)}${tick(s,'w')}</div><span class="t">${slot(s)}</span>${esc(nm(s))}${s.test?`<span class="t">${tslot(s)} konu testi, 30 soru</span>`:''}</div>`).join('')+(rest(d)?`<div class="mini" style="--c:var(--m)"><span class="t">14.00'ten sonra</span>Dinlenme akşamı</div>`:'')}</div>${d===EXAM?'':`<div class="gun">${gun(d).map(([i,n])=>`<button id="u-${d}-${i}" data-a="hab" data-v="${d}|${i}" aria-pressed="${hab(d,i)}"><span class="o"></span>${n}</button>`).join('')}</div>`}</section>`).join('')}</div>
+  ${ozet(wk,'p')}
   <div class="foot"><div class="box"><h3>Bu haftanın hedefi</h3><textarea id="wg" data-w="goal" aria-label="Bu haftanın hedefi">${esc(W.goal)}</textarea></div>
   <div class="box"><h3>Alışkanlık takibi</h3><div class="hg"><i></i>${DS.map(x=>`<i>${x}</i>`).join('')}${HAB.map((h,i)=>`<span>${h}</span>`+[...Array(7)].map((_,j)=>{const d=add(a,j),off=d<START||d>LAST;return`<button id="g-${d}-${i}" data-a="hab" data-v="${d}|${i}" aria-pressed="${hab(d,i)}" aria-label="${h}, ${DAY[pd(d).getDay()]}" ${off?'disabled':''}><span class="o"></span></button>`}).join('')).join('')}</div></div>
   <div class="box"><h3>Deneme / notlar</h3><textarea id="wt" data-w="note" aria-label="Deneme ve notlar">${esc(W.note)}</textarea></div></div>`;
