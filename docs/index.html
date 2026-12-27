@@ -1295,7 +1295,7 @@ const gun=d=>GUN.filter(g=>g[0]!==6||onDay(d).some(o=>o.s.k===7));
 const rest=d=>REST.includes(d)&&!onDay(d).some(o=>o.s.a>13);
 const hab=(d,i)=>!!doc('d-'+d).h?.[i];
 const missed=()=>{const t=today();return A.filter(o=>o.s.h&&!o.x.done&&o.e<t)};
-const cfg=()=>({a:67,b:85,...doc('y')});
+const cfg=()=>({a:67,b:95,...doc('y')});
 
 /* Konu çalışma: kayıt q-<konu> belgesinde, tür başına { sıra: 1 bildi, 0 bilemedi } */
 const TP=[];
