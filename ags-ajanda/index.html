@@ -1292,6 +1292,14 @@ const gun=d=>GUN.filter(g=>g[0]!==6||onDay(d).some(o=>o.s.k===7));
 const rest=d=>REST.includes(d)&&!onDay(d).some(o=>o.s.a>13);
 const hab=(d,i)=>!!doc('d-'+d).h?.[i];
 const missed=()=>{const t=today();return A.filter(o=>o.s.h&&!o.x.done&&o.e<t)};
+// Başvuru hatırlatmaları: [anahtar, ilk gün, son gün, başlık, açıklama]. İşaretler y.r içindedir; başvuru işaretlenince geç başvuru kapanır.
+const HAT=[['h','2027-03-15','2027-03-18','AGS başvurusuna hazırlan','Diploma ve formasyon belgen elinin altında olsun. e-Devlet’te mezuniyetinin göründüğüne bak.'],
+ ['k','2027-03-19','2027-03-29','2027 AGS kılavuzunu kontrol et','Alanının puan türü ve başvuru şartları değişmiş mi? Kılavuz: osym.gov.tr'],
+ ['b','2027-03-19','2027-03-29','AGS başvurunu yap','Başvuru yeri: ais.osym.gov.tr. Son güne bırakma.'],
+ ['g','2027-04-06','2027-04-06','Geç başvuru günü','Başvurunu yapmadıysan bugün son şansın: ais.osym.gov.tr']];
+const hon=k=>!!doc('y').r?.[k],hats=d=>HAT.filter(([k,a,b])=>d>=a&&d<=b&&!(k==='g'&&hon('b')));
+const aralik=(a,b)=>a===b?dm(a):a.slice(0,7)===b.slice(0,7)?pd(a).getDate()+'–'+dm(b):dm(a)+' – '+dm(b);
+const hbox=(L,p='')=>`<div class="list hat" style="--c:var(--m)">${L.map(([k,a,b,n,m])=>`<div class="li"><button class="tick" id="r${p}-${k}" data-a="hat" data-v="${k}" aria-pressed="${hon(k)}" aria-label="${n}: tamamlandı">${CK}</button><div><b>${n}</b><small>${aralik(a,b)}. ${m}</small></div></div>`).join('')}</div>`;
 const cfg=()=>({a:67,b:95,...doc('y')});
 
 /* Konu çalışma: kayıt q-<konu> belgesinde, tür başına { sıra: 1 bildi, 0 bilemedi } */
@@ -1429,6 +1437,7 @@ const VIEW={
   <button class="ic" id="dp" data-a="day" data-v="-1" aria-label="Önceki gün" ${d<=START?'disabled':''}>‹</button><button class="ic" id="dn" data-a="day" data-v="1" aria-label="Sonraki gün" ${d>=EXAM?'disabled':''}>›</button>
   ${d!==clamp(t)?`<button class="btn" id="d0" data-a="goday" data-v="${clamp(t)}">${n>0?'İlk gün':'Bugün'}</button>`:''}
   <p>${lead}${d===EXAM?'':`Hafta ${weekOf(d)} / 20, ${phase(d)}${EK[d]?'. Tam gün: 09.00–16.00 ek oturumlar, 13.00–14.00 öğle arası.':''}`}</p></div>
+  ${hats(d).length?`<h2 class="sec" style="margin-top:0">Hatırlatma</h2><div style="margin-bottom:28px">${hbox(hats(d))}</div>`:''}
   ${d===EXAM?'<div class="exam">AGS sınav günü!<br>Başarılar</div>':`<div class="two">${os.map(card).join('')||'<p class="mut">Bu günün oturumları başka güne taşındı.</p>'}${rest(d)?`<div class="box" style="align-self:start"><h3>Dinlenme akşamı</h3><p>Saat 14.00'ten sonra ders yok. Bu akşamın oturumu yarına alındı.</p></div>`:''}</div>
   <h2 class="sec">Her gün</h2>${daily(d)}
   <h2 class="sec">Alışkanlık takibi</h2>${habits(d)}`}
@@ -1442,13 +1451,13 @@ const VIEW={
     if(d<START||d>EXAM){h+=`<span>${i}</span>`;continue}
     const os=onDay(d),k=os.filter(o=>o.x.done).length,full=os.length&&k===os.length,den=os.some(o=>o.s.no);
     h+=`<button data-a="goday" id="c-${d}" data-v="${d}" class="${d===EXAM?'ex':full?'full':k?'half':''} ${den?'den':''} ${d===today()?'tod':''}" aria-label="${dm(d)}${den?', deneme günü':''}${d===EXAM?', sınav':`, ${k}/${os.length} tamam`}">${i}</button>`}
-   return`<section class="mon" style="--m2:${c}"><h3>${n} ${y}</h3><div>${h}</div></section>`}).join('')}</div>`;
+   return`<section class="mon" style="--m2:${c}"><h3>${n} ${y}</h3><div>${h}</div></section>`}).join('')}</div><h2 class="sec">Başvuru tarihleri</h2><p class="mut" style="margin:-6px 0 12px">Tarihleri başvurudan önce osym.gov.tr’den doğrula.</p>${hbox(HAT,'a')}`;
   const a=add('2026-12-21',(wk-1)*7),days=[...Array(7)].map((_,i)=>add(a,i)).filter(d=>d>=START&&d<=EXAM),W=doc('w-'+wk),cur=mon(days.at(-1));
   const os=days.flatMap(onDay).filter(o=>o.s.h),dn=os.filter(o=>o.x.done).length;
   return`<div class="bar"><h2>${dm(days[0])} – ${dm(days.at(-1))}</h2>${seg}<button class="ic" id="wp" data-a="wk" data-v="${wk-1}" aria-label="Önceki hafta" ${wk<2?'disabled':''}>‹</button><button class="ic" id="wn" data-a="wk" data-v="${wk+1}" aria-label="Sonraki hafta" ${wk>19?'disabled':''}>›</button>
   <p>Hafta ${wk} / 20, ${phase(days[0])}. ${dn} / ${os.length} oturum tamam.</p></div>
   <div class="mos">${MON.map(m=>`<button id="mo-${m[1]}" data-a="wk" data-v="${m[1]===11?1:weekOf(iso(new Date(m[0],m[1],1)))}" aria-pressed="${m===cur}" aria-label="${m[2]}" style="--m2:${m[4]}">${m[3]}</button>`).join('')}</div>
-  <div class="week">${days.map(d=>`<section class="day ${d===today()?'today':''}" style="--m2:${d===EXAM?'#946200':mon(d)[4]}"><button id="w-${d}" data-a="goday" data-v="${d}" aria-label="${dm(d)} gününü aç"><b>${pd(d).getDate()}</b>${DAY[pd(d).getDay()]}</button><div class="in">${d===EXAM?'<p style="padding:20px 12px;font-size:19px;line-height:1.25;font-weight:800">AGS sınav günü!</p>':onDay(d).map(({s,x})=>`<div class="mini ${x.done?'done':''}" ${st(s.k)}><div class="top">${chip(s.k)}${tick(s,'w')}</div><span class="t">${slot(s)}</span>${esc(nm(s))}${s.test?`<span class="t">${tslot(s)} konu testi, 30 soru</span>`:''}</div>`).join('')+(rest(d)?`<div class="mini" style="--c:var(--m)"><span class="t">14.00'ten sonra</span>Dinlenme akşamı</div>`:'')}</div>${d===EXAM?'':`<div class="gun">${gun(d).map(([i,n])=>`<button id="u-${d}-${i}" data-a="hab" data-v="${d}|${i}" aria-pressed="${hab(d,i)}"><span class="o"></span>${n}</button>`).join('')}</div>`}</section>`).join('')}</div>
+  <div class="week">${days.map(d=>`<section class="day ${d===today()?'today':''}" style="--m2:${d===EXAM?'#946200':mon(d)[4]}"><button id="w-${d}" data-a="goday" data-v="${d}" aria-label="${dm(d)} gününü aç"><b>${pd(d).getDate()}</b>${DAY[pd(d).getDay()]}</button><div class="in">${hats(d).filter(([k,a,b])=>k!=='k'&&(d===a||d===b)&&!hon(k)).map(([k,a,b,n])=>`<div class="mini" style="--c:var(--m)"><span class="t">${a!==b&&d===b?'Son gün':'Hatırlatma'}</span>${n}</div>`).join('')}${d===EXAM?'<p style="padding:20px 12px;font-size:19px;line-height:1.25;font-weight:800">AGS sınav günü!</p>':onDay(d).map(({s,x})=>`<div class="mini ${x.done?'done':''}" ${st(s.k)}><div class="top">${chip(s.k)}${tick(s,'w')}</div><span class="t">${slot(s)}</span>${esc(nm(s))}${s.test?`<span class="t">${tslot(s)} konu testi, 30 soru</span>`:''}</div>`).join('')+(rest(d)?`<div class="mini" style="--c:var(--m)"><span class="t">14.00'ten sonra</span>Dinlenme akşamı</div>`:'')}</div>${d===EXAM?'':`<div class="gun">${gun(d).map(([i,n])=>`<button id="u-${d}-${i}" data-a="hab" data-v="${d}|${i}" aria-pressed="${hab(d,i)}"><span class="o"></span>${n}</button>`).join('')}</div>`}</section>`).join('')}</div>
   <div class="foot"><div class="box"><h3>Bu haftanın hedefi</h3><textarea id="wg" data-w="goal" aria-label="Bu haftanın hedefi">${esc(W.goal)}</textarea></div>
   <div class="box"><h3>Alışkanlık takibi</h3><div class="hg"><i></i>${DS.map(x=>`<i>${x}</i>`).join('')}${HAB.map((h,i)=>`<span>${h}</span>`+[...Array(7)].map((_,j)=>{const d=add(a,j),off=d<START||d>LAST;return`<button id="g-${d}-${i}" data-a="hab" data-v="${d}|${i}" aria-pressed="${hab(d,i)}" aria-label="${h}, ${DAY[pd(d).getDay()]}" ${off?'disabled':''}><span class="o"></span></button>`}).join('')).join('')}</div></div>
   <div class="box"><h3>Deneme / notlar</h3><textarea id="wt" data-w="note" aria-label="Deneme ve notlar">${esc(W.note)}</textarea></div></div>`;
@@ -1724,6 +1733,8 @@ function ics(ek){
  const t=today(),q=s=>s.replace(/([,;\\])/g,'\\$1'),z=d=>d.replace(/-/g,''),hh=(d,h)=>h>=24?z(add(d,1))+'T000000':z(d)+'T'+String(h).padStart(2,'0')+'0000',now=new Date().toISOString().replace(/[-:]|\.\d+/g,'');
  const L=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//AGS ajanda//TR','CALSCALE:GREGORIAN'];
  for(const{s,x,e}of A)if(!x.done&&e>=t&&(ek!==true||s.ek))L.push('BEGIN:VEVENT','UID:'+s.id.replace('/','-')+'@ags-ajanda','DTSTAMP:'+now,'DTSTART:'+hh(e,s.a),'DTEND:'+hh(e,s.a+(s.h||2)),'SUMMARY:'+q(s.no||s.k>6?s.t:SUB[s.k][0]+': '+nm(s)),...(n=>n.length?['DESCRIPTION:'+q(n.join('. '))]:[])([...(s.test?[tslot(s)+' konu testi, 30 soru']:[]),...kitap(s).map(x=>x.join(': '))]),'BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:Oturum 10 dakika sonra','TRIGGER:-PT10M','END:VALARM','END:VEVENT');
+ const gunboyu=(id,d,n,m)=>L.push('BEGIN:VEVENT','UID:hat-'+id+'@ags-ajanda','DTSTAMP:'+now,'DTSTART;VALUE=DATE:'+z(d),'SUMMARY:'+q(n),'DESCRIPTION:'+q(m),'BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:'+q(n),'TRIGGER:PT10H','END:VALARM','END:VEVENT');
+ if(ek!==true)for(const[k,a,b,n,m]of HAT)if(!hon(k)&&b>=t&&!(k==='g'&&hon('b'))){gunboyu(k,a,k==='b'?'AGS başvurusu başladı':n,m);if(k==='b')gunboyu(k+'2',b,'AGS başvurusu: son gün',m)}
  if(ek===true)L.push('END:VCALENDAR');else L.push('BEGIN:VEVENT','UID:sinav@ags-ajanda','DTSTAMP:'+now,'DTSTART;VALUE=DATE:20270508','SUMMARY:AGS sınav günü','END:VEVENT','END:VCALENDAR');
  // RFC 5545: satırlar 75 baytı geçmesin
  const enc=new TextEncoder();
@@ -1788,6 +1799,7 @@ const ACT={
  qagain(){begin(Q.m,Q.n,mix(Q.L))},
  qclose(){const f=Q.from||'calis';if(Q.end||!Q.A.some(a=>a!=null)&&!Q.re)Q=null;saveQ();go(f)},
  tick(v){const s=BY[v],o=sd(s).done;setS(s,{done:o?null:Date.now()});window.ajanda?.tap();if(!o&&T?.id===v){T=null;saveT();drawT()}render()},
+ hat(v){put('y',{r:{[v]:!hon(v)}});render()},
  hab(v){const[d,i]=v.split('|');put('d-'+d,{h:{[i]:!hab(d,i)}});if(T&&gt(T.id)?.[0]===+i&&T.id.slice(2)===d&&hab(d,i)){T=null;saveT();drawT()}render()},
  day(v){sel=clamp(add(sel,+v));render()},
  goday(v){sel=v;tab==='bugun'?render():go('bugun')},
