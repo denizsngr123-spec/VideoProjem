@@ -1368,7 +1368,7 @@ const mix=L=>L.map(x=>[Math.random(),x]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);
 // Bilinmeyenler önce, konular arasında eşit dağılsın
 const pick=(ts,y,n)=>mix(ts.flatMap(t=>mix(TB[t][y].map((_,i)=>[t,y,i])).sort((a,b)=>(kv(...a)===1)-(kv(...b)===1)).map((x,r)=>({x,r:r+(kv(...x)===1?99:0)})))).sort((a,b)=>a.r-b.r).slice(0,n).map(o=>o.x);
 const cnt=(ts,y)=>Math.min(ts.length>1?(y==='S'?10:12):99,ts.reduce((n,t)=>n+TB[t][y].length,0));
-const TYN={K:'Bilgi kartları',D:'Doğru / yanlış',S:'Mini deneme'};
+const TYN={K:'Bilgi kartları',D:'Doğru / yanlış',S:'Mini deneme',U:'5 kısa soru'};
 const pk=(ts,id,nm='')=>`<div class="pk">${TY.map(y=>`<button id="k${y}-${id}" data-a="quiz" data-v="${y}|${ts.join(' ')}|${esc(nm)}">${TYN[y]}<small>${ts.length>1?cnt(ts,y)+(y==='K'?' kart':' soru'):knows(ts[0],[y])+' / '+TB[ts[0]][y].length}</small></button>`).join('')}</div>`;
 // Q: {m tür, n ad, L [konu, tür, sıra, şık düzeni], i, A yanıtlar, f çevrildi, end, from}
 let Q=mem.get('ags-soru');if(Q&&!Q.L?.every(x=>TB[x[0]]?.[x[1]]?.[x[2]]))Q=null;
@@ -1379,6 +1379,19 @@ function begin(m,n,L){
  if(!L.length)return;
  Q={m,n,L:L.map(x=>x[1]==='S'?[...x.slice(0,3),mix([0,1,2,3,4])]:x.slice(0,3)),i:0,A:[],from:tab==='soru'?Q?.from:tab};saveQ();$('ts').hidden=true;go('soru');
 }
+
+// Unutmadan tekrar: biten konu 3, 7, 14, 30, 45 gün arayla yeniden sorulur. q-<konu>.r = { g son tekrar günü, n üst üste bilinen }
+const ARA=[3,7,14,30,45];
+const bitti=id=>{const s=TS[id]?.at(-1),t=today();return s&&(on(s)||tr(s).d!=null)?(eff(s)<t?eff(s):t):null};
+const tekr=()=>{const t=today();return TP.map(x=>{const b=bitti(x.id);if(!b)return null;const r=doc('q-'+x.id).r||{},a=ARA[Math.min(ARA.length-1,+r.n||0)];return[x.id,diff(r.g||b,t)/a]}).filter(x=>x&&x[1]>=1).sort((x,y)=>y[1]-x[1]).map(x=>x[0])};
+const tekrS=()=>{
+ const T=tekr().slice(0,5),H=T.map(t=>mix(['S','D'].flatMap(y=>TB[t][y].map((_,i)=>[t,y,i]))).sort((a,b)=>(kv(...a)===1)-(kv(...b)===1))),L=[];
+ for(let i=0;L.length<5&&H.some(h=>h[i]);i++)for(const h of H)if(h[i]&&L.length<5)L.push(h[i]);
+ return L;
+};
+const ukart=d=>{
+ const t=today(),n=tekr().length,ok=TP.some(x=>doc('q-'+x.id).r?.g===t);if(d<t)return'';
+ return`<div class="kt"><b>Unutmadan tekrar, 5 soru</b><p>${d>t?'Bu gün, bitirdiğin konulardan 5 kısa soru burada çıkar.':n?(ok?'Bugünkü tekrarını yaptın. ':'')+`${n} konunun tekrar zamanı geldi.`:ok?'Bugünkü tekrarını yaptın.':'Tekrar zamanı gelen konu yok. Bitirdiğin konular 3 gün sonra burada sorulmaya başlar.'}</p>${d===t&&n?`<button class="${ok?'btn':'sub'}" id="ut" data-a="unut" style="margin-top:8px">${ok?'5 soru daha':'Başla'}</button>`:''}</div>`};
 
 /* Ekran */
 let tab='bugun',sel=clamp(today()),wk=weekOf(sel),pv='hafta',openE=0,yf={s:'',q:'',o:'acik'},editM='';
@@ -1404,7 +1417,7 @@ function card({s,x,e}){
  <label for="n-${s.id}">Not<textarea id="n-${s.id}" data-n="${s.id}" rows="2" placeholder="Kaynak, sayfa, takıldığın yer">${esc(x.note)}</textarea></label>
  <div class="acts">${s.h&&!x.done?`<button class="sub" id="go-${s.id}" data-a="start" data-v="${s.id}">Süreyi başlat</button><select id="du-${s.id}" data-du aria-label="Süre">${[0,50,25].map(m=>`<option value="${m}" ${m===dur?'selected':''}>${m?m+' dk':s.h+' saat'}</option>`).join('')}</select>`:''}
  ${s.no?`<button class="btn" id="ex-${s.id}" data-a="exam" data-v="${s.no}">Sonucu gir</button>`:''}</div>
- ${s.test?tbox(s):''}${s.k===7&&onDay(e).find(o=>o.s.k===7)?.s.id===s.id?zkart():''}
+ ${s.test?tbox(s):''}${s.k===7&&onDay(e).find(o=>o.s.k===7)?.s.id===s.id?zkart()+ukart(e):''}
  ${(ts=>ts.length?`<div><p style="margin-bottom:6px">${ts.length>1?`Bu oturumun ${ts.length} konusundan karışık çalış`:'Bu konuyu pekiştir'}</p>${pk(ts,s.id,ts.length>1?s.t.replace(/ \(40 soru.*$/,''):'')}</div>`:'')(topics(s))}
  ${x.done?'':`<details><summary>Başka güne taşı</summary><div class="mv"><input type="date" id="mv-${s.id}" aria-label="Yeni gün" min="${START}" max="${LAST}" value="${e}"><button class="btn" id="mb-${s.id}" data-a="move" data-v="${s.id}">Taşı</button>${mv?`<button class="btn" id="mr-${s.id}" data-a="back" data-v="${s.id}">Eski gününe al</button>`:''}</div></details>`}
  </article>`;
@@ -1440,7 +1453,7 @@ const VIEW={
  calis(){
   const w=weak().length,tot=TP.reduce((n,t)=>n+t.K.length+t.D.length+t.S.length,0),kn=TP.reduce((n,t)=>n+knows(t.id),0);
   return`<div class="bar"><h2>Konu çalış</h2>${seg2()}<p>${kn?`${tot} kart ve sorunun ${kn} tanesini öğrendin.`:`${TP.length} konuda ${tot} kart ve soru var.`} Konu testi: ${TALL.filter(s=>tr(s).d!=null).length} / ${TALL.length}.</p></div>
-  <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px"><button class="pri" id="kx" data-a="mixed">Karışık mini deneme, 20 soru</button>${w?`<button class="btn" id="kw" data-a="weak">Bilemediklerimi çöz (${w})</button>`:''}${Q&&!Q.end?`<button class="btn" id="kr" data-a="tab" data-v="soru">Yarım kalana dön</button>`:''}</div>
+  <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px"><button class="pri" id="kx" data-a="mixed">Karışık mini deneme, 20 soru</button>${(n=>n?`<button class="btn" id="ku" data-a="unut">Unutmadan tekrar (${n} konu)</button>`:'')(tekr().length)}${w?`<button class="btn" id="kw" data-a="weak">Bilemediklerimi çöz (${w})</button>`:''}${Q&&!Q.end?`<button class="btn" id="kr" data-a="tab" data-v="soru">Yarım kalana dön</button>`:''}</div>
   <div style="margin-bottom:34px">${zbox()}</div><h2 class="sec">Bütün konular</h2>
   <div class="two" style="gap:26px 20px">${[0,1,2,3,4,5].map(k=>`<section class="kl" ${st(k)}><div>${chip(k)}</div>${k===3?'<p class="mut" style="font-size:15px">Kanunlar değişebilir. Sınavdan önce mevzuat.gov.tr’deki güncel metne bak.</p>':''}${TP.filter(t=>t.k===k).map(t=>`<details data-k="${t.id}" ${openK===t.id?'open':''}><summary id="ks-${t.id}"><span>${esc(t.n)}</span><small>${knows(t.id)} / ${t.K.length+t.D.length+t.S.length}</small></summary>${pk([t.id],t.id)}<div class="tl"><b>Konu testleri, 30’ar soru</b>${TS[t.id].map(s=>{const{d}=tr(s);return`<button id="tt-${s.id}" data-a="goday" data-v="${eff(s)}"><span>${s.of>1?s.part+'/'+s.of+', ':''}${dm(eff(s))}, ${tslot(s)}</span><small>${d==null?'Sonucu gir':d+' / 30 doğru'}</small></button>`}).join('')}</div></details>`).join('')}</section>`).join('')}</div>`;
  },
@@ -1450,7 +1463,7 @@ const VIEW={
    const R=Q.L.map((_,j)=>right(j)),d=R.filter(x=>x===true).length,y=R.filter(x=>x===false).length,b=n-d-y;
    const li=j=>{const[t,ty,i]=Q.L[j],x=TB[t][ty][i],a=Q.A[j];return`<div class="li" ${st(TB[t].k)}><div>${chip(TB[t].k)}<b style="margin-top:6px">${esc(x.q)}</b>${ty==='S'?`${a&&a>0?`<p>Senin yanıtın: ${esc(x.o[a])}</p>`:a==null?'<p>Boş bıraktın.</p>':''}<p><strong>Doğru yanıt: ${esc(x.o[0])}</strong></p>`:`<p><strong>Bu ifade ${x.ok?'doğru':'yanlış'}.</strong></p>`}${x.e?`<p class="mut">${esc(x.e)}</p>`:''}</div></div>`},idx=v=>R.map((x,j)=>[x,j]).filter(x=>v?x[0]===true:x[0]!==true).map(x=>x[1]);
    return`<div class="qz"><div class="bar" style="margin:0"><h2>${Q.m==='K'?'Kartlar bitti':Q.m==='S'?'Mini deneme sonucu':'Sonuç'}</h2><p>${esc(ttl)}</p></div>
-   ${Q.m==='K'?`<p>${n} kartın hepsini bildin${Q.re?`; ${Q.re} kez tekrar istedin`:''}.</p>`:`<div class="fig" style="grid-template-columns:repeat(3,minmax(0,1fr))"><div><b>${d}</b><span>doğru</span></div><div><b>${y}</b><span>yanlış</span></div><div><b>${b}</b><span>boş</span></div></div>`}
+   ${Q.m==='K'?`<p>${n} kartın hepsini bildin${Q.re?`; ${Q.re} kez tekrar istedin`:''}.</p>`:`<div class="fig" style="grid-template-columns:repeat(3,minmax(0,1fr))"><div><b>${d}</b><span>doğru</span></div><div><b>${y}</b><span>yanlış</span></div><div><b>${b}</b><span>boş</span></div></div>${Q.m==='U'?'<p class="mut">Bilemediğin konular 3 gün sonra, bildiklerin giderek daha uzun arayla yeniden sorulur.</p>':''}`}
    <div style="display:flex;flex-wrap:wrap;gap:8px">${y+b&&Q.m!=='K'?`<button class="pri" id="qn" data-a="qnote" ${Q.nt?'disabled style="opacity:.6"':''}>${Q.nt?'Deftere eklendi':'Yanlış defterine ekle'}</button>`:''}<button class="${y+b&&Q.m!=='K'?'btn':'pri'}" id="qx" data-a="qclose">Kapat</button><button class="btn" id="qr" data-a="qagain">Baştan çöz</button></div>
    ${Q.m==='K'?'':`<div class="list">${idx(0).map(li).join('')}</div>${d?`<details><summary>Doğru yaptıkların (${d})</summary><div class="list">${idx(1).map(li).join('')}</div></details>`:''}`}</div>`;
   }
@@ -1830,6 +1843,7 @@ const ACT={
  tab(v){go(v)},
  quiz(v){const[y,ts,n]=v.split('|'),T=ts.split(' ');begin(y,n,pick(T,y,cnt(T,y)))},
  mixed(){begin('S','Karışık mini deneme',[7,4,4,2,2,1].flatMap((n,k)=>pick(mix(TP.filter(t=>t.k===k).map(t=>t.id)),'S',n)))},
+ unut(){begin('U','Unutmadan tekrar',tekrS())},
  weak(){begin('Y','Bilemediklerim',mix(weak()).slice(0,20))},
  qflip(){Q.f=!Q.f;saveQ();render()},
  qcard(v){
@@ -1845,7 +1859,7 @@ const ACT={
   saveQ();render();if(Q.m!=='S')$('qs').focus({preventScroll:true});$('qs').scrollIntoView({block:'nearest'});
  },
  qgo(v){
-  if(+v>0&&Q.i===Q.L.length-1){Q.end=1;if(Q.m==='S')Q.L.forEach((x,j)=>{const r=right(j);if(r!=null)mark1(x,r?1:0)})}
+  if(+v>0&&Q.i===Q.L.length-1){Q.end=1;if(Q.m==='S')Q.L.forEach((x,j)=>{const r=right(j);if(r!=null)mark1(x,r?1:0)});if(Q.m==='U')for(const t of new Set(Q.L.map(x=>x[0]))){const o=doc('q-'+t).r||{};if(o.g!==today())put('q-'+t,{r:{g:today(),n:Q.L.every((x,j)=>x[0]!==t||right(j))?(+o.n||0)+1:0}})}}
   else Q.i=Math.max(0,Q.i+ +v);
   saveQ();render();scrollTo(0,0);
  },
