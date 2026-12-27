@@ -186,6 +186,10 @@ details summary{cursor:pointer;min-height:44px;display:flex;align-items:center;f
 .tp>.chip{display:inline-block;margin-bottom:4px}
 .tp button{display:flex;width:100%;align-items:center;justify-content:space-between;gap:12px;text-align:left;padding:4px 2px;font-weight:600;border-bottom:1px solid var(--line);border-radius:0;line-height:1.3}
 .pip{display:flex;gap:3px;flex:none}.pip i{width:13px;height:13px;border-radius:4px;border:2px solid var(--c)}.pip i.on{background:var(--c)}
+.prg{flex:1 0 100%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.pgc{margin-bottom:16px}.pgc h4{margin:0;font-size:16px}.pgc p{margin:2px 0 6px;color:var(--soft);font-size:15px}.pgc svg{display:block;width:100%}.pgc text{font:600 13px Nunito,sans-serif;fill:var(--soft)}
+.zk{display:flex;width:100%;min-height:44px;align-items:center;justify-content:space-between;gap:12px;text-align:left;font-weight:600;border-top:1px solid var(--line);border-radius:0;padding:4px 2px;line-height:1.3}.zk small{white-space:nowrap}
+.kl summary{scroll-margin-top:12px}
 #ech{position:relative}#ech svg{display:block;width:100%;height:260px}
 #ech text{font:600 13px Nunito,sans-serif;fill:var(--soft)}
 #tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);border-radius:9px;padding:5px 10px;font-size:14px;font-weight:700;transform:translate(-50%,-130%);white-space:nowrap}
@@ -1335,7 +1339,13 @@ const TALL=Object.values(TS).flat();
 const tslot=s=>{const e=s.a+s.h;return`${e-1}.15–${e}.00`};
 const tr=s=>{const D=doc('q-'+s.test),r=D[s.tk]||D['t'+s.part]||{},n=v=>v==null||!(+v>=0&&+v<=30)?null:+v;return{d:n(r.d),y:n(r.y)}};
 // Konunun sonucu girilmiş en son testi 21 doğrunun altındaysa konu zayıf sayılır
-const low=id=>{const r=(TS[id]||[]).map(s=>tr(s).d).filter(d=>d!=null);return r.length>0&&r.at(-1)<21};
+const sonT=id=>(TS[id]||[]).filter(s=>tr(s).d!=null).at(-1),son=id=>{const s=sonT(id);return s?tr(s).d:null},low=id=>{const d=son(id);return d!=null&&d<21};
+// Son testi en düşük konu başta. a dahil, b hariç doğru sayısı
+const zay=(a,b)=>TP.map(t=>[t,son(t.id)]).filter(([,d])=>d!=null&&d>=a&&d<b).sort((x,y)=>x[1]-y[1]);
+const zli=([t,d])=>`<div class="li" ${st(t.k)}><div>${chip(t.k)}<b style="margin-top:6px">${esc(t.n)}</b><small>Son test: ${d} / 30 doğru</small></div><div class="acts" style="display:flex;flex-wrap:wrap;gap:8px"><button class="sub" id="zc-${t.id}" data-a="konu" data-v="${t.id}">Konuya git</button><button class="btn" id="zg-${t.id}" data-a="goday" data-v="${eff(sonT(t.id))}">Sonucu güncelle</button></div></div>`;
+const zbox=()=>{const L=zay(0,21),M=zay(21,27),any=TP.some(t=>son(t.id)!=null);return`<h2 class="sec" style="margin-top:0">Zayıf konularım</h2>${L.length?`<p class="mut" style="margin:-6px 0 12px">Son konu testinde 21 doğrunun altında kalan ${L.length} konu, en zayıfı üstte. Yeniden test çözüp sonucu güncelle; 21’e ulaşınca listeden çıkar.</p><div class="list">${L.map(zli).join('')}</div>`:`<p class="mut" style="margin:-6px 0 0">${any?'Zayıf konun yok: girdiğin son testlerin hepsi 21 doğru ve üstü.':'Henüz konu testi sonucu yok. Oturum kartındaki Doğru ve Yanlış kutularını doldurunca zayıf konuların burada sıralanır.'}</p>`}${M.length?`<details style="margin-top:10px"><summary>Biraz daha çalışılacaklar, 21–26 doğru (${M.length})</summary><div class="list">${M.map(zli).join('')}</div></details>`:''}`};
+// Tekrar oturumunda önce bakılacak en zayıf üç konu
+const zkart=()=>{const L=zay(0,21).slice(0,3);return L.length?`<div class="kt"><b>Önce bunlara bak</b>${L.map(([t,d])=>`<button class="zk" data-a="konu" data-v="${t.id}"><span>${esc(t.n)}</span><small>${d} / 30</small></button>`).join('')}</div>`:''};
 const tsum=s=>{const{d,y}=tr(s);return d==null?'Bitirince sonucunu yaz.':`30 soruda ${d} doğru, ${y||0} yanlış, ${Math.max(0,30-d-(y||0))} boş.${d<21?' Bu konu zayıf konu tekrarlarında karşına çıkacak.':''}`};
 const tbox=s=>{const r=tr(s);return`<div class="kt"><b>Konu testi${s.of>1?` ${s.part}/${s.of}`:''}, 30 soru</b><span>${tslot(s)}, soru bankasından. ${s.part===s.of?(s.of>1?'Konunun tamamından çöz.':'Bu konudan çöz.'):'Bugün çalıştığın bölümden çöz.'}</span><div class="pair">${[['d','Doğru'],['y','Yanlış']].map(([q,l])=>`<label for="kt-${s.id}-${q}">${l}<input id="kt-${s.id}-${q}" data-kt="${s.id}|${q}" inputmode="numeric" maxlength="2" value="${r[q]??''}"></label>`).join('')}</div><p id="kr-${s.id}">${tsum(s)}</p></div>`};
 // Kitaplar. Eğitim bilimlerini iki hoca paylaşır; öteki derslerin birer hocası var. Tekrar oturumlarında kitap yazmaz.
@@ -1390,14 +1400,17 @@ function card({s,x,e}){
  <label for="n-${s.id}">Not<textarea id="n-${s.id}" data-n="${s.id}" rows="2" placeholder="Kaynak, sayfa, takıldığın yer">${esc(x.note)}</textarea></label>
  <div class="acts">${s.h&&!x.done?`<button class="sub" id="go-${s.id}" data-a="start" data-v="${s.id}">Süreyi başlat</button><select id="du-${s.id}" data-du aria-label="Süre">${[0,50,25].map(m=>`<option value="${m}" ${m===dur?'selected':''}>${m?m+' dk':s.h+' saat'}</option>`).join('')}</select>`:''}
  ${s.no?`<button class="btn" id="ex-${s.id}" data-a="exam" data-v="${s.no}">Sonucu gir</button>`:''}</div>
- ${s.test?tbox(s):''}
+ ${s.test?tbox(s):''}${s.k===7&&onDay(e).find(o=>o.s.k===7)?.s.id===s.id?zkart():''}
  ${(ts=>ts.length?`<div><p style="margin-bottom:6px">${ts.length>1?`Bu oturumun ${ts.length} konusundan karışık çalış`:'Bu konuyu pekiştir'}</p>${pk(ts,s.id,ts.length>1?s.t.replace(/ \(40 soru.*$/,''):'')}</div>`:'')(topics(s))}
  ${x.done?'':`<details><summary>Başka güne taşı</summary><div class="mv"><input type="date" id="mv-${s.id}" aria-label="Yeni gün" min="${START}" max="${LAST}" value="${e}"><button class="btn" id="mb-${s.id}" data-a="move" data-v="${s.id}">Taşı</button>${mv?`<button class="btn" id="mr-${s.id}" data-a="back" data-v="${s.id}">Eski gününe al</button>`:''}</div></details>`}
  </article>`;
 }
 const habits=d=>`<div class="hab">${HAB.map((h,i)=>`<button id="h-${d}-${i}" data-a="hab" data-v="${d}|${i}" aria-pressed="${hab(d,i)}"><span class="o"></span>${h}</button>`).join('')}</div>`;
 
-const daily=d=>`<div class="list" style="--c:var(--m)">${gun(d).map(([i,n,m,dk,c])=>`<div class="li"><button class="tick" id="h-${d}-${i}" data-a="hab" data-v="${d}|${i}" aria-pressed="${hab(d,i)}" aria-label="${n}: tamamlandı">${CK}</button><div><b>${n}</b><small>${m}</small></div>${dk&&d===today()&&!hab(d,i)?`<button class="btn" id="${c}s-${d}" data-a="read" data-v="${c}-${d}">${dk} dk başlat</button>`:''}</div>`).join('')}</div>`;
+// Paragraf kaydı d-<gün>.pr içindedir: d doğru (0–20), m dakika
+const prg=d=>{const r=doc('d-'+d).pr||{};return{d:r.d??null,m:r.m??null}};
+const prbox=d=>d>today()?'':`<div class="prg">${[['d','Doğru (20 soruda)'],['m','Süre (dakika)']].map(([q,l])=>`<label for="pr-${d}-${q}">${l}<input id="pr-${d}-${q}" data-pr="${d}|${q}" inputmode="numeric" maxlength="3" value="${prg(d)[q]??''}"></label>`).join('')}</div>`;
+const daily=d=>`<div class="list" style="--c:var(--m)">${gun(d).map(([i,n,m,dk,c])=>`<div class="li"><button class="tick" id="h-${d}-${i}" data-a="hab" data-v="${d}|${i}" aria-pressed="${hab(d,i)}" aria-label="${n}: tamamlandı">${CK}</button><div><b>${n}</b><small>${m}</small></div>${dk&&d===today()&&!hab(d,i)?`<button class="btn" id="${c}s-${d}" data-a="read" data-v="${c}-${d}">${dk} dk başlat</button>`:''}${i===4?prbox(d):''}</div>`).join('')}</div>`;
 
 const seg2=()=>`<div class="seg">${[['calis','Konular'],['yanlislar','Yanlış defteri']].map(([v,l])=>`<button id="sg-${v}" data-a="tab" data-v="${v}" aria-pressed="${tab===v}">${l}</button>`).join('')}</div>`;
 let openK='';
@@ -1407,6 +1420,7 @@ const VIEW={
   const w=weak().length,tot=TP.reduce((n,t)=>n+t.K.length+t.D.length+t.S.length,0),kn=TP.reduce((n,t)=>n+knows(t.id),0);
   return`<div class="bar"><h2>Konu çalış</h2>${seg2()}<p>${kn?`${tot} kart ve sorunun ${kn} tanesini öğrendin.`:`${TP.length} konuda ${tot} kart ve soru var.`} Konu testi: ${TALL.filter(s=>tr(s).d!=null).length} / ${TALL.length}.</p></div>
   <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px"><button class="pri" id="kx" data-a="mixed">Karışık mini deneme, 20 soru</button>${w?`<button class="btn" id="kw" data-a="weak">Bilemediklerimi çöz (${w})</button>`:''}${Q&&!Q.end?`<button class="btn" id="kr" data-a="tab" data-v="soru">Yarım kalana dön</button>`:''}</div>
+  <div style="margin-bottom:34px">${zbox()}</div><h2 class="sec">Bütün konular</h2>
   <div class="two" style="gap:26px 20px">${[0,1,2,3,4,5].map(k=>`<section class="kl" ${st(k)}><div>${chip(k)}</div>${k===3?'<p class="mut" style="font-size:15px">Kanunlar değişebilir. Sınavdan önce mevzuat.gov.tr’deki güncel metne bak.</p>':''}${TP.filter(t=>t.k===k).map(t=>`<details data-k="${t.id}" ${openK===t.id?'open':''}><summary id="ks-${t.id}"><span>${esc(t.n)}</span><small>${knows(t.id)} / ${t.K.length+t.D.length+t.S.length}</small></summary>${pk([t.id],t.id)}<div class="tl"><b>Konu testleri, 30’ar soru</b>${TS[t.id].map(s=>{const{d}=tr(s);return`<button id="tt-${s.id}" data-a="goday" data-v="${eff(s)}"><span>${s.of>1?s.part+'/'+s.of+', ':''}${dm(eff(s))}, ${tslot(s)}</span><small>${d==null?'Sonucu gir':d+' / 30 doğru'}</small></button>`}).join('')}</div></details>`).join('')}</section>`).join('')}</div>`;
  },
  soru(){
@@ -1492,6 +1506,7 @@ const VIEW={
   <div class="fig"><div><b>${h}</b><span>/ ${HRS} saat</span></div><div><b>${done.length}</b><span>/ ${WORK.length} oturum</span></div><div><b>${sr}</b><span>gün üst üste</span></div><div><b>${done.filter(o=>o.s.no).length}</b><span>/ 21 deneme</span></div></div>
   <div class="two" style="margin-top:30px"><div class="box"><h3>Derslere göre saat</h3>${SUB.slice(0,8).map(([n],k)=>{const a=WORK.filter(s=>s.k===k).reduce((x,s)=>x+s.h,0),b=done.filter(o=>o.s.k===k).reduce((x,o)=>x+o.s.h,0);return`<div class="pb" ${st(k)}><span>${n}</span><em>${b} / ${a}</em><div><i style="width:${b/a*100}%"></i></div></div>`}).join('')}</div>
   <div style="display:grid;gap:14px;align-content:start"><div class="box"><h3>Her gün ve alışkanlıklar</h3>${[...GUN,...HAB.map((n,i)=>[i,n])].map(([i,n])=>{let c=0,p=0;for(let j=0;j<135;j++){const d=add(START,j);if(i===6&&!gun(d).some(g=>g[0]===6))continue;c+=hab(d,i);p+=j<past}return`<div class="pb" style="--c:var(--m)"><span>${n}</span><em>${c} / ${p} gün</em><div><i style="width:${p?Math.min(100,c/p*100):0}%"></i></div></div>`}).join('')}</div>
+  <div class="box"><h3>Paragraf takibi</h3><div id="pgr"></div></div>
   <div class="box"><h3>Telefon hatırlatıcısı</h3>${window.ajanda?`<button class="sw" id="nt" data-a="notif" aria-pressed="${!!NT.on}">Oturumdan önce bildir<i></i></button>${NT.on?`<label for="nm" style="margin-top:8px">Ne kadar önce<select id="nm">${[5,10,30].map(m=>`<option value="${m}" ${m===NT.min?'selected':''}>${m} dakika</option>`).join('')}</select></label>`:''}`:`<p>${window.ajandaWeb?'Oturumları':'Kalan oturumları'} takvimine ekle; her oturumdan 10 dakika önce haber versin.</p>${window.ajandaWeb?`<a class="pri lnk" id="ics" href="ags-program.ics" target="_blank" rel="noopener">Takvime ekle</a><p class="mut" style="margin-top:10px;font-size:15px">Açılan listede “Tümünü Ekle”ye dokun. Bir kez eklemen yeterli.</p>`:`<button class="pri" id="ics" data-a="ics" style="margin-top:12px">Takvim dosyasını indir</button>`}<p style="margin-top:12px">Takvimine daha önce eklediysen yalnız 25 Ocak – 5 Şubat ek oturumlarını al.</p>${window.ajandaWeb?`<a class="btn lnk" id="icsek" href="ags-ek-oturumlar.ics" target="_blank" rel="noopener">Ek oturumları ekle</a>`:`<button class="btn" id="icsek" data-a="icsek" style="margin-top:12px">Ek oturumları indir</button>`}${today()<='2027-04-06'&&!hon('b')?`<p style="margin-top:12px">AGS başvuru günlerinde saat 10.00’da haber versin. Bir kez ekle.</p>${window.ajandaWeb?`<a class="btn lnk" id="icshat" href="ags-basvuru.ics" target="_blank" rel="noopener">Başvuru hatırlatmalarını ekle</a>`:`<button class="btn" id="icshat" data-a="icshat" style="margin-top:12px">Başvuru hatırlatmalarını indir</button>`}`:''}`}</div>
   <div class="box"><h3>Mevsim</h3><button class="sw" id="fxb" data-a="fx" aria-pressed="${fxOn}">Kar, yağmur ve çiçek animasyonu<i></i></button></div>
   <div class="box"><h3>Kayıtlar</h3><p class="mut" id="stat">${status}</p><div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:12px"><button class="btn" id="bk" data-a="backup">Yedek al</button><button class="btn" id="br" data-a="restore">Yedeği yükle</button></div><input type="file" id="bf" accept=".json,application/json" hidden></div></div></div>
@@ -1501,6 +1516,7 @@ const VIEW={
 
 /* Deneme grafiği ve özetler: alanlara yazarken yalnız bunlar yenilenir */
 function live(){
+ if(tab==='ilerleme')return pgraf();
  if(tab!=='denemeler')return;
  const c=cfg(),P=[];
  for(const s of EXAMS){const x=doc('e-'+s.no);$('ep-'+s.no).textContent=x.p==null?'':num(x.p);if(x.p!=null)P.push([s.no,x.p])}
@@ -1517,6 +1533,20 @@ function live(){
  <polyline points="${P.map(p=>x(p[0])+','+y(p[1])).join(' ')}" fill="none" stroke="var(--mt)" stroke-width="2.500" stroke-linejoin="round"/>
  ${P.map((p,i)=>`<circle cx="${x(p[0])}" cy="${y(p[1])}" r="5" fill="var(--mt)" stroke="var(--card)" stroke-width="2"/><circle cx="${x(p[0])}" cy="${y(p[1])}" r="15" fill="transparent" data-tip="${i}"/>`).join('')}</svg><div id="tip" hidden></div>`;
  $('ech').onpointerover=e=>{const i=e.target.dataset?.tip,t=$('tip');t.hidden=i==null;if(i!=null){t.textContent=`Deneme ${P[i][0]}: ${num(P[i][1])}`;t.style.left=Math.min(W-60,Math.max(60,x(P[i][0])))+'px';t.style.top=y(P[i][1])+'px'}};
+}
+
+// Paragraf grafikleri: doğru ve süre ayrı ölçek olduğu için iki ayrı çizim
+function pgraf(){
+ const L=[];for(let d=START;d<=EXAM&&d<=today();d=add(d,1)){const r=prg(d);if(r.d!=null||r.m!=null)L.push({g:d,...r})}
+ const av=(q,a)=>{const v=a.map(r=>r[q]).filter(x=>x!=null);return v.length?v.reduce((x,y)=>x+y,0)/v.length:null},e=$('pgr');
+ if(!L.length)return void(e.innerHTML='<p class="mut">Bugün sayfasında “20 paragraf sorusu”nun altına doğru sayını ve süreni yaz. Grafiğin burada oluşur.</p>');
+ const cut=q=>{const v=L.filter(r=>r[q]!=null);return v.length<10?null:[av(q,v.slice(0,5)),av(q,v.slice(-5))]},say=(q,b)=>{const c=cut(q);return c?`İlk 5 kayıtta ${num(c[0])}${b}, son 5 kayıtta ${num(c[1])}${b}.`:''};
+ const W=e.clientWidth||300,H=130,n0=L[0].g,sp=Math.max(13,diff(n0,L.at(-1).g)),x=d=>30+diff(n0,d)/sp*(W-44);
+ const ch=(q,ad,b)=>{
+  const P=L.filter(r=>r[q]!=null);if(!P.length)return'';
+  const hi=q==='d'?20:Math.max(10,Math.ceil(Math.max(...P.map(r=>r.m))/10)*10),y=v=>10+(1-v/hi)*(H-34),A7=av(q,P.slice(-7));
+  return`<div class="pgc"><h4>${ad}</h4><p>Son ${Math.min(7,P.length)} kayıt ortalaması: <b>${num(A7)}${b}</b>${say(q,b)?'<br>'+say(q,b):''}</p><svg role="img" height="${H}" aria-label="${ad}: ${P.slice(-7).map(r=>dm(r.g)+' '+r[q]+b).join(', ')}">${[0,hi/2,hi].map(v=>`<line x1="30" x2="${W-6}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="24" y="${y(v)+4}" text-anchor="end">${num(v)}</text>`).join('')}<text x="30" y="${H-4}">${dm(n0)}</text>${L.length>1&&x(L.at(-1).g)>150?`<text x="${x(L.at(-1).g)+8}" y="${H-4}" text-anchor="end">${dm(L.at(-1).g)}</text>`:''}<polyline points="${P.map(r=>x(r.g)+','+y(r[q])).join(' ')}" fill="none" stroke="var(--mt)" stroke-width="2" stroke-linejoin="round"/>${P.map((r,i)=>P.length<32||i===P.length-1?`<circle cx="${x(r.g)}" cy="${y(r[q])}" r="4" fill="var(--mt)" stroke="var(--card)" stroke-width="2"/>`:'').join('')}</svg></div>`};
+ e.innerHTML=ch('d','Doğru sayısı',' doğru')+ch('m','Süre',' dakika')+`<details><summary>Bütün kayıtlar (${L.length})</summary><div class="tl">${[...L].reverse().map(r=>`<button data-a="goday" data-v="${r.g}"><span>${dm(r.g)}</span><small>${[r.d!=null?r.d+' / 20 doğru':'',r.m!=null?r.m+' dakika':''].filter(Boolean).join(', ')}</small></button>`).join('')}</div></details>`;
 }
 
 function flora(T,mo,X,B){
@@ -1803,6 +1833,7 @@ const ACT={
  hat(v){put('y',{r:{[v]:!hon(v)}});render()},
  hab(v){const[d,i]=v.split('|');put('d-'+d,{h:{[i]:!hab(d,i)}});if(T&&gt(T.id)?.[0]===+i&&T.id.slice(2)===d&&hab(d,i)){T=null;saveT();drawT()}render()},
  day(v){sel=clamp(add(sel,+v));render()},
+ konu(v){openK=v;tab==='calis'?render():go('calis');setTimeout(()=>$('ks-'+v)?.scrollIntoView({block:'start'}),60)},
  goday(v){sel=v;tab==='bugun'?render():go('bugun')},
  wk(v){wk=Math.max(1,Math.min(20,+v));render()},
  pv(v){pv=v;render()},
@@ -1846,8 +1877,14 @@ V.addEventListener('input',e=>{
  else if(x.en)put('e-'+x.en,{note:el.value},800);
  else if(x.p){if((n=val(100))!==undefined){put('e-'+x.p,{p:n},800);live()}}
  else if(x.kt){
-  const[id,q]=x.kt.split('|'),ts=BY[id],v=el.value.trim(),n=v===''?null:+v,o=+tr(ts)[q==='d'?'y':'d']||0,ok=n===null||(Number.isInteger(n)&&n>=0&&n+o<=30);el.setAttribute('aria-invalid',!ok);
-  if(ok)put('q-'+ts.test,{[ts.tk]:{[q]:n}},800);$('kr-'+id).textContent=ok?tsum(ts):'Doğru ve yanlış toplamı 30’u geçemez.';
+  // İki kutu birlikte denetlenir; sonuç güncellenirken eski yanlış sayısı yeni doğruyu engellemesin
+  const id=x.kt.split('|')[0],ts=BY[id],E=['d','y'].map(q=>$('kt-'+id+'-'+q)),[a,b]=E.map(e=>e.value.trim()===''?null:+e.value.trim()),tam=n=>n===null||Number.isInteger(n)&&n>=0&&n<=30,sum=(a||0)+(b||0)<=30,ok=tam(a)&&tam(b)&&sum;
+  E.forEach((e,i)=>e.setAttribute('aria-invalid',!tam([a,b][i])||!sum));
+  if(ok)put('q-'+ts.test,{[ts.tk]:{d:a,y:b}},800);$('kr-'+id).textContent=ok?tsum(ts):sum?'0 ile 30 arasında bir sayı yaz.':'Doğru ve yanlış toplamı 30’u geçemez. İki kutuyu da güncelle.';
+ }
+ else if(x.pr){
+  const[d,q]=x.pr.split('|'),v=el.value.trim(),n=v===''?null:+v,ok=n===null||(Number.isInteger(n)&&n>=(q==='m'?1:0)&&n<=(q==='m'?180:20));el.setAttribute('aria-invalid',!ok);
+  if(ok){put('d-'+d,{pr:{[q]:n},...(n===null?{}:{h:{4:true}})},800);if(n!==null)$('h-'+d+'-4')?.setAttribute('aria-pressed','true')}
  }
  else if(x.q){const[a,k,q]=x.q.split('|');if((n=val(100))!==undefined){put('e-'+a,{r:{[k]:{[q]:n}}},800);live()}}
  else if(x.y){if((n=val(100))!=null){put('y',{[x.y]:n},800);live()}}
