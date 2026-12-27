@@ -199,6 +199,7 @@ details summary{cursor:pointer;min-height:44px;display:flex;align-items:center;f
 .tp>.chip{display:inline-block;margin-bottom:4px}
 .tp button{display:flex;width:100%;align-items:center;justify-content:space-between;gap:12px;text-align:left;padding:4px 2px;font-weight:600;border-bottom:1px solid var(--line);border-radius:0;line-height:1.3}
 .pip{display:flex;gap:3px;flex:none}.pip i{width:13px;height:13px;border-radius:4px;border:2px solid var(--c)}.pip i.on{background:var(--c)}
+.okk{flex:1 0 100%;display:flex;flex-wrap:wrap;gap:8px;align-items:end}.okk label{flex:1 1 250px;margin:0}.okk details{flex:1 0 100%}.okk details div{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 0;border-top:1px solid var(--line)}.okk details span{min-width:0;overflow-wrap:anywhere}.okk small{display:block}.okp{flex:1 0 100%}
 .prg{flex:1 0 100%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 .pgc{margin-bottom:16px}.pgc h4{margin:0;font-size:16px}.pgc p{margin:2px 0 6px;color:var(--soft);font-size:15px}.pgc svg{display:block;width:100%}.pgc text{font:600 13px Nunito,sans-serif;fill:var(--soft)}
 .zk{display:flex;width:100%;min-height:44px;align-items:center;justify-content:space-between;gap:12px;text-align:left;font-weight:600;border-top:1px solid var(--line);border-radius:0;padding:4px 2px;line-height:1.3}.zk small{white-space:nowrap}
@@ -1536,7 +1537,15 @@ const habits=d=>`<div class="hab">${HAB.map((h,i)=>`<button id="h-${d}-${i}" dat
 // Paragraf kaydı d-<gün>.pr içindedir: d doğru (0–20), m dakika
 const prg=d=>{const r=doc('d-'+d).pr||{};return{d:r.d??null,m:r.m??null}};
 const prbox=d=>d>today()?'':`<div class="prg">${[['d','Doğru (20 soruda)'],['m','Süre (dakika)']].map(([q,l])=>`<label for="pr-${d}-${q}">${l}<input id="pr-${d}-${q}" data-pr="${d}|${q}" inputmode="numeric" maxlength="3" value="${prg(d)[q]??''}"></label>`).join('')}</div>`;
-const daily=(d,yal)=>`<div class="list" style="--c:var(--m)">${gun(d).filter(g=>yal==null||g[0]===yal).map(([i,n,m,dk,c])=>`<div class="li"><button class="tick" id="h-${d}-${i}" data-a="hab" data-v="${d}|${i}" aria-pressed="${hab(d,i)}" aria-label="${n}: tamamlandı">${CK}</button><div><b>${n}</b><small>${m}</small></div>${dk&&d===today()&&!hab(d,i)?`<button class="btn" id="${c}s-${d}" data-a="read" data-v="${c}-${d}">${dk} dk başlat</button>`:''}${i===4?prbox(d):''}</div>`).join('')}</div>`;
+// Okuduğum kitaplar: y.k = { <sıra>: { n ad, b başladığı gün, e bitirdiği gün, x silindi } }. Bitiş günü olmayan kitap şu an okunandır.
+const kits=()=>Object.entries(doc('y').k||{}).filter(([,o])=>o&&!o.x).sort((a,b)=>a[0]<b[0]?-1:1),kit0=()=>kits().filter(([,o])=>!o.e).at(-1),kitB=()=>kits().filter(([,o])=>o.e&&o.n).reverse();
+const okbox=d=>{
+ const t=today(),L=kitB();
+ if(d!==t){const o=d<t&&kits().filter(([,o])=>o.n&&o.b<=d&&(!o.e||o.e>=d)).at(-1);return o?`<p class="okp">Okuduğun kitap: <b>${esc(o[1].n)}</b></p>`:''}
+ const o=kit0()?.[1];
+ return`<div class="okk"><label for="okn">Okuduğum kitap<input id="okn" data-okn="1" maxlength="120" autocomplete="off" placeholder="Kitabın adını yaz" value="${esc(o?.n||'')}"></label><button class="btn" id="okb" data-a="kbitti" ${o?.n?'':'hidden'}>Bitirdim</button>${L.length?`<details><summary>Bitirdiğim kitaplar (${L.length})</summary>${L.map(([i,o])=>`<div><span><b>${esc(o.n)}</b><small>${o.b===o.e?dm(o.e):dm(o.b)+' – '+dm(o.e)}</small></span><button class="btn" id="ok-${i}" data-a="ksil" data-v="${i}" aria-label="${esc(o.n)}: listeden sil">Sil</button></div>`).join('')}</details>`:''}</div>`;
+};
+const daily=(d,yal)=>`<div class="list" style="--c:var(--m)">${gun(d).filter(g=>yal==null||g[0]===yal).map(([i,n,m,dk,c])=>`<div class="li"><button class="tick" id="h-${d}-${i}" data-a="hab" data-v="${d}|${i}" aria-pressed="${hab(d,i)}" aria-label="${n}: tamamlandı">${CK}</button><div><b>${n}</b><small>${m}</small></div>${dk&&d===today()&&!hab(d,i)?`<button class="btn" id="${c}s-${d}" data-a="read" data-v="${c}-${d}">${dk} dk başlat</button>`:''}${i===4?prbox(d):i===3?okbox(d):''}</div>`).join('')}</div>`;
 
 let openK='';
 
@@ -1966,6 +1975,8 @@ const ACT={
  qclose(){const f=Q.from||'calis';if(Q.end||!Q.A.some(a=>a!=null)&&!Q.re)Q=null;saveQ();go(f)},
  tick(v){const s=BY[v],o=sd(s).done;setS(s,{done:o?null:Date.now()});window.ajanda?.tap();if(!o&&T?.id===v){T=null;saveT();drawT()}render()},
  hat(v){put('y',{r:{[v]:!hon(v)}});render()},
+ kbitti(){const[i,o]=kit0()||[];if(!o?.n?.trim())return;put('y',{k:{[i]:{n:o.n.trim(),e:today()}}});render();toast('Tebrikler, bir kitap bitti!',()=>put('y',{k:{[i]:{e:null}}}))},
+ ksil(v){put('y',{k:{[v]:{x:1}}});render();toast('Listeden silindi.',()=>put('y',{k:{[v]:{x:null}}}))},
  hab(v){const[d,i]=v.split('|');put('d-'+d,{h:{[i]:!hab(d,i)}});if(T&&gt(T.id)?.[0]===+i&&T.id.slice(2)===d&&hab(d,i)){T=null;saveT();drawT()}render()},
  day(v){sel=clamp(add(sel,+v));render()},
  konu(v){openK=v;tab==='calis'?render():go('calis');setTimeout(()=>$('ks-'+v)?.scrollIntoView({block:'start'}),60)},
@@ -2018,6 +2029,7 @@ V.addEventListener('input',e=>{
   E.forEach((e,i)=>e.setAttribute('aria-invalid',!tam([a,b][i])||!sum));
   if(ok)put('q-'+ts.test,{[ts.tk]:{d:a,y:b}},800);$('kr-'+id).textContent=ok?tsum(ts):sum?'0 ile 30 arasında bir sayı yaz.':'Doğru ve yanlış toplamı 30’u geçemez. İki kutuyu da güncelle.';
  }
+ else if(x.okn){const[i,o]=kit0()||[],n=el.value;if(i||n.trim())put('y',{k:{[i||'k'+Date.now().toString(36)]:{n,...(o?.n?.trim()?{}:{b:today()})}}},800);$('okb').hidden=!n.trim()}
  else if(x.pr){
   const[d,q]=x.pr.split('|'),v=el.value.trim(),n=v===''?null:+v,ok=n===null||(Number.isInteger(n)&&n>=(q==='m'?1:0)&&n<=(q==='m'?180:20));el.setAttribute('aria-invalid',!ok);
   if(ok){put('d-'+d,{pr:{[q]:n},...(n===null?{}:{h:{4:true}})},800);if(n!==null)$('h-'+d+'-4')?.setAttribute('aria-pressed','true');dirty=true}
