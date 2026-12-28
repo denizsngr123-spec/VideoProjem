@@ -39,10 +39,14 @@ h1{font-size:28px;line-height:1.1;font-weight:800;letter-spacing:-.02em;text-wra
 #cd{text-align:right;line-height:1;flex:none;font-weight:700}
 #cd b{display:block;font-size:46px;font-weight:800;letter-spacing:-.04em;line-height:.9;margin-bottom:6px}
 #road{position:absolute;inset:0;width:100%;height:100%;cursor:pointer;touch-action:manipulation}
+#yazi{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;display:none}
+#yazi text{font-family:Nunito,sans-serif}
+[data-tab=bugun] .yz #yazi{display:block}
+[data-tab=bugun] .yz :is(h1,#sub,#cd){color:transparent}
 #road text{font:800 13px Nunito,sans-serif;fill:#2a2238}
 [data-tab=bugun] #sc{min-height:calc(352px + env(safe-area-inset-top,0px))}
 [data-tab=bugun] .hd{display:block}
-[data-tab=bugun] #cd{text-align:left;font-size:19px;margin-top:16px;text-shadow:0 1px 10px color-mix(in srgb,var(--soil) 75%,transparent),0 0 3px color-mix(in srgb,var(--soil) 55%,transparent)}
+[data-tab=bugun] #cd{text-align:left;font-size:19px;margin-top:16px;text-shadow:0 1px 10px color-mix(in srgb,var(--soil) 75%,transparent),0 0 3px color-mix(in srgb,var(--soil) 55%,transparent),var(--yg,0 0 0 transparent)}
 [data-tab=bugun] #cd b{font-size:clamp(112px,13vw,148px);line-height:.82;margin:0 0 10px -5px}
 [data-tab=bugun] #cd .w{font-size:72px;margin-left:-2px}
 @media(max-width:620px){[data-tab=bugun] #sc{min-height:calc(clamp(352px,95.500vw,410px) + env(safe-area-inset-top,0px))}[data-tab=bugun] #cd b{font-size:min(112px,28.500vw)}}
@@ -54,11 +58,17 @@ body:not(.dur) .isil{animation:isil 3.500s ease-in-out infinite alternate}
 body:not(.dur) .yag{animation:yag 6s linear infinite}
 body:not(.dur) .don{animation:don 80s linear infinite;transform-box:fill-box;transform-origin:center}
 body:not(.dur) .sis{animation:sis 20s ease-in-out infinite alternate}
+body:not(.dur) .dam{animation:dam 4s ease-in infinite}
+body:not(.dur) .par{animation:par 2.400s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+body:not(.dur) .sup{animation:sup 6s ease-in-out infinite}
 body:not(.dur) .kuy{animation:kuy 2.600s ease-in-out infinite alternate;transform-origin:-13px -4px}
 }
 @keyframes yag{from{transform:translateY(-30px)}to{transform:translate(14px,230px)}}
 @keyframes don{to{transform:rotate(360deg)}}
 @keyframes sis{from{transform:translateX(-34px)}to{transform:translateX(38px)}}
+@keyframes dam{0%,35%{transform:none;opacity:1}90%{opacity:.8}100%{transform:translateY(34px);opacity:0}}
+@keyframes par{0%,100%{transform:scale(.25);opacity:.2}50%{transform:none;opacity:1}}
+@keyframes sup{0%,30%{transform:translateX(-60%)}85%,100%{transform:translateX(130%)}}
 @keyframes kuy{from{transform:rotate(-9deg)}to{transform:rotate(12deg)}}
 @keyframes kay{from{transform:translateX(-16px)}to{transform:translateX(26px)}}
 @keyframes isil{to{opacity:.25}}
@@ -260,7 +270,7 @@ button.qb .a{font-size:18px;font-weight:600;line-height:1.45}
 <body data-tab="bugun">
 <header>
  <div id="sc"><svg id="road" role="img" aria-label="Çalışma penceresi"></svg>
- <div class="wrap hd"><div><h1>8 Mayıs'a giden yol</h1><p id="sub"></p></div><p id="cd"></p></div></div>
+ <div class="wrap hd"><div><h1>8 Mayıs'a giden yol</h1><p id="sub"></p></div><p id="cd"></p></div><svg id="yazi" aria-hidden="true"></svg></div>
  <div id="week"><div class="wrap" role="group" aria-label="Haftanın günleri"></div></div>
 </header>
 <nav aria-label="Bölümler">
@@ -1783,6 +1793,55 @@ function road(){
  S.innerHTML=o+'</g>';
  S.setAttribute('aria-label',`Çalışma penceresi: dışarıda 8 Mayıs bayrağına çıkan yol, masada ${nb} hafta kitabı. Biten her hafta bir kitap ekler.`);
 }
+// Üstteki yazılar da mevsime uyar: aralıkta ılık ışık, ocakta pus, şubatta kar, martta damla, nisanda damla ve parıltı, mayısta güneş.
+// Harflerin yeri tuvale çizilip okunur; kar üst kenarlara, damlalar harflerin içine gelir. Asıl yazı sayfada saydam durur, ekran okuyucu onu okur.
+const yc=document.createElement('canvas').getContext('2d',{willReadFrequently:true});
+function yazi(){
+ const S=$('yazi'),sc=$('sc'),mo=pd(sel).getMonth(),B=sc.getBoundingClientRect(),n1=n=>n.toFixed(1),dl=(n,a)=>`style="animation-delay:-${((performance.now()/1000+a)%n).toFixed(1)}s;animation-duration:${n}s"`;
+ let sd=7;const R=()=>(sd=sd*16807%2147483647)/2147483647;
+ const L=[document.querySelector('h1'),$('sub'),$('cd').firstChild,$('cd').lastChild].map((e,i)=>{
+  const g=document.createRange();g.selectNodeContents(e);const q=g.getClientRects(),c=getComputedStyle(e.nodeType===3?e.parentNode:e),z=parseFloat(c.fontSize),ls=parseFloat(c.letterSpacing)||0,t=e.textContent;
+  yc.font=`${c.fontWeight} ${z}px ${c.fontFamily}`;const m=yc.measureText('0'),a=m.fontBoundingBoxAscent,b=m.fontBoundingBoxDescent;
+  return{i,t,z,ls,w:c.fontWeight,n:q.length,f:yc.font,x:q[0]?.left-B.left,W:q[0]?.width,y:q[0]?.top-B.top+(q[0]?.height-a-b)/2+a}});
+ // Yazı satıra bölündüyse ya da ölçülemediyse düz yazı kalsın
+ if(L.some(l=>l.n!==1||!(l.y>0))){sc.classList.remove('yz');return}
+ const P=[['#fff','#fff','#ffdcae'],['#fff','#fff','#a9bfda'],['#fff','#d3defb','#a9bcf3'],['#fff','#e6f7f8','#a8d9df'],['#fff','#fff0f6','#ffbcd8'],['#fffef2','#ffec86','#ffc72e']][(mo+1)%12]||['#fff','#fff','#fff'];
+ const T=(l,a='')=>`<text x="${n1(l.x)}" y="${n1(l.y)}" font-size="${l.z}" font-weight="${l.w}" letter-spacing="${l.ls}" ${a}>${l.t}</text>`;
+ // Harfin üst kenarları, alt kenarları ve içindeki noktalar
+ const oku=l=>{
+  const k=l.z<60?3:1.500,h=l.z*1.300,w=l.W+l.z*.2,C=yc.canvas;C.width=w*k;C.height=h*k;yc.setTransform(k,0,0,k,0,0);yc.font=l.f;
+  [...l.t].forEach((c,i)=>yc.fillText(c,l.z*.1+yc.measureText(l.t.slice(0,i)).width+i*l.ls,l.z));
+  const D=yc.getImageData(0,0,C.width,C.height).data,on=(x,y)=>D[((y*k|0)*C.width+(x*k|0))*4+3]>120,ust=[],alt=[],px=x=>x+l.x-l.z*.1,py=y=>y+l.y-l.z,st=l.z<60?1:2;
+  for(let x=1;x<w-1;x+=st){let o=false,ilk=1;for(let y=0;y<h-1;y+=.7){const v=on(x,y);if(v&&!o){ust.push([px(x),py(y),x,ilk]);ilk=0}if(!v&&o)alt.push([px(x),py(y)]);o=v}}
+  const ic=(n,rr)=>{const O=[];for(let j=0;j<n*30&&O.length<n;j++){const x=R()*w,y=R()*h,a=rr*(.45+R()*.75);if(on(x,y)&&on(Math.max(0,x-a),y)&&on(Math.min(w-1,x+a),y)&&O.every(q=>Math.hypot(q[0]-px(x),q[1]-py(y))>(q[2]+a)*1.350))O.push([px(x),py(y),a])}return O};
+  return{ust,alt,ic,st}};
+ const drop=([x,y,a],c='')=>`<g ${c}><path d="M${n1(x)} ${n1(y-a*1.550)}q${n1(a*1.250)} ${n1(a*1.300)} ${n1(a)} ${n1(a*1.900)}a${n1(a)} ${n1(a)} 0 0 1${n1(-2*a)} 0q${n1(-a*.25)} ${n1(-a*.6)} ${n1(a)} ${n1(-a*1.900)}z" fill="url(#yz2)" stroke="${mo===3?'#b04a80':'#2f7d8f'}" stroke-opacity=".55" stroke-width=".7"/><circle cx="${n1(x-a*.32)}" cy="${n1(y+a*.05)}" r="${n1(a*.26)}" fill="#fff"/></g>`;
+ const star=(x,y,q,a)=>`<path class="par" ${dl(2+a%3*.5,a*.7)} d="M${n1(x)} ${n1(y-q)}q${n1(q*.12)} ${n1(q*.88)} ${n1(q)} ${n1(q)}q${n1(-q*.88)} ${n1(q*.12)} ${n1(-q)} ${n1(q)}q${n1(-q*.12)} ${n1(-q*.88)} ${n1(-q)} ${n1(-q)}q${n1(q*.88)} ${n1(-q*.12)} ${n1(q)} ${n1(-q)}z" fill="#fff"/>`;
+ let o=`<defs><linearGradient id="yz1" x1="${mo===4?1:0}" y1="0" x2="0" y2="1"><stop offset="${mo===0?.35:.12}" stop-color="${P[0]}"/><stop offset=".55" stop-color="${P[1]}"/><stop offset="1" stop-color="${P[2]}"/></linearGradient><linearGradient id="yz2" x1="0" y1="0" x2=".3" y2="1"><stop offset="0" stop-color="${mo===3?'#d879a8':'#3f94a8'}"/><stop offset="1" stop-color="${mo===3?'#fff1f7':'#e4fbff'}"/></linearGradient><linearGradient id="yz3"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><radialGradient id="yz4"><stop offset="0" stop-color="#e3ebf5" stop-opacity=".75"/><stop offset="1" stop-color="#e3ebf5" stop-opacity="0"/></radialGradient></defs>`;
+ const b=L[2],son=b.x+b.W;
+ if(mo===3){o+=`<clipPath id="yz6"><rect x="0" y="${n1(b.y-b.z*.95)}" width="${n1(son+8)}" height="${n1(b.z*1.250)}"/></clipPath><g clip-path="url(#yz6)" stroke="#fff" stroke-width="1.300" stroke-linecap="round" opacity=".5">${[...Array(16)].map((_,i)=>`<path class="yag" ${dl(1.3+i%4*.2,i*.37)} d="M${n1(i*61.8%(son+8))} ${n1(b.y-b.z*.95+i*47%b.z)}l2 11"/>`).join('')}</g>`}
+ o+=L.map(l=>T(l,l.i===1||l.i===3&&mo>0&&mo<4?`fill="${mo===4?'#fff3b8':l.i===3?(mo===1?'#e9eeff':P[1]):'#fff'}"`:'fill="url(#yz1)"')).join('');
+ if(mo===0)o+=`<g>${[[.25,.02,.55],[.7,-.06,.5],[.5,.12,.7]].map(([x,y,q],i)=>`<ellipse class="kay" ${dl(17+i*4,i*5)} cx="${n1(b.x+b.W*x)}" cy="${n1(b.y+b.z*y)}" rx="${n1(b.z*q)}" ry="${n1(b.z*.13)}" fill="url(#yz4)"/>`).join('')}</g>`;
+ for(const l of L){
+  if(l.i&1)continue;const buy=l.i===2,g=mo>0&&mo<4?oku(l):0;
+  if(mo===1){ // kar: üst kenarları izleyen kalın, yumuşak bir çizgi ve üstüne tümsekler
+   // En üstteki kenar kalın karlı; harfin içindeki kenarlar ince, küçük yazıda ise boş ki yazı okunsun
+   const kat=(K,w,a)=>{const seg=[];for(const p of K){const q=seg.find(q=>{const e=q[q.length-1];return p[2]-e[2]<=g.st+.01&&p[2]>e[2]&&Math.abs(p[1]-e[1])<g.st*(buy?1.300:.8)});q?q.push(p):seg.push([p])}
+    const U=seg.filter(q=>q.length*g.st>l.z*.08),yol=dy=>U.map(q=>'M'+q.filter((_,i)=>i%2===0||i===q.length-1).map(p=>n1(p[0])+' '+n1(p[1]+dy)).join('L')).join('');
+    const tum=buy?U.flatMap(q=>q.filter((_,i)=>i%Math.max(2,Math.round(l.z*.05/g.st))===1).map(p=>[p[0],p[1]+w*(R()*.55-.2),w*(.42+R()*.36)])):[];
+    const kar=dy=>`<path d="${yol(dy)}" fill="none" stroke-width="${n1(w)}" stroke-linecap="round" stroke-linejoin="round"/>${tum.map(([x,y,a])=>`<circle cx="${n1(x)}" cy="${n1(y+dy)}" r="${n1(a)}" stroke="none"/>`).join('')}`;
+    return`<g fill="#6f86cf" stroke="#6f86cf" opacity="${a}">${kar(w*.32)}</g><g fill="#fff" stroke="#fff">${kar(-w*.15)}</g>`};
+   o+=buy?kat(g.ust.filter(p=>!p[3]),l.z*.042,.6)+kat(g.ust.filter(p=>p[3]),l.z*.088,.7):kat(g.ust.filter(p=>p[3]),l.z*.1,.35)}
+  if(mo===2||mo===3){
+   o+=g.ic(buy?(mo===2?30:15):mo===2?8:5,buy?l.z*.034:1.300).map(p=>drop(p)).join('');
+   if(buy){const A=g.alt.filter(p=>p[1]>l.y-l.z*.12);for(let i=0;i<(mo===2?5:3)&&A.length;i++){const p=A[Math.floor(A.length*(i+.3+R()*.4)/(mo===2?5:3))];o+=drop([p[0],p[1]+3,l.z*.03],`class="dam" ${dl(3.4+i*.7,i*1.9)}`)}}}
+  if(mo===3)for(let i=0;i<(buy?8:4);i++){const p=g.ust[Math.floor(g.ust.length*(i+.5)/(buy?8:4))];if(p)o+=star(p[0],p[1]+l.z*.03,buy?l.z*(.06+i%3*.03):4+i%2*2,i+l.i)}
+ }
+ if(mo===4)o+=`<mask id="yz5" maskUnits="userSpaceOnUse" x="0" y="0" width="${n1(B.width)}" height="${n1(B.height)}">${T(L[0],'fill="#fff"')+T(b,'fill="#fff"')+T(L[3],'fill="#fff"')}</mask><g mask="url(#yz5)"><g transform="skewX(-18)"><rect class="sup" ${dl(6,0)} x="${n1(b.y*.33)}" y="0" width="${n1(Math.max(son,L[0].x+L[0].W)*.6)}" height="${n1(L[3].y+8)}" fill="url(#yz3)"/></g></g>${star(son-b.z*.1,b.y-b.z*.68,b.z*.2,1)+star(b.x+b.z*.1,b.y-b.z*.62,b.z*.09,2)+star(L[0].x+L[0].W-2,L[0].y-L[0].z*.62,8,4)}`;
+ S.innerHTML=o;sc.classList.add('yz');sc.style.setProperty('--yg',mo===4?'0 0 22px #ffd93b99':'0 0 0 transparent');
+}
+document.fonts?.addEventListener?.('loadingdone',()=>{if(tab==='bugun')yazi()});
+
 /* Mevsim havası: ekranın önündeki tuvalde kar, yağmur, taç yaprağı ya da polen ve kelebek.
    z derinliktir: yakındakiler iri, hızlı ve net olur. Bir kısmı kartların üstüne konar. */
 let fxOn=mem.get('ags-fx')!==false,fxId=0;
@@ -1899,7 +1958,7 @@ function render(){
  $('cd').innerHTML=n>0?`<b>${n}</b>gün kaldı`:n===0?'<b class="w">AGS</b>bugün':'<b class="w">Bitti</b>geçmiş olsun';
  for(const a of document.querySelectorAll('nav a'))a.hash==='#'+({soru:'calis'}[tab]||tab)?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');
  V.innerHTML=VIEW[tab]();
- if(tab==='bugun'){strip();road()}live();
+ if(tab==='bugun'){strip();road();yazi()}live();
  if(f)$(f)?.focus({preventScroll:true});
  clearTimeout(pt);pt=setTimeout(planN,800);
 }
@@ -2069,7 +2128,7 @@ V.addEventListener('input',e=>{
 V.addEventListener('toggle',e=>{const kk=e.target.dataset?.k;if(kk)openK=e.target.open?kk:openK===kk?'':openK;const n=+e.target.dataset?.e;if(n)openE=e.target.open?n:openE===n?0:openE},true);
 const route=()=>{const h=location.hash.slice(1);tab=h==='soru'&&!Q?'calis':VIEW[h]?h:'bugun';render();scrollTo(0,0)};
 addEventListener('hashchange',route);
-let rw=innerWidth;addEventListener('resize',()=>{if(innerWidth!==rw){rw=innerWidth;foot();tab==='bugun'?road():live()}});
+let rw=innerWidth;addEventListener('resize',()=>{if(innerWidth!==rw){rw=innerWidth;foot();tab==='bugun'?(road(),yazi()):live()}});
 // Gün dönümü ve "şimdi" bilgisi
 let mark='';const clock=()=>{const t=today(),k=t+onDay(t).map(o=>when(o.s)).join();if(k!==mark){if(mark&&mark.slice(0,10)!==t&&sel===clamp(mark.slice(0,10)))sel=clamp(t);if(mark)later();mark=k}};
 setInterval(clock,20000);document.addEventListener('visibilitychange',()=>{if(document.hidden){clearTimeout(ft);flush()}else{clock();planN()}});
