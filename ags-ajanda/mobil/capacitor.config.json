@@ -1,0 +1,11 @@
+{
+  "appId": "com.agsajanda.app",
+  "appName": "AGS Ajanda",
+  "webDir": "www",
+  "backgroundColor": "#1f6fe0",
+  "ios": { "contentInset": "never" },
+  "plugins": {
+    "SystemBars": { "style": "DARK", "insetsHandling": "css", "initialViewportFitValueHint": "cover" },
+    "LocalNotifications": { "smallIcon": "ic_stat_ajanda", "iconColor": "#1F6FE0", "presentationOptions": ["sound", "banner", "list"] }
+  }
+}
