@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>AGS çalışma ajandası</title>
-<meta name="claude:search" content="AGS sınavı için 24 Aralık 2026 – 8 Mayıs 2027 arası 20 haftalık çalışma ajandası uygulaması. Günlük oturumlar işaretlenir, süre tutulur, kaçan oturum başka güne taşınır; deneme puanları, yanlış defteri, alışkanlıklar ve ders ilerlemesi izlenir. 43 konunun her biri için bilgi kartı, doğru/yanlış ve mini deneme soruları var. Üstte 8 Mayıs'a akan 135 günlük nehir ve yelkenli, büyük geri sayım ve hafta şeridi var; sayfa aya göre kış, bahar ve yaz olur; kar, yağmur, taç yaprağı ve kelebek animasyonu var. Study planner, exam tracker, countdown.">
+<meta name="claude:search" content="AGS sınavı için 24 Aralık 2026 – 8 Mayıs 2027 arası 20 haftalık çalışma ajandası uygulaması. Günlük oturumlar işaretlenir, süre tutulur, kaçan oturum başka güne taşınır; deneme puanları, yanlış defteri, alışkanlıklar ve ders ilerlemesi izlenir. 43 konunun her biri için bilgi kartı, doğru/yanlış ve mini deneme soruları var. Üstte mevsimi ve 8 Mayıs'a çıkan yolu gösteren bir çalışma penceresi, kedi, biten haftaların kitapları, büyük geri sayım ve hafta şeridi var; sayfa aya göre kış, bahar ve yaz olur; kar, yağmur, taç yaprağı ve kelebek animasyonu var. Study planner, exam tracker, countdown.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <link rel="stylesheet" href="fonts.css">
 <link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-192.png">
@@ -28,7 +28,7 @@ label input,label select,label textarea{margin-top:4px;color:var(--ink);font-wei
 [hidden]{display:none!important}
 .wrap{max-width:1200px;margin:auto;padding-inline:max(16px,3vw)}
 
-/* Üst alan: mevsime göre değişen dağ manzarası. Sahne renkleri TEMA'dan gelir. */
+/* Üst alan: penceresinde mevsim değişen çalışma odası. Sahne renkleri TEMA'dan gelir. */
 header{background:var(--sky);color:#fff}
 body::before{content:'';position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--sky);z-index:4}
 #sc{position:relative;padding-top:env(safe-area-inset-top,0px)}
@@ -45,21 +45,19 @@ h1{font-size:28px;line-height:1.1;font-weight:800;letter-spacing:-.02em;text-wra
 [data-tab=bugun] #cd{text-align:left;font-size:19px;margin-top:16px;text-shadow:0 1px 10px color-mix(in srgb,var(--soil) 75%,transparent),0 0 3px color-mix(in srgb,var(--soil) 55%,transparent)}
 [data-tab=bugun] #cd b{font-size:clamp(112px,13vw,148px);line-height:.82;margin:0 0 10px -5px}
 [data-tab=bugun] #cd .w{font-size:72px;margin-left:-2px}
+@media(max-width:620px){[data-tab=bugun] #sc{min-height:calc(clamp(352px,95.500vw,410px) + env(safe-area-inset-top,0px))}[data-tab=bugun] #cd b{font-size:min(112px,28.500vw)}}
 @media(max-width:350px){[data-tab=bugun] h1{font-size:23px}[data-tab=bugun] #sub{font-size:13px}[data-tab=bugun] #cd b{font-size:92px}}
 #fx{position:fixed;inset:0;width:100%;height:100%;z-index:3;pointer-events:none}
 @media(prefers-reduced-motion:no-preference){
 body:not(.dur) .kay{animation:kay 26s ease-in-out infinite alternate}
 body:not(.dur) .isil{animation:isil 3.500s ease-in-out infinite alternate}
-body:not(.dur) .don{animation:don 90s linear infinite;transform-box:fill-box;transform-origin:center}
-body:not(.dur) .tut{animation:tut 5s ease-out infinite;transform-box:fill-box;transform-origin:center}
-body:not(.dur) .akis{animation:akis 5s linear infinite}
-body:not(.dur) .sal{animation:sal 3.200s ease-in-out infinite alternate}}
-@keyframes akis{to{stroke-dashoffset:-80}}
-@keyframes sal{from{transform:rotate(-3deg) translateY(.8px)}to{transform:rotate(3deg) translateY(-.8px)}}
+body:not(.dur) .yag{animation:yag 6s linear infinite}
+body:not(.dur) .kuy{animation:kuy 2.600s ease-in-out infinite alternate;transform-origin:-13px -4px}
+}
+@keyframes yag{from{transform:translateY(-30px)}to{transform:translate(14px,230px)}}
+@keyframes kuy{from{transform:rotate(-9deg)}to{transform:rotate(12deg)}}
 @keyframes kay{from{transform:translateX(-16px)}to{transform:translateX(26px)}}
 @keyframes isil{to{opacity:.25}}
-@keyframes don{to{transform:rotate(360deg)}}
-@keyframes tut{from{opacity:0}25%{opacity:.6}to{opacity:0;transform:translate(12px,-26px) scale(2.200)}}
 #week{background:var(--soil)}
 #week .wrap{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;padding-block:10px 12px}
 #week button{color:#fff;padding:7px 0 9px;border-radius:14px;display:grid;justify-items:center;gap:1px;line-height:1.15;font-size:13px}
@@ -257,7 +255,7 @@ button.qb .a{font-size:18px;font-weight:600;line-height:1.45}
 </head>
 <body data-tab="bugun">
 <header>
- <div id="sc"><svg id="road" role="img" aria-label="8 Mayıs bayrağına akan 135 günlük nehir: tamamlanan her gün suda bir ışık, yelkenli bugünkü yerin"></svg>
+ <div id="sc"><svg id="road" role="img" aria-label="Çalışma penceresi"></svg>
  <div class="wrap hd"><div><h1>8 Mayıs'a giden yol</h1><p id="sub"></p></div><p id="cd"></p></div></div>
  <div id="week"><div class="wrap" role="group" aria-label="Haftanın günleri"></div></div>
 </header>
@@ -1709,55 +1707,62 @@ function foot(){
  +(mo>1&&mo<5?[.13,.27,.36,.44,.55,.74,.84].map((x,i)=>flower(x,[16,12,18][i%3],{2:['#fff','#c9a4f5','#fff3a0'],3:['#ff9ec4','#fff','#ff5c74'],4:['#ff4b3e','#fff','#ffd93b']}[mo][i%3])).join(''):'');
 }
 let pts=[];
-// 8 Mayıs'a akan nehir: her ışık bir gün. Koordinatlar alanın oranıdır; üstteki çentik payı ayrıca eklenir.
-const SU={11:['#35537f','#5d84b5'],0:['#16336f','#3d6fbd'],1:['#7fa8e0','#bcd7fa'],2:['#1f7f8c','#54b7ba'],3:['#3a7fae','#83c1de'],4:['#1583c4','#5cc4ec']};
+// Çalışma penceresi: dışarıda mevsim ve 8 Mayıs tepesine çıkan yol, masada biten haftaların kitapları. Çizim 390×374'lük bir sahneye göredir; geniş ekranda pencere enlenir.
 function road(){
  const S=$('road'),W=S.clientWidth,H0=S.clientHeight;if(!W)return;
- const top=parseFloat(getComputedStyle($('sc')).paddingTop)||0,H=H0-top,big=W>620,X=x=>x*W,Y=y=>top+y*H,B=Y(1),hz=Y(.52);
- const mo=pd(sel).getMonth(),T=TEMA[mo],snow=mo===11||mo<2,rgb=(p,a,b)=>`color-mix(in srgb,${a} ${p}%,${b})`,poly=(L,c)=>`<path d="M${L.map(([x,y])=>X(x).toFixed(1)+' '+Y(y).toFixed(1)).join('L')}Z" fill="${c}"/>`;
- const{fir,round,flower}=flora(T,mo,X,B),dly=n=>`style="animation-delay:-${(performance.now()/1000%n).toFixed(1)}s;animation-duration:${n}s"`,hot='#ffb52e';
- S.setAttribute('viewBox',`0 0 ${W} ${H0}`);
- // Akarsuyun orta çizgisi; ufka yaklaştıkça su daralır, günler sıkışır
- const K=(big?[[-.03,.95],[.14,.94],[.4,.93],[.68,.91],[.84,.85],[.66,.775],[.42,.725],[.46,.672],[.64,.64],[.74,.602],[.69,.57],[.65,.545],[.68,.52]]:[[-.08,.96],[.12,.952],[.4,.942],[.7,.912],[.85,.845],[.62,.775],[.36,.725],[.42,.672],[.66,.64],[.79,.602],[.7,.57],[.63,.545],[.68,.52]]).map(([x,y])=>[X(x),Y(y)]),N=540;
- let d='M'+K[0];for(let i=0;i<K.length-1;i++){const[a,b,c,e]=[K[i-1]||K[i],K[i],K[i+1],K[i+2]||K[i+1]];d+=`C${b[0]+(c[0]-a[0])/6} ${b[1]+(c[1]-a[1])/6} ${c[0]-(e[0]-b[0])/6} ${c[1]-(e[1]-b[1])/6} ${c}`}
- S.innerHTML=`<path d="${d}" fill="none"/>`;
- const path=S.firstChild,L=path.getTotalLength(),P=[...Array(N+1)].map((_,j)=>path.getPointAtLength(L*j/N)),wy=y=>Math.max(0,(y-hz)/(B-hz)),j0=P.findIndex(p=>p.x>=Math.max(34,X(.075))),cum=[0];
- if(j0<0)return void setTimeout(road,200); // tarayıcı yolu henüz ölçemedi
- for(let j=j0;j<N;j++)cum.push(cum[j-j0]+1/(wy(P[j].y)*.75+.25));
- const t=today(),n=t<=START?0:t>=EXAM?135:Math.round((pd(t)-pd(START))/864e5);
- let j=0;pts=[...Array(136)].map((_,i)=>{while(j<N-j0&&cum[j]<cum[N-j0]*i/135)j++;const p=P[j+j0];return[p.x,p.y,add(START,i)]});
- const rib=(k,c,o=1,m=0)=>{const l=[],r=[];P.forEach((p,j)=>{const w=(wy(p.y)*(big?30:25)+1.800)*k+m*wy(p.y),a=P[Math.max(0,j-3)],b=P[Math.min(N,j+3)],q=Math.hypot(b.x-a.x,b.y-a.y)||1,nx=-(b.y-a.y)/q*w*1.500,ny=(b.x-a.x)/q*w*.8;l.push((p.x+nx).toFixed(1)+' '+(p.y+ny).toFixed(1));r.unshift((p.x-nx).toFixed(1)+' '+(p.y-ny).toFixed(1))});return`<path d="M${l.concat(r).join('L')}Z" fill="${c}" opacity="${o}"/>`};
- const wat=SU[mo],land={11:'#f2dfe2',0:'#c8d7f2',1:'#f3f5ff'}[mo]||T.rock,sr=(mo===4?.72:.85)*(big?60:46),cx=X(.68),cy=Y(.43);
- const cloud=(x,y,k)=>`<g transform="translate(${X(x)} ${Y(y)}) scale(${k})" opacity="${mo===4?.92:mo===0?.2:.42}"><g class="kay" ${dly(20+x*20)} fill="#fff"><path d="M-34 8a9 9 0 0 1 3-17 14 14 0 0 1 25-7 11 11 0 0 1 18 5 9.500 9.500 0 0 1 14 9.500 5 5 0 0 1 0 9.500z"/></g></g>`;
- const field=(a,b,c,e,q,o=1)=>`<path d="M0 ${Y(a)}Q${X(.25)} ${Y(b)} ${X(.52)} ${Y(c)}T${W} ${Y(e)}V${B}H0z" fill="${q}" opacity="${o}"/>`;
- const tree=(x,y,h,i)=>mo===3&&i%2?round(x,h*1.100,'#ef86b3','#ffc4dc',Y(y)):mo===4&&i%2?round(x,h*1.100,'#1f7a40','#46a357',Y(y)):fir(x,h,Y(y)),grove=L=>L.map((q,i)=>tree(...q,i)).join('');
- let out=`<defs><radialGradient id="gl" gradientUnits="userSpaceOnUse" cx="${cx}" cy="${Y(.5)}" r="${Math.max(W*.62,H*.9)}"><stop offset="0" stop-color="${T.glow}"/><stop offset=".5" stop-color="${T.mid}"/><stop offset="1" stop-color="${T.sky}"/></radialGradient></defs><rect width="${W}" height="${H0}" fill="url(#gl)"/>`;
- if(!mo)out+=[[.06,.1],[.13,.3],[.2,.06],[.27,.2],[.34,.09],[.42,.34],[.47,.13],[.55,.26],[.6,.07],[.66,.17],[.92,.12],[.97,.27],[.88,.05],[.38,.4],[.8,.2]].map(([x,y],i)=>`<circle cx="${X(x)}" cy="${Y(y)}" r="${i%3?1.200:2}" fill="#fff" ${i%2?`class="isil" ${dly(2.5+i%4)}`:''}/>`).join('');
- out+=mo===4?`<g class="don" ${dly(90)} stroke="${T.sun}" stroke-width="5" stroke-linecap="round">${[...Array(12)].map((_,i)=>{const g=i*Math.PI/6,a=sr+8,b=sr+(i%2?15:21);return`<path d="M${cx+a*Math.cos(g)} ${cy+a*Math.sin(g)}L${cx+b*Math.cos(g)} ${cy+b*Math.sin(g)}"/>`}).join('')}</g>`:`<circle cx="${cx}" cy="${cy}" r="${sr*1.500}" fill="${T.sun}" opacity=".18"/>`;
- out+=`<circle cx="${cx}" cy="${cy}" r="${sr}" fill="${T.sun}"/>${mo?'':`<g fill="#dbe6f7"><circle cx="${cx-sr*.35}" cy="${cy-sr*.3}" r="${sr*.17}"/><circle cx="${cx+sr*.25}" cy="${cy-sr*.55}" r="${sr*.1}"/><circle cx="${cx+sr*.35}" cy="${cy-sr*.05}" r="${sr*.12}"/></g>`}${cloud(.9,.2,big?1.300:.8)}${cloud(.55,.3,big?.9:.5)}${big?cloud(.42,.14,1.100):''}`;
- // Uzak dağlar, kışın ve erken baharda zirveleri karlı
- out+=poly([[0,.44],[.1,.36],[.2,.42],[.33,.33],[.46,.46],[.56,.5],[.7,.51],[.82,.43],[.92,.35],[1,.4],[1,.6],[0,.6]],T.far)+(snow||mo===2?poly([[.33,.33],[.39,.39],[.345,.375],[.32,.4],[.28,.365]],'#ffffffc9')+poly([[.1,.36],[.14,.39],[.105,.385],[.08,.4],[.055,.395]],'#ffffffc9')+poly([[.92,.35],[.965,.39],[.925,.38],[.9,.41],[.87,.395]],'#ffffffc9'):'');
- out+=field(.5,.47,.525,.49,snow?rgb(18,land,T.far):T.hill)+grove([[.33,.565,14],[.39,.56,11],[.86,.555,13],[.92,.56,15],[.97,.565,14]])+field(big?.73:.675,big?.68:.635,.655,.615,rgb(72,land,snow?T.far:T.hill))+field(.8,.76,.82,.78,land);
- out+=rib(1.100,rgb(50,T.soil,land),.5,1.500)+rib(1,wat[0])+rib(.64,wat[1],.55);
- // Akıntı: suyun üstünde kayan ince parıltılar
- out+=[[.45,1.6,.5],[-.45,1.2,.4]].map(([k,w,o],i)=>{const l=P.map((p,j)=>{const a=P[Math.max(0,j-3)],b=P[Math.min(N,j+3)],q=Math.hypot(b.x-a.x,b.y-a.y)||1,z=(wy(p.y)*25+1)*k;return(p.x-(b.y-a.y)/q*z*1.500).toFixed(1)+' '+(p.y+(b.x-a.x)/q*z*.8).toFixed(1)});return`<path d="M${l.slice(0,430).join('L')}" class="akis" fill="none" stroke-width="${w}" stroke-linecap="round" stroke-dasharray="${i?'9 31':'14 26'}" opacity="${o}" ${dly(i?6.5:5)}/>`}).join('').replaceAll('<path','<path stroke="#fff"');
- out+=grove([...(big?[[.03,.76,34],[.2,.76,30],[.235,.745,24]]:[[.05,.72,26],[.12,.735,31],[.19,.72,24]]),[.95,.72,30],[.885,.7,25],[.03,.9,big?44:38],[.5,.862,25],[.555,.868,31]]);
- // Kıyıdaki mevsim ayrıntısı
- const ox=X(big?.175:.2),oy=Y(.875);
- out+={11:()=>[5,3.700].map((n,i)=>`<circle cx="${ox+9.500}" cy="${oy-46}" r="${3+i}" fill="#fff" opacity=".45" class="tut" ${dly(n)}/>`).join('')+`<path d="M${ox+7} ${oy-32}v-9h5v13z" fill="${T.soil}"/><path d="M${ox-16} ${oy}v-19h32v19z" fill="#4a1a2c"/><path d="M${ox} ${oy-37}l22 18.500h-44z" fill="#fff" stroke="#d9bcc4"/><path d="M${ox-9} ${oy-14}h8v7h-8zM${ox+3} ${oy-14}h8v14h-8z" fill="#ffd166"/>`,
-  0:()=>`<path d="M${ox-19} ${oy}a19 18 0 0 1 38 0z" fill="#eef4ff" stroke="#9db6de"/><path d="M${ox-17} ${oy-8}h34M${ox-11} ${oy-15}h22M${ox-6} ${oy-8}v-7M${ox+6} ${oy-8}v-7" stroke="#b3c8e8" fill="none"/><path d="M${ox-7} ${oy}a7 8 0 0 1 14 0z" fill="#24407c"/>`,
-  1:()=>`<g fill="#fff" stroke="#a9b5e6" stroke-width="1"><circle cx="${ox}" cy="${oy-9}" r="11"/><circle cx="${ox}" cy="${oy-25}" r="8"/></g><path d="M${ox-7} ${oy-20}q7 4 14 0l1 3q-8 4-16 0zM${ox+4} ${oy-18}l5 9-4 1-4-9z" fill="#d63a40"/><path d="M${ox-8} ${oy-31}h16v-2h-4v-8h-8v8h-4z" fill="${T.soil}"/><circle cx="${ox-3}" cy="${oy-26}" r="1.200" fill="${T.soil}"/><circle cx="${ox+3}" cy="${oy-26}" r="1.200" fill="${T.soil}"/><path d="M${ox} ${oy-24.500}l8 2-8 1z" fill="#f08a24"/>`
- }[mo]?.()||[[.1,.86],[.16,.885],[.22,.86],[.28,.88],[.25,.8],[.42,.85],[.47,.88],[.93,.94],[.97,.965]].map(([x,y],i)=>flower(x,[9,12,10][i%3],{2:['#fff','#c9a4f5','#fff3a0'],3:['#ff5c74','#ffd166','#ff9ec4'],4:['#ff4b3e','#fff','#ffd93b']}[mo][i%3],Y(y))).join('');
- // Günler: tamamlananlar suda ışık olur, yarım kalanlar solgun yanar
- let ring='',signs='';
- for(let i=135;i--;){
-  const[x,y,day]=pts[i],z=.3+wy(y)*.95,os=onDay(day),k=os.filter(o=>o.x.done).length,full=k&&k===os.length;
-  out+=k?`<ellipse cx="${x}" cy="${y}" rx="${9*z}" ry="${5*z}" fill="${hot}" opacity="${full?.5:.25}"/><ellipse cx="${x}" cy="${y}" rx="${(full?3.300:2.600)*z}" ry="${(full?2.400:1.800)*z}" fill="${full?'#ffe89a':'#ffc985'}"/>`:`<ellipse cx="${x}" cy="${y}" rx="${1.900*z}" ry="${1.300*z}" fill="#fff" opacity="${i<n?.4:.7}"/>`;
-  if(day===sel&&day!==t)ring=`<ellipse cx="${x}" cy="${y}" rx="${8*z+3}" ry="${5.500*z+3}" fill="none" stroke="#fff" stroke-width="2.500"/>`;
-  if(i&&pd(day).getDate()===1)signs+=`<g transform="translate(${x+(wy(y)*30+9)*(x>X(.55)?-1:1)} ${y-wy(y)*17-1}) scale(${.64+wy(y)*.5})"><path d="M0 2v-12" stroke="#6b3f1e" stroke-width="3"/><rect x="-17" y="-26" width="34" height="18" rx="4" fill="${i<=n?'#ffd166':'#fff'}" stroke="#6b3f1e" stroke-width="1.500"/><text y="-12.500" text-anchor="middle">${mon(day)[3]}</text></g>`;
- }
- const[fx,fy]=pts[135],[bx,by]=pts[n],bk=(.5+wy(by)*.75)*(big?1.150:1);
- S.innerHTML=out+signs+`<g transform="translate(${fx} ${fy+1}) scale(${big?1:.8})"><path d="M0 0v-30" stroke="#fff" stroke-width="2.500" stroke-linecap="round"/><path d="M1-30q8-4 14 0t12 0v14q-6 4-12 0t-14 0z" fill="#e8433f" stroke="#fff" stroke-width="1.200"/></g>${ring}<g transform="translate(${bx} ${by}) scale(${bk})"><ellipse cy="5" rx="30" ry="8" fill="${hot}" opacity=".45" class="isil" ${dly(2.7)}/><ellipse cy="5" rx="24" ry="4.500" fill="#0b2344" opacity=".3"/><g id="yelken" class="sal" ${dly(6.4)}><path d="M1-34v32" stroke="#6b3f1e" stroke-width="2.200"/><path d="M3-33Q21-20 20-6H3z" fill="#fff"/><path d="M-1-29Q-13-17-14-6h13z" fill="#ffd166"/><path d="M-20-3H22Q18 7 11 7H-11Q-17 6-20-3z" fill="#d8433b"/><path d="M-20-3H22L21-.2H-19z" fill="#fff"/></g></g>`;
+ const top=parseFloat(getComputedStyle($('sc')).paddingTop)||0,big=W>620,k=Math.min(W/390,(H0-top)/372),oy=H0-374*k,pad=Math.max(16,W*.03),en=Math.min(W,1200);
+ const ox=big?(W+en)/2-pad-386*k:W-390*k,lx=big?(W-en)/2+pad-12*k+(W>860?115:0):0,ww=big?Math.max(160,Math.min(470,W*.4/k)):160,wx=372-ww,wy=88,wh=194,s=ww/160,X=x=>wx+(x-212)*s;
+ const mo=pd(sel).getMonth(),T=TEMA[mo],kr=mo===11||mo<2,f1=n=>n.toFixed(1),mx=(p,a,b)=>`color-mix(in srgb,${a} ${p}%,${b})`,now=performance.now()/1000,dly=(n,a=0)=>`style="animation-delay:-${((now+a)%n).toFixed(1)}s;animation-duration:${n}s"`;
+ const{fir,flower}=flora({...T,soil:'#24564c'},mo,x=>x,0),{round}=flora({...T,soil:'#6b4226'},mo,x=>x,0);
+ // Hafta hafta biten oturum oranı. Hepsi bitince ya da yarısı bitmiş hafta geçince masaya bir kitap eklenir
+ const t=today(),HF=[...Array(20)].map((_,i)=>{const L=A.filter(o=>o.s.h&&weekOf(o.e)===i+1),q=L.length?L.filter(o=>o.x.done).length/L.length:0;return{q,b:q===1||q>=.5&&weekOf(t)>i+1}}),nb=HF.filter(h=>h.b).length;
+ const yay=`M${wx} ${wy+wh}V${wy+80}a${ww/2} 80 0 0 1 ${ww} 0V${wy+wh}z`,cloud=(x,y,q,o,a)=>`<g transform="translate(${X(x)} ${y}) scale(${q})" opacity="${o}"><g class="kay" ${dly(26,a)}><path fill="#fff" d="M-34 8a9 9 0 0 1 3-17 14 14 0 0 1 25-7 11 11 0 0 1 18 5 9.500 9.500 0 0 1 14 9.500 5 5 0 0 1 0 9.500z"/></g></g>`;
+ let o=`<defs><linearGradient id="rd1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${T.sky}"/><stop offset="1" stop-color="${mx(72,T.mid,T.sky)}"/></linearGradient><linearGradient id="rd2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${T.mid}"/><stop offset=".62" stop-color="${T.glow}"/></linearGradient><radialGradient id="rd3"><stop offset="0" stop-color="#ffe08a" stop-opacity=".6"/><stop offset="1" stop-color="#ffe08a" stop-opacity="0"/></radialGradient><clipPath id="rd4"><path d="${yay}"/></clipPath><pattern id="rd5" width="54" height="108" patternUnits="userSpaceOnUse"><path d="M13 23l3 4-3 4-3-4zM40 77l3 4-3 4-3-4z" fill="#fff" opacity=".07"/></pattern></defs><rect width="${W}" height="${H0}" fill="url(#rd1)"/><rect width="${W}" height="${H0}" fill="url(#rd5)"/><g transform="translate(${f1(ox)} ${f1(oy)}) scale(${k.toFixed(4)})">`;
+ // Dışarısı
+ const [z1,z2]=kr?['#fff','#dfe5f6']:{2:['#9ed48c','#6cb573'],3:['#8fcf73','#62aa5c'],4:['#a5d957','#6cb848']}[mo],sx=X(318),yer=d=>`<g transform="translate(${wx-212*s} 0) scale(${s} 1)">${d}</g>`;
+ o+=`<g clip-path="url(#rd4)"><rect x="${wx}" y="${wy}" width="${ww}" height="${wh}" fill="url(#rd2)"/>${mo?'':[[236,130],[262,112],[300,106],[340,140],[250,160],[322,122]].map(([x,y],i)=>`<circle cx="${X(x)}" cy="${y}" r="${i%2?1:1.700}" fill="#fff" class="isil" ${dly(2.5+i%3)}/>`).join('')}
+ <circle cx="${sx}" cy="150" r="32" fill="${T.sun}" opacity=".13"/><circle cx="${sx}" cy="150" r="25" fill="${T.sun}" opacity=".2"/><circle cx="${sx}" cy="150" r="18" fill="${T.sun}"/>${mo?'':`<g fill="#d5e2f6"><circle cx="${sx-6}" cy="145" r="3"/><circle cx="${sx+5}" cy="141" r="1.800"/><circle cx="${sx+5}" cy="154" r="2.500"/></g>`}${cloud(256,146,.5,.75,0)}${cloud(350,122,.4,.6,9)}${big?cloud(292,120,.6,.6,16):''}`;
+ o+=yer(`<path d="M212 208L240 178 262 200 292 170 326 206 352 186 380 204V290H212z" fill="${mx(75,T.far,T.glow)}"/>${kr||mo===2?'<path d="M292 170l14 15-7-2-7 6-6-6-7 3zM240 178l11 12-6-2-6 5-5-5-5 2z" fill="#fff" opacity=".9"/>':''}<path d="M212 226Q250 208 296 214T380 200V290H212z" fill="${z2}"/>`);
+ const tree=(x,y,h,i)=>kr||mo===2||!i?fir(X(x),h,y):mo===3?round(X(x),h,'#f08db8','#ffd3e4',y):round(X(x),h,'#23783c','#63b85a',y);
+ o+=tree(228,226,20,0)+tree(362,214,18,0)+tree(346,218,20,1)+(big?tree(262,222,22,1)+tree(270,221,16,0):'')+`<g transform="translate(${X(236)} 236) scale(.8)"><path d="M-10 0v-12h20V0z" fill="#8c3b2f"/><path d="M-14-10L0-22 14-10z" fill="${kr?'#fff':'#c9433f'}"/><path d="M-6-8h5v5h-5zM2-8h5v8H2z" fill="#ffd166"/></g>`+yer(`<path d="M212 246Q262 226 312 238T380 230V290H212z" fill="${z1}"/>`);
+ // 135 günlük yol; her nokta üç gün, çalışılan günler ışıklı
+ const Y=[[268,288],[300,268],[330,256],[300,244],[272,238],[286,228],[312,222],[322,214],[314,206]].map(([x,y])=>[X(x),y]),P=[];
+ for(let i=0;i<Y.length-1;i++){const[a,b,c,e]=[Y[i-1]||Y[i],Y[i],Y[i+1],Y[i+2]||Y[i+1]],q=(j,u)=>.5*(2*b[j]+(c[j]-a[j])*u+(2*a[j]-5*b[j]+4*c[j]-e[j])*u*u+(3*b[j]-a[j]-3*c[j]+e[j])*u**3);for(let u=0;u<20;u++)P.push([q(0,u/20),q(1,u/20)])}P.push(Y.at(-1));
+ const l=[],h=[],yz=y=>(y-206)/82,at=i=>P[Math.min(P.length-1,Math.round((1-(1-i/135)**1.25)*(P.length-1)))],n=Math.max(0,Math.min(135,diff(START,t))),DN=new Set(A.filter(o=>o.x.done&&o.s.h).map(o=>o.e));
+ P.forEach(([x,y])=>{const w=1.2+yz(y)*9*Math.min(1.500,s);l.push(f1(x-w)+' '+f1(y));h.unshift(f1(x+w)+' '+f1(y+w*.28))});
+ o+=`<path d="M${l.concat(h).join('L')}z" fill="${kr?'#c79a86':'#f0d9a8'}"/>`;
+ for(let i=0;i<135;i+=3){const[x,y]=at(i),q=.7+yz(y)*1.500,on=[0,1,2].some(j=>DN.has(add(START,i+j)));o+=`<circle cx="${f1(x)}" cy="${f1(y+q)}" r="${f1(q*(on?1.150:.8))}" fill="${on?'#ffb52e':'#fff'}" ${on?'stroke="#fff6cf" stroke-width=".6"':'opacity=".85"'}/>`}
+ pts=[...Array(136)].map((_,i)=>{const[x,y]=at(i);return[ox+x*k,oy+y*k,add(START,i)]});
+ const[bx,by]=at(135),[gx,gy]=at(n),[qx,qy]=at(Math.max(0,Math.min(135,diff(START,sel))));
+ o+=`<g transform="translate(${bx} ${by}) scale(.72)"><path d="M0 0v-32" stroke="#fff" stroke-width="2.600" stroke-linecap="round"/><path d="M1-32q8-4 14 0t12 0v15q-6 4-12 0t-14 0z" fill="#e8433f" stroke="#fff" stroke-width="1.200"/></g>`+tree(228,276,38,1)+tree(358,272,44,0)+tree(340,280,24,1)+(big?tree(250,284,46,0)+tree(240,280,30,1)+tree(366,284,30,1):'');
+ if(!kr)o+=[[246,280,9],[254,285,8],[304,284,9],[318,280,8],[236,287,8],...(big?[[262,280,9],[310,288,9],[328,284,8],[348,286,9]]:[])].map(([x,y,h],i)=>flower(X(x),h,{2:['#fff','#c9a4f5'],3:['#ff9ec4','#fff'],4:['#ff4b3e','#ffd93b']}[mo][i%2],y)).join('');
+ if(sel!==t)o+=`<ellipse cx="${f1(qx)}" cy="${f1(qy+1)}" rx="${f1(5+yz(qy)*5)}" ry="${f1(3.5+yz(qy)*3)}" fill="none" stroke="#d63a40" stroke-width="2"/>`;
+ o+=`<circle cx="${f1(gx)}" cy="${f1(gy-6)}" r="13" fill="#ffd166" opacity=".45" class="isil" ${dly(2.7)}/><g transform="translate(${f1(gx)} ${f1(gy+1)}) scale(${f1(.55+yz(gy)*.6)})"><path d="M-4 0l1-8h6l1 8z" fill="#2a2238"/><path d="M-6-6q0-13 6-13t6 13z" fill="#e2453f"/><path d="M-8-15h5v9h-5z" fill="#2f5aa3"/><circle cy="-22" r="5" fill="#f6cfae"/><path d="M-6-22a6 6 0 0 1 12 0z" fill="${kr?'#ffd166':'#4a2a20'}"/>${kr?'<circle cy="-28.500" r="2" fill="#fff"/>':''}</g>`;
+ // Pencerenin dışında yağan
+ if(mo!==4)o+=[...Array(Math.round((mo===2?16:mo===3?9:20)*Math.min(2,s)))].map((_,i)=>{const x=f1(wx+i*37%ww),y=wy+i*53%wh,d=mo===2?1.2+i%3*.3:mo===3?9+i%5:6+i%4,a=`class="yag" ${dly(d,i*.9)}`;return mo===2?`<path d="M${x} ${y}l1.500 8" stroke="#d7f3ff" stroke-width="1.200" opacity=".7" ${a}/>`:mo===3?`<g ${a}><ellipse cx="${x}" cy="${y}" rx="2.600" ry="1.600" transform="rotate(${i*40} ${x} ${y})" fill="#ffb7d2"/></g>`:`<circle cx="${x}" cy="${y}" r="${1+i%3*.6}" fill="#fff" opacity=".9" ${a}/>`}).join('');
+ const nv=Math.round(ww/80),cr='#fff4e3',cg='#d9b48f';
+ o+=`<path d="${[...Array(nv-1)].map((_,i)=>`M${f1(wx+(i+1)*ww/nv)} ${wy}v${wh}`).join('')}M${wx} ${wy+80}h${ww}" stroke="${cr}" stroke-width="4.500"/></g><path d="${yay}" fill="none" stroke="${cg}" stroke-width="12"/><path d="${yay}" fill="none" stroke="${cr}" stroke-width="8"/><path d="M${wx-14} 281h${ww+28}v9h${-ww-28}z" fill="${cr}"/><path d="M${wx-14} 290h${ww+28}v3h${-ww-28}z" fill="${cg}"/>${kr?`<path d="M${wx+3} 280q14-12 36-7 18-5 34 7zM${wx+ww-52} 280q18-13 49-10v10z" fill="#fff"/>`:''}`;
+ // Haftalık ampuller
+ const sw=Math.round(ww/80),gn=ww+15,tel=u=>[wx-6+u*gn,70+Math.sin(u*sw%1*Math.PI)*17];
+ o+=`<path d="M${[...Array(sw*24+1)].map((_,i)=>{const[x,y]=tel(i/sw/24);return f1(x)+' '+f1(i%24?y-1:69)}).join('L')}" fill="none" stroke="#2a2238" stroke-width="1.300"/>`+HF.map(({q},i)=>{const[x,y]=tel((i+.5)/20);return`${q?`<circle cx="${f1(x)}" cy="${f1(y+5)}" r="7" fill="#ffc64a" opacity="${(.2+q*.4).toFixed(2)}"/>`:''}<path d="M${f1(x-1.3)} ${f1(y-1)}h2.600v3h-2.600z" fill="#2a2238"/><ellipse cx="${f1(x)}" cy="${f1(y+5)}" rx="2.700" ry="3.500" fill="${q?'#ffe89a':'#ffffff66'}"/>`}).join('');
+ // Masa
+ const x0=-ox/k-2,x1=(W-ox)/k+2,LX=(lx-ox)/k;
+ o+=`<path d="M${x0} 334H${x1}V390H${x0}z" fill="#8a5236"/><path d="M${x0} 330H${x1}v9H${x0}z" fill="#b97a4e"/><path d="M${x0} 356q${(x1-x0)*.24}-6 ${(x1-x0)/2} 0t${(x1-x0)/2}-2" stroke="#74432c" stroke-width="1.500" fill="none"/><g transform="translate(${f1(LX)} 0)">`;
+ for(let i=0;i<nb;i++){const y=331-(i%10+1)*8.6,w=54-i*7%13,x=(i<10?14:74)+i*5%7;o+=`<rect x="${x}" y="${f1(y)}" width="${w}" height="7.900" rx="1.800" fill="${['#e2453f','#2f5aa3','#ffb52e','#2f7d6b','#7c4deb','#cb3d85'][i%6]}"/><path d="M${x+7} ${f1(y+1)}v6M${x+w-8} ${f1(y+1)}v6" stroke="#fff" opacity=".6" stroke-width="1.600"/>`}
+ o+=`<g transform="translate(${nb>10?184:nb?122:64} 331)"><ellipse cy="1" rx="42" ry="4" fill="#00000030"/><path d="M0-3Q-18-13-38-6V2Q-18-4 0 4 18-4 38 2V-6Q18-13 0-3z" fill="#2f5aa3"/><path d="M0-5Q-18-15-36-8V0Q-18-6 0 2 18-6 36 0V-8Q18-15 0-5z" fill="#fffdf6"/><path d="M0-5V2M-30-7q14-4 25 2M-30-4q14-4 25 2M30-7q-14-4-25 2M30-4q-14-4-25 2" stroke="#c9b9a6" fill="none"/></g></g>`;
+ // Hedef notu, kalemlik ve kedi
+ o+=`<g transform="translate(${wx-49} 236) rotate(-4)"><path d="M-22-16h48v42h-48z" fill="#00000026"/><path d="M-24-19h48v42h-48z" fill="#fff3c4"/><circle cy="-17" r="3.200" fill="#e2453f"/><text y="-2" text-anchor="middle">Hedef</text><text y="17" text-anchor="middle" style="font-size:19px">${num(cfg().b)}</text></g><g transform="translate(${wx+50} 331)"><path d="M-6-20l-5-20 4-1 5 21zM0-20l1-24h4l-1 24zM6-20l7-16 3 2-6 15z" fill="#ffb52e"/><path d="M-11-40l1-5 3 4zM1-44l2-5 2 5zM13-36l5-4-2 6z" fill="#4a2a20"/><path d="M-10 0l-2-23h24L10 0z" fill="#2f7d6b"/><path d="M-11.500-17h23l-.4 4h-22.200z" fill="#fff" opacity=".4"/></g>
+ <g transform="translate(${wx+20} 281)"><g class="kuy" ${dly(5.2)}><path d="M-13-4q-15 2-15 16 0 9 7 9" fill="none" stroke="#e58a35" stroke-width="5" stroke-linecap="round"/></g><path d="M-16 0q-2-25 14-27 15 3 13 27z" fill="#f29a45"/><circle cx="1" cy="-31" r="11" fill="#f29a45"/><path d="M-9-35l-1-12 9 6zM11-35l2-12-9 6z" fill="#f29a45"/><path d="M-7.500-38l-.5-5 4 3zM9.500-38l1-5-4.500 3z" fill="#ffd3b0"/><path d="M-1-42v5M3-42v5M-15-15h6M-14-9h6M11-13H6" stroke="#cf7424" stroke-width="2" stroke-linecap="round"/><path d="M-5-31q2 2.500 4 0M4-31q2 2.500 4 0" stroke="#4a2a20" stroke-width="1.400" fill="none" stroke-linecap="round"/><path d="M0-27.500h3l-1.500 2z" fill="#4a2a20"/></g>`;
+ // Masadaki mevsim eşyası: aralık ve şubatta kahve, ocakta mum, martta fidan, nisanda bahar dalı, mayısta limonata
+ const mug=(c,d)=>`<path d="M-15 0l-1-24h26L9 0z" fill="${c}"/><path d="M9-20q12-1 11 8T8-5" fill="none" stroke="${c}" stroke-width="4"/>${d}<ellipse cx="-3" cy="-24" rx="13" ry="3" fill="#5a2a1a"/>${[-7,1].map((x,i)=>`<path d="M${x}-30q-5-6 0-12t0-12" stroke="#fff" stroke-width="2" fill="none" opacity=".6" class="isil" ${dly(3+i)}/>`).join('')}`;
+ o+=`<circle cx="348" cy="300" r="52" fill="url(#rd3)" class="isil" ${dly(4)}/><g transform="translate(348 331)">${{11:()=>mug('#d63a40','<path d="M-13-13l3-4 3 4 3-4 3 4 3-4 3 4 2-3" stroke="#fff" stroke-width="1.600" fill="none"/>'),
+  0:()=>`<path d="M-12 0v-26h24V0z" fill="#fff4e3"/><path d="M-12-26q12 7 24 0v5q-3 6-5 0-4 8-7 1-5 5-7-1-3 3-5-1z" fill="#fff"/><path d="M0-26v-6" stroke="#4a2a20" stroke-width="1.600"/><path d="M0-50q9 10 0 18-9-8 0-18z" fill="#ffb52e" class="isil" ${dly(1.8)}/><path d="M0-43q4 6 0 10-4-4 0-10z" fill="#fff6cf"/>`,
+  1:()=>mug('#7c4deb','<path d="M-3-6l-7-7q-1-6 4-5l3 3 3-3q5-1 4 5z" fill="#fff"/>'),
+  2:()=>`<path d="M-13 0l-4-20h34l-4 20z" fill="#d9774a"/><path d="M-19-20h38v-6h-38z" fill="#c2613a"/><path d="M0-26v-24M0-38q-14 1-16-12 14-1 16 12zM0-44q13 0 15-13-14 0-15 13z" fill="#4fa84f" stroke="#2f7d3b" stroke-width="1.600"/>`,
+  3:()=>`<path d="M-8 0q-8-14 1-22v-6H7v6q9 8 1 22z" fill="#8fdcf2" opacity=".9"/><path d="M0-14q-2-24-16-38M0-16q2-26 15-40M0-16v-46" stroke="#6b4226" stroke-width="2" fill="none"/>${[[-16,-52],[-10,-42],[-5,-32],[15,-56],[9,-44],[4,-33],[0,-62],[0,-48]].map(([x,y],i)=>`<g fill="${i%2?'#ff9ec4':'#ffd3e4'}">${[0,72,144,216,288].map(g=>`<circle cx="${f1(x+3*Math.sin(g/57.3))}" cy="${f1(y-3*Math.cos(g/57.3))}" r="2.700"/>`).join('')}</g><circle cx="${x}" cy="${y}" r="1.700" fill="#ffd93b"/>`).join('')}`,
+  4:()=>`<path d="M10-24L18-46l5-2" stroke="#e2453f" stroke-width="2.600" fill="none"/><path d="M-13 0l-4-34h34l-4 34z" fill="#fff" opacity=".45"/><path d="M-12.500-2l-2.800-25h30.600L12.500-2z" fill="#ffd93b"/><path d="M-8-22h9v8h-9zM2-14h8v7H2z" fill="#fff" opacity=".65"/><circle cx="-15" cy="-35" r="9" fill="#fff2a0" stroke="#f2b90c" stroke-width="2"/><path d="M-15-42v14M-22-35h14M-20-40l10 10M-10-40l-10 10" stroke="#f2b90c"/>`}[mo]()}</g>`;
+ S.innerHTML=o+'</g>';
+ S.setAttribute('aria-label',`Çalışma penceresi: dışarıda 8 Mayıs bayrağına çıkan yol, masada ${nb} kitap. Biten her hafta bir kitap ekler.`);
 }
 /* Mevsim havası: ekranın önündeki tuvalde kar, yağmur, taç yaprağı ya da polen ve kelebek.
    z derinliktir: yakındakiler iri, hızlı ve net olur. Bir kısmı kartların üstüne konar. */
@@ -1818,6 +1823,7 @@ function fxStart(){
   }
   g.globalAlpha=1;
   sp=sp.filter(o=>(o[2]+=d*3.600)<1);for(const[x,y,a]of sp){g.strokeStyle=y<hb||dark?`rgba(255,255,255,${.6*(1-a)})`:`rgba(52,104,120,${.5*(1-a)})`;g.lineWidth=1.200;g.beginPath();g.ellipse(x,y,2+a*6,.8+a*1.800,0,Math.PI,6.283);g.stroke();g.beginPath();g.arc(x-3-a*4,y-5*Math.sin(a*3.140),.8,0,7);g.arc(x+3+a*5,y-7*Math.sin(a*3.140),.8,0,7);g.fillStyle=g.strokeStyle;g.fill()}
+  if(tab==='bugun'&&hb>0)g.clearRect(0,0,W,hb); // üst alan evin içi: kar ve yağmur pencerenin dışında kalır
   for(const b of fly){ // kelebekler kanat çırparak dolaşır
    b.t+=d;b.a+=(Math.sin(b.t*.9)+Math.sin(b.t*2.300)*.8)*d*1.400;const v=34+18*Math.sin(b.t*1.700);b.x+=Math.cos(b.a)*v*d;b.y+=(Math.sin(b.a)*v*.7+Math.sin(b.t*7)*16)*d-ds*.8;
    if(b.x>W+30)b.x=-25;else if(b.x<-30)b.x=W+25;if(b.y>H+30)b.y=-25;else if(b.y<-30)b.y=H+25;
