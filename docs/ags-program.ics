@@ -4,13 +4,12 @@ PRODID:-//AGS ajanda//TR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:2026-12-24-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20261224T160000
 DTEND:20261224T180000
 SUMMARY:Eğitim Bilimleri: Eğitimin Temelleri (1/2)
-DESCRIPTION:17.15–18.00 konu testi\, 30 soru. Konu: Eğitim Bilimleri de
- rs notları\, Sabri Zahit. Soru: Eğitim Bilimleri soru bankası\, Sabri 
- Zahit
+DESCRIPTION:17.15–18.00 konu testi. Konu: Eğitim Bilimleri ders notlar
+ ı\, Sabri Zahit. Soru: Eğitim Bilimleri soru bankası\, Sabri Zahit
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -19,12 +18,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-24-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20261224T220000
 DTEND:20261225T000000
 SUMMARY:Tarih: İslamiyet öncesi Türk tarihi
-DESCRIPTION:23.15–24.00 konu testi\, 30 soru. Konu: Tarih ders notları\
- , Ramazan Yetgin. Soru: Tarih soru bankası\, Ramazan Yetgin
+DESCRIPTION:23.15–24.00 konu testi. Konu: Tarih ders notları\, Ramazan 
+ Yetgin. Soru: Tarih soru bankası\, Ramazan Yetgin
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -33,13 +32,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-25-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20261225T160000
 DTEND:20261225T180000
 SUMMARY:Eğitim Bilimleri: Eğitimin Temelleri (2/2)
-DESCRIPTION:17.15–18.00 konu testi\, 30 soru. Konu: Eğitim Bilimleri de
- rs notları\, Sabri Zahit. Soru: Eğitim Bilimleri soru bankası\, Sabri 
- Zahit
+DESCRIPTION:17.15–18.00 konu testi. Konu: Eğitim Bilimleri ders notlar
+ ı\, Sabri Zahit. Soru: Eğitim Bilimleri soru bankası\, Sabri Zahit
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -48,13 +46,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-25-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20261225T220000
 DTEND:20261226T000000
 SUMMARY:Sayısal: Sayılar ve basamaklar (1/2)
-DESCRIPTION:23.15–24.00 konu testi\, 30 soru. Konu: Sayısal Yetenek der
- s notları\, Şenol Aydın. Soru: Sayısal Yetenek soru bankası\, Şenol
-  Aydın
+DESCRIPTION:23.15–24.00 konu testi. Konu: Sayısal Yetenek ders notları
+ \, Şenol Aydın. Soru: Sayısal Yetenek soru bankası\, Şenol Aydın
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -63,13 +60,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20261226T120000
 DTEND:20261226T140000
 SUMMARY:Sözel: Sözcükte anlam
-DESCRIPTION:13.15–14.00 konu testi\, 30 soru. Konu: Sözel Yetenek ders 
- notları\, Kadir Gümüş. Soru: Sözel Yetenek soru bankası\, Kadir Gü
- müş
+DESCRIPTION:13.15–14.00 konu testi. Konu: Sözel Yetenek ders notları\,
+  Kadir Gümüş. Soru: Sözel Yetenek soru bankası\, Kadir Gümüş
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -78,12 +74,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20261226T200000
 DTEND:20261226T220000
 SUMMARY:Mevzuat: Anayasa: genel yapı ve ilkeler
-DESCRIPTION:21.15–22.00 konu testi\, 30 soru. Konu: Mevzuat ders notlar
- ı\, Erdal Kesekler. Soru: Mevzuat soru bankası\, Erdal Kesekler
+DESCRIPTION:21.15–22.00 konu testi. Konu: Mevzuat ders notları\, Erdal 
+ Kesekler. Soru: Mevzuat soru bankası\, Erdal Kesekler
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -92,7 +88,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-5@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20261226T220000
 DTEND:20261226T230000
 SUMMARY:Sözel: Mantık seti: sözel ve sayısal
@@ -106,7 +102,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20261227T120000
 DTEND:20261227T140000
 SUMMARY:Haftalık tekrar: bu haftanın EB konuları
@@ -118,7 +114,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20261227T200000
 DTEND:20261227T220000
 SUMMARY:Yanlış defteri + mantık seti
@@ -130,7 +126,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-5@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20261227T220000
 DTEND:20261227T230000
 SUMMARY:Ek soru
@@ -143,13 +139,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-28-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20261228T160000
 DTEND:20261228T180000
 SUMMARY:Eğitim Bilimleri: Gelişim Psikolojisi (1/5)
-DESCRIPTION:17.15–18.00 konu testi\, 30 soru. Konu: Eğitim Bilimleri de
- rs notları\, Ayşegül Aldemir. Soru: Eğitim Bilimleri soru bankası\, 
- Ayşegül Aldemir
+DESCRIPTION:17.15–18.00 konu testi. Konu: Eğitim Bilimleri ders notlar
+ ı\, Ayşegül Aldemir. Soru: Eğitim Bilimleri soru bankası\, Ayşegül
+  Aldemir
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -158,13 +154,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-28-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20261228T220000
 DTEND:20261229T000000
 SUMMARY:Sayısal: Sayılar ve basamaklar (2/2)
-DESCRIPTION:23.15–24.00 konu testi\, 30 soru. Konu: Sayısal Yetenek der
- s notları\, Şenol Aydın. Soru: Sayısal Yetenek soru bankası\, Şenol
-  Aydın
+DESCRIPTION:23.15–24.00 konu testi. Konu: Sayısal Yetenek ders notları
+ \, Şenol Aydın. Soru: Sayısal Yetenek soru bankası\, Şenol Aydın
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -173,13 +168,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20261229T160000
 DTEND:20261229T180000
 SUMMARY:Eğitim Bilimleri: Gelişim Psikolojisi (2/5)
-DESCRIPTION:17.15–18.00 konu testi\, 30 soru. Konu: Eğitim Bilimleri de
- rs notları\, Ayşegül Aldemir. Soru: Eğitim Bilimleri soru bankası\, 
- Ayşegül Aldemir
+DESCRIPTION:17.15–18.00 konu testi. Konu: Eğitim Bilimleri ders notlar
+ ı\, Ayşegül Aldemir. Soru: Eğitim Bilimleri soru bankası\, Ayşegül
+  Aldemir
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -188,13 +183,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20261229T220000
 DTEND:20261230T000000
 SUMMARY:Sözel: Deyim\, atasözü\, söz sanatları
-DESCRIPTION:23.15–24.00 konu testi\, 30 soru. Konu: Sözel Yetenek ders 
- notları\, Kadir Gümüş. Soru: Sözel Yetenek soru bankası\, Kadir Gü
- müş
+DESCRIPTION:23.15–24.00 konu testi. Konu: Sözel Yetenek ders notları\,
+  Kadir Gümüş. Soru: Sözel Yetenek soru bankası\, Kadir Gümüş
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -203,13 +197,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20261230T160000
 DTEND:20261230T180000
 SUMMARY:Eğitim Bilimleri: Gelişim Psikolojisi (3/5)
-DESCRIPTION:17.15–18.00 konu testi\, 30 soru. Konu: Eğitim Bilimleri de
- rs notları\, Ayşegül Aldemir. Soru: Eğitim Bilimleri soru bankası\, 
- Ayşegül Aldemir
+DESCRIPTION:17.15–18.00 konu testi. Konu: Eğitim Bilimleri ders notlar
+ ı\, Ayşegül Aldemir. Soru: Eğitim Bilimleri soru bankası\, Ayşegül
+  Aldemir
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -218,12 +212,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20261230T220000
 DTEND:20261231T000000
 SUMMARY:Mevzuat: Temel hak ve ödevler\, eğitim hakkı
-DESCRIPTION:23.15–24.00 konu testi\, 30 soru. Konu: Mevzuat ders notlar
- ı\, Erdal Kesekler. Soru: Mevzuat soru bankası\, Erdal Kesekler
+DESCRIPTION:23.15–24.00 konu testi. Konu: Mevzuat ders notları\, Erdal 
+ Kesekler. Soru: Mevzuat soru bankası\, Erdal Kesekler
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -232,13 +226,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-31-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20261231T160000
 DTEND:20261231T180000
 SUMMARY:Eğitim Bilimleri: Gelişim Psikolojisi (4/5)
-DESCRIPTION:17.15–18.00 konu testi\, 30 soru. Konu: Eğitim Bilimleri de
- rs notları\, Ayşegül Aldemir. Soru: Eğitim Bilimleri soru bankası\, 
- Ayşegül Aldemir
+DESCRIPTION:17.15–18.00 konu testi. Konu: Eğitim Bilimleri ders notlar
+ ı\, Ayşegül Aldemir. Soru: Eğitim Bilimleri soru bankası\, Ayşegül
+  Aldemir
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -247,13 +241,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-31-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20261231T220000
 DTEND:20270101T000000
 SUMMARY:Coğrafya: Türkiye'nin konumu
-DESCRIPTION:23.15–24.00 konu testi\, 30 soru. Konu: Türkiye Coğrafyas
- ı ders notları\, Bayram Meral. Soru: Türkiye Coğrafyası soru bankas
- ı\, Bayram Meral
+DESCRIPTION:23.15–24.00 konu testi. Konu: Türkiye Coğrafyası ders not
+ ları\, Bayram Meral. Soru: Türkiye Coğrafyası soru bankası\, Bayram 
+ Meral
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -262,13 +256,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-01-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270101T160000
 DTEND:20270101T180000
 SUMMARY:Eğitim Bilimleri: Gelişim Psikolojisi (5/5)
-DESCRIPTION:17.15–18.00 konu testi\, 30 soru. Konu: Eğitim Bilimleri de
- rs notları\, Ayşegül Aldemir. Soru: Eğitim Bilimleri soru bankası\, 
- Ayşegül Aldemir
+DESCRIPTION:17.15–18.00 konu testi. Konu: Eğitim Bilimleri ders notlar
+ ı\, Ayşegül Aldemir. Soru: Eğitim Bilimleri soru bankası\, Ayşegül
+  Aldemir
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -277,13 +271,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-01-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270101T220000
 DTEND:20270102T000000
 SUMMARY:Sayısal: Bölünebilme\, EBOB-EKOK
-DESCRIPTION:23.15–24.00 konu testi\, 30 soru. Konu: Sayısal Yetenek der
- s notları\, Şenol Aydın. Soru: Sayısal Yetenek soru bankası\, Şenol
-  Aydın
+DESCRIPTION:23.15–24.00 konu testi. Konu: Sayısal Yetenek ders notları
+ \, Şenol Aydın. Soru: Sayısal Yetenek soru bankası\, Şenol Aydın
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -292,13 +285,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-02-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270102T120000
 DTEND:20270102T140000
 SUMMARY:Sözel: Cümlede anlam (1/2)
-DESCRIPTION:13.15–14.00 konu testi\, 30 soru. Konu: Sözel Yetenek ders 
- notları\, Kadir Gümüş. Soru: Sözel Yetenek soru bankası\, Kadir Gü
- müş
+DESCRIPTION:13.15–14.00 konu testi. Konu: Sözel Yetenek ders notları\,
+  Kadir Gümüş. Soru: Sözel Yetenek soru bankası\, Kadir Gümüş
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -307,12 +299,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-02-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270102T200000
 DTEND:20270102T220000
 SUMMARY:Tarih: Türk-İslam devletleri
-DESCRIPTION:21.15–22.00 konu testi\, 30 soru. Konu: Tarih ders notları\
- , Ramazan Yetgin. Soru: Tarih soru bankası\, Ramazan Yetgin
+DESCRIPTION:21.15–22.00 konu testi. Konu: Tarih ders notları\, Ramazan 
+ Yetgin. Soru: Tarih soru bankası\, Ramazan Yetgin
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -321,7 +313,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-02-5@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270102T220000
 DTEND:20270102T230000
 SUMMARY:Sözel: Mantık seti: sözel ve sayısal
@@ -335,7 +327,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-03-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270103T120000
 DTEND:20270103T140000
 SUMMARY:Haftalık tekrar: bu haftanın konuları
@@ -347,7 +339,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-03-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270103T200000
 DTEND:20270103T230000
 SUMMARY:Deneme 1 (süre tutarak) + ilk analiz
@@ -360,13 +352,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-04-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270104T160000
 DTEND:20270104T180000
 SUMMARY:Eğitim Bilimleri: Öğretim Teknolojileri (1/2)
-DESCRIPTION:17.15–18.00 konu testi\, 30 soru. Konu: Eğitim Bilimleri de
- rs notları\, Sabri Zahit. Soru: Eğitim Bilimleri soru bankası\, Sabri 
- Zahit
+DESCRIPTION:17.15–18.00 konu testi. Konu: Eğitim Bilimleri ders notlar
+ ı\, Sabri Zahit. Soru: Eğitim Bilimleri soru bankası\, Sabri Zahit
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -375,13 +366,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-04-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270104T220000
 DTEND:20270105T000000
 SUMMARY:Sayısal: Kesirler\, üslü ve köklü sayılar (1/3)
-DESCRIPTION:23.15–24.00 konu testi\, 30 soru. Konu: Sayısal Yetenek der
- s notları\, Şenol Aydın. Soru: Sayısal Yetenek soru bankası\, Şenol
-  Aydın
+DESCRIPTION:23.15–24.00 konu testi. Konu: Sayısal Yetenek ders notları
+ \, Şenol Aydın. Soru: Sayısal Yetenek soru bankası\, Şenol Aydın
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -390,13 +380,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-05-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270105T160000
 DTEND:20270105T180000
 SUMMARY:Eğitim Bilimleri: Öğretim Teknolojileri (2/2)
-DESCRIPTION:17.15–18.00 konu testi\, 30 soru. Konu: Eğitim Bilimleri de
- rs notları\, Sabri Zahit. Soru: Eğitim Bilimleri soru bankası\, Sabri 
- Zahit
+DESCRIPTION:17.15–18.00 konu testi. Konu: Eğitim Bilimleri ders notlar
+ ı\, Sabri Zahit. Soru: Eğitim Bilimleri soru bankası\, Sabri Zahit
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -405,13 +394,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-05-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270105T220000
 DTEND:20270106T000000
 SUMMARY:Sözel: Cümlede anlam (2/2)
-DESCRIPTION:23.15–24.00 konu testi\, 30 soru. Konu: Sözel Yetenek ders 
- notları\, Kadir Gümüş. Soru: Sözel Yetenek soru bankası\, Kadir Gü
- müş
+DESCRIPTION:23.15–24.00 konu testi. Konu: Sözel Yetenek ders notları\,
+  Kadir Gümüş. Soru: Sözel Yetenek soru bankası\, Kadir Gümüş
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -420,13 +408,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-06-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270106T160000
 DTEND:20270106T180000
 SUMMARY:Eğitim Bilimleri: Öğrenme Psikolojisi (1/5)
-DESCRIPTION:17.15–18.00 konu testi\, 30 soru. Konu: Eğitim Bilimleri de
- rs notları\, Ayşegül Aldemir. Soru: Eğitim Bilimleri soru bankası\, 
- Ayşegül Aldemir
+DESCRIPTION:17.15–18.00 konu testi. Konu: Eğitim Bilimleri ders notlar
+ ı\, Ayşegül Aldemir. Soru: Eğitim Bilimleri soru bankası\, Ayşegül
+  Aldemir
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -435,12 +423,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-06-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270106T220000
 DTEND:20270107T000000
 SUMMARY:Mevzuat: İnsan hakları hukuku
-DESCRIPTION:23.15–24.00 konu testi\, 30 soru. Konu: Mevzuat ders notlar
- ı\, Erdal Kesekler. Soru: Mevzuat soru bankası\, Erdal Kesekler
+DESCRIPTION:23.15–24.00 konu testi. Konu: Mevzuat ders notları\, Erdal 
+ Kesekler. Soru: Mevzuat soru bankası\, Erdal Kesekler
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -449,13 +437,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-07-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270107T160000
 DTEND:20270107T180000
 SUMMARY:Eğitim Bilimleri: Öğrenme Psikolojisi (2/5)
-DESCRIPTION:17.15–18.00 konu testi\, 30 soru. Konu: Eğitim Bilimleri de
- rs notları\, Ayşegül Aldemir. Soru: Eğitim Bilimleri soru bankası\, 
- Ayşegül Aldemir
+DESCRIPTION:17.15–18.00 konu testi. Konu: Eğitim Bilimleri ders notlar
+ ı\, Ayşegül Aldemir. Soru: Eğitim Bilimleri soru bankası\, Ayşegül
+  Aldemir
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -464,13 +452,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-07-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270107T220000
 DTEND:20270108T000000
 SUMMARY:Coğrafya: Yer şekilleri
-DESCRIPTION:23.15–24.00 konu testi\, 30 soru. Konu: Türkiye Coğrafyas
- ı ders notları\, Bayram Meral. Soru: Türkiye Coğrafyası soru bankas
- ı\, Bayram Meral
+DESCRIPTION:23.15–24.00 konu testi. Konu: Türkiye Coğrafyası ders not
+ ları\, Bayram Meral. Soru: Türkiye Coğrafyası soru bankası\, Bayram 
+ Meral
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -479,13 +467,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-08-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270108T160000
 DTEND:20270108T180000
 SUMMARY:Eğitim Bilimleri: Öğrenme Psikolojisi (3/5)
-DESCRIPTION:17.15–18.00 konu testi\, 30 soru. Konu: Eğitim Bilimleri de
- rs notları\, Ayşegül Aldemir. Soru: Eğitim Bilimleri soru bankası\, 
- Ayşegül Aldemir
+DESCRIPTION:17.15–18.00 konu testi. Konu: Eğitim Bilimleri ders notlar
+ ı\, Ayşegül Aldemir. Soru: Eğitim Bilimleri soru bankası\, Ayşegül
+  Aldemir
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -494,13 +482,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-08-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270108T220000
 DTEND:20270109T000000
 SUMMARY:Sayısal: Kesirler\, üslü ve köklü sayılar (2/3)
-DESCRIPTION:23.15–24.00 konu testi\, 30 soru. Konu: Sayısal Yetenek der
- s notları\, Şenol Aydın. Soru: Sayısal Yetenek soru bankası\, Şenol
-  Aydın
+DESCRIPTION:23.15–24.00 konu testi. Konu: Sayısal Yetenek ders notları
+ \, Şenol Aydın. Soru: Sayısal Yetenek soru bankası\, Şenol Aydın
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -509,13 +496,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-09-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270109T120000
 DTEND:20270109T140000
 SUMMARY:Sözel: Anlatımın oluşması (1/3)
-DESCRIPTION:13.15–14.00 konu testi\, 30 soru. Konu: Sözel Yetenek ders 
- notları\, Kadir Gümüş. Soru: Sözel Yetenek soru bankası\, Kadir Gü
- müş
+DESCRIPTION:13.15–14.00 konu testi. Konu: Sözel Yetenek ders notları\,
+  Kadir Gümüş. Soru: Sözel Yetenek soru bankası\, Kadir Gümüş
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -524,12 +510,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-09-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270110T150000
 DTEND:20270110T170000
 SUMMARY:Mevzuat: 1739 Millî Eğitim Temel Kanunu (1/2)
-DESCRIPTION:16.15–17.00 konu testi\, 30 soru. Konu: Mevzuat ders notlar
- ı\, Erdal Kesekler. Soru: Mevzuat soru bankası\, Erdal Kesekler
+DESCRIPTION:16.15–17.00 konu testi. Konu: Mevzuat ders notları\, Erdal 
+ Kesekler. Soru: Mevzuat soru bankası\, Erdal Kesekler
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -538,7 +524,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-09-5@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270110T170000
 DTEND:20270110T180000
 SUMMARY:Sözel: Mantık seti: sözel ve sayısal
@@ -552,7 +538,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-10-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270110T120000
 DTEND:20270110T140000
 SUMMARY:Haftalık tekrar: bu haftanın EB konuları
@@ -564,7 +550,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-10-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270110T200000
 DTEND:20270110T220000
 SUMMARY:Yanlış defteri + mantık seti
@@ -576,7 +562,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-10-5@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270110T220000
 DTEND:20270110T230000
 SUMMARY:Ek soru
@@ -589,13 +575,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-11-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270111T160000
 DTEND:20270111T180000
 SUMMARY:Eğitim Bilimleri: Öğrenme Psikolojisi (4/5)
-DESCRIPTION:17.15–18.00 konu testi\, 30 soru. Konu: Eğitim Bilimleri de
- rs notları\, Ayşegül Aldemir. Soru: Eğitim Bilimleri soru bankası\, 
- Ayşegül Aldemir
+DESCRIPTION:17.15–18.00 konu testi. Konu: Eğitim Bilimleri ders notlar
+ ı\, Ayşegül Aldemir. Soru: Eğitim Bilimleri soru bankası\, Ayşegül
+  Aldemir
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -604,13 +590,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-11-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270111T220000
 DTEND:20270112T000000
 SUMMARY:Sayısal: Kesirler\, üslü ve köklü sayılar (3/3)
-DESCRIPTION:23.15–24.00 konu testi\, 30 soru. Konu: Sayısal Yetenek der
- s notları\, Şenol Aydın. Soru: Sayısal Yetenek soru bankası\, Şenol
-  Aydın
+DESCRIPTION:23.15–24.00 konu testi. Konu: Sayısal Yetenek ders notları
+ \, Şenol Aydın. Soru: Sayısal Yetenek soru bankası\, Şenol Aydın
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -619,13 +604,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-12-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270112T160000
 DTEND:20270112T180000
 SUMMARY:Eğitim Bilimleri: Öğrenme Psikolojisi (5/5)
-DESCRIPTION:17.15–18.00 konu testi\, 30 soru. Konu: Eğitim Bilimleri de
- rs notları\, Ayşegül Aldemir. Soru: Eğitim Bilimleri soru bankası\, 
- Ayşegül Aldemir
+DESCRIPTION:17.15–18.00 konu testi. Konu: Eğitim Bilimleri ders notlar
+ ı\, Ayşegül Aldemir. Soru: Eğitim Bilimleri soru bankası\, Ayşegül
+  Aldemir
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -634,13 +619,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-12-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270112T220000
 DTEND:20270113T000000
 SUMMARY:Sözel: Anlatımın oluşması (2/3)
-DESCRIPTION:23.15–24.00 konu testi\, 30 soru. Konu: Sözel Yetenek ders 
- notları\, Kadir Gümüş. Soru: Sözel Yetenek soru bankası\, Kadir Gü
- müş
+DESCRIPTION:23.15–24.00 konu testi. Konu: Sözel Yetenek ders notları\,
+  Kadir Gümüş. Soru: Sözel Yetenek soru bankası\, Kadir Gümüş
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -649,13 +633,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-13-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270113T160000
 DTEND:20270113T180000
 SUMMARY:Eğitim Bilimleri: Öğretim Yöntem ve Teknikleri (1/5)
-DESCRIPTION:17.15–18.00 konu testi\, 30 soru. Konu: Eğitim Bilimleri de
- rs notları\, Sabri Zahit. Soru: Eğitim Bilimleri soru bankası\, Sabri 
- Zahit
+DESCRIPTION:17.15–18.00 konu testi. Konu: Eğitim Bilimleri ders notlar
+ ı\, Sabri Zahit. Soru: Eğitim Bilimleri soru bankası\, Sabri Zahit
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -664,12 +647,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-13-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270113T220000
 DTEND:20270114T000000
 SUMMARY:Mevzuat: 1739 Millî Eğitim Temel Kanunu (2/2)
-DESCRIPTION:23.15–24.00 konu testi\, 30 soru. Konu: Mevzuat ders notlar
- ı\, Erdal Kesekler. Soru: Mevzuat soru bankası\, Erdal Kesekler
+DESCRIPTION:23.15–24.00 konu testi. Konu: Mevzuat ders notları\, Erdal 
+ Kesekler. Soru: Mevzuat soru bankası\, Erdal Kesekler
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -678,13 +661,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-14-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270114T160000
 DTEND:20270114T180000
 SUMMARY:Eğitim Bilimleri: Öğretim Yöntem ve Teknikleri (2/5)
-DESCRIPTION:17.15–18.00 konu testi\, 30 soru. Konu: Eğitim Bilimleri de
- rs notları\, Sabri Zahit. Soru: Eğitim Bilimleri soru bankası\, Sabri 
- Zahit
+DESCRIPTION:17.15–18.00 konu testi. Konu: Eğitim Bilimleri ders notlar
+ ı\, Sabri Zahit. Soru: Eğitim Bilimleri soru bankası\, Sabri Zahit
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -693,12 +675,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-14-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270114T220000
 DTEND:20270115T000000
 SUMMARY:Tarih: Osmanlı tarihi (1/2)
-DESCRIPTION:23.15–24.00 konu testi\, 30 soru. Konu: Tarih ders notları\
- , Ramazan Yetgin. Soru: Tarih soru bankası\, Ramazan Yetgin
+DESCRIPTION:23.15–24.00 konu testi. Konu: Tarih ders notları\, Ramazan 
+ Yetgin. Soru: Tarih soru bankası\, Ramazan Yetgin
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -707,13 +689,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-15-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270115T160000
 DTEND:20270115T180000
 SUMMARY:Eğitim Bilimleri: Öğretim Yöntem ve Teknikleri (3/5)
-DESCRIPTION:17.15–18.00 konu testi\, 30 soru. Konu: Eğitim Bilimleri de
- rs notları\, Sabri Zahit. Soru: Eğitim Bilimleri soru bankası\, Sabri 
- Zahit
+DESCRIPTION:17.15–18.00 konu testi. Konu: Eğitim Bilimleri ders notlar
+ ı\, Sabri Zahit. Soru: Eğitim Bilimleri soru bankası\, Sabri Zahit
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -722,13 +703,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-15-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270115T220000
 DTEND:20270116T000000
 SUMMARY:Sayısal: Oran-orantı ve denklemler (1/3)
-DESCRIPTION:23.15–24.00 konu testi\, 30 soru. Konu: Sayısal Yetenek der
- s notları\, Şenol Aydın. Soru: Sayısal Yetenek soru bankası\, Şenol
-  Aydın
+DESCRIPTION:23.15–24.00 konu testi. Konu: Sayısal Yetenek ders notları
+ \, Şenol Aydın. Soru: Sayısal Yetenek soru bankası\, Şenol Aydın
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -737,13 +717,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-16-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270116T120000
 DTEND:20270116T140000
 SUMMARY:Sözel: Anlatımın oluşması (3/3)
-DESCRIPTION:13.15–14.00 konu testi\, 30 soru. Konu: Sözel Yetenek ders 
- notları\, Kadir Gümüş. Soru: Sözel Yetenek soru bankası\, Kadir Gü
- müş
+DESCRIPTION:13.15–14.00 konu testi. Konu: Sözel Yetenek ders notları\,
+  Kadir Gümüş. Soru: Sözel Yetenek soru bankası\, Kadir Gümüş
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -752,13 +731,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-16-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270116T200000
 DTEND:20270116T220000
 SUMMARY:Coğrafya: İklim ve bitki örtüsü
-DESCRIPTION:21.15–22.00 konu testi\, 30 soru. Konu: Türkiye Coğrafyas
- ı ders notları\, Bayram Meral. Soru: Türkiye Coğrafyası soru bankas
- ı\, Bayram Meral
+DESCRIPTION:21.15–22.00 konu testi. Konu: Türkiye Coğrafyası ders not
+ ları\, Bayram Meral. Soru: Türkiye Coğrafyası soru bankası\, Bayram 
+ Meral
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -767,7 +746,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-16-5@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270116T220000
 DTEND:20270116T230000
 SUMMARY:Sözel: Mantık seti: sözel ve sayısal
@@ -781,7 +760,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-17-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270117T120000
 DTEND:20270117T140000
 SUMMARY:Haftalık tekrar: bu haftanın konuları
@@ -793,7 +772,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-17-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270117T200000
 DTEND:20270117T230000
 SUMMARY:Deneme 2 (süre tutarak) + ilk analiz
@@ -806,13 +785,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-18-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270118T160000
 DTEND:20270118T180000
 SUMMARY:Eğitim Bilimleri: Öğretim Yöntem ve Teknikleri (4/5)
-DESCRIPTION:17.15–18.00 konu testi\, 30 soru. Konu: Eğitim Bilimleri de
- rs notları\, Sabri Zahit. Soru: Eğitim Bilimleri soru bankası\, Sabri 
- Zahit
+DESCRIPTION:17.15–18.00 konu testi. Konu: Eğitim Bilimleri ders notlar
+ ı\, Sabri Zahit. Soru: Eğitim Bilimleri soru bankası\, Sabri Zahit
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -821,13 +799,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-18-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270118T220000
 DTEND:20270119T000000
 SUMMARY:Sayısal: Oran-orantı ve denklemler (2/3)
-DESCRIPTION:23.15–24.00 konu testi\, 30 soru. Konu: Sayısal Yetenek der
- s notları\, Şenol Aydın. Soru: Sayısal Yetenek soru bankası\, Şenol
-  Aydın
+DESCRIPTION:23.15–24.00 konu testi. Konu: Sayısal Yetenek ders notları
+ \, Şenol Aydın. Soru: Sayısal Yetenek soru bankası\, Şenol Aydın
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -836,13 +813,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-19-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270119T160000
 DTEND:20270119T180000
 SUMMARY:Eğitim Bilimleri: Öğretim Yöntem ve Teknikleri (5/5)
-DESCRIPTION:17.15–18.00 konu testi\, 30 soru. Konu: Eğitim Bilimleri de
- rs notları\, Sabri Zahit. Soru: Eğitim Bilimleri soru bankası\, Sabri 
- Zahit
+DESCRIPTION:17.15–18.00 konu testi. Konu: Eğitim Bilimleri ders notlar
+ ı\, Sabri Zahit. Soru: Eğitim Bilimleri soru bankası\, Sabri Zahit
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -851,13 +827,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-19-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270119T220000
 DTEND:20270120T000000
 SUMMARY:Sözel: Paragrafta anlam (1/4)
-DESCRIPTION:23.15–24.00 konu testi\, 30 soru. Konu: Sözel Yetenek ders 
- notları\, Kadir Gümüş. Soru: Sözel Yetenek soru bankası\, Kadir Gü
- müş
+DESCRIPTION:23.15–24.00 konu testi. Konu: Sözel Yetenek ders notları\,
+  Kadir Gümüş. Soru: Sözel Yetenek soru bankası\, Kadir Gümüş
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -866,13 +841,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-20-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270120T160000
 DTEND:20270120T180000
 SUMMARY:Eğitim Bilimleri: Sınıf Yönetimi (1/2)
-DESCRIPTION:17.15–18.00 konu testi\, 30 soru. Konu: Eğitim Bilimleri de
- rs notları\, Sabri Zahit. Soru: Eğitim Bilimleri soru bankası\, Sabri 
- Zahit
+DESCRIPTION:17.15–18.00 konu testi. Konu: Eğitim Bilimleri ders notlar
+ ı\, Sabri Zahit. Soru: Eğitim Bilimleri soru bankası\, Sabri Zahit
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -881,12 +855,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-20-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270120T220000
 DTEND:20270121T000000
 SUMMARY:Mevzuat: 222 İlköğretim ve Eğitim Kanunu (1/2)
-DESCRIPTION:23.15–24.00 konu testi\, 30 soru. Konu: Mevzuat ders notlar
- ı\, Erdal Kesekler. Soru: Mevzuat soru bankası\, Erdal Kesekler
+DESCRIPTION:23.15–24.00 konu testi. Konu: Mevzuat ders notları\, Erdal 
+ Kesekler. Soru: Mevzuat soru bankası\, Erdal Kesekler
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -895,13 +869,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-21-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270121T160000
 DTEND:20270121T180000
 SUMMARY:Eğitim Bilimleri: Sınıf Yönetimi (2/2)
-DESCRIPTION:17.15–18.00 konu testi\, 30 soru. Konu: Eğitim Bilimleri de
- rs notları\, Sabri Zahit. Soru: Eğitim Bilimleri soru bankası\, Sabri 
- Zahit
+DESCRIPTION:17.15–18.00 konu testi. Konu: Eğitim Bilimleri ders notlar
+ ı\, Sabri Zahit. Soru: Eğitim Bilimleri soru bankası\, Sabri Zahit
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -910,12 +883,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-21-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270121T220000
 DTEND:20270122T000000
 SUMMARY:Tarih: Osmanlı tarihi (2/2)
-DESCRIPTION:23.15–24.00 konu testi\, 30 soru. Konu: Tarih ders notları\
- , Ramazan Yetgin. Soru: Tarih soru bankası\, Ramazan Yetgin
+DESCRIPTION:23.15–24.00 konu testi. Konu: Tarih ders notları\, Ramazan 
+ Yetgin. Soru: Tarih soru bankası\, Ramazan Yetgin
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -924,13 +897,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-22-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270122T160000
 DTEND:20270122T180000
 SUMMARY:Eğitim Bilimleri: Program Okuryazarlığı (1/3)
-DESCRIPTION:17.15–18.00 konu testi\, 30 soru. Konu: Eğitim Bilimleri de
- rs notları\, Sabri Zahit. Soru: Eğitim Bilimleri soru bankası\, Sabri 
- Zahit
+DESCRIPTION:17.15–18.00 konu testi. Konu: Eğitim Bilimleri ders notlar
+ ı\, Sabri Zahit. Soru: Eğitim Bilimleri soru bankası\, Sabri Zahit
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -939,13 +911,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-22-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270122T220000
 DTEND:20270123T000000
 SUMMARY:Sayısal: Oran-orantı ve denklemler (3/3)
-DESCRIPTION:23.15–24.00 konu testi\, 30 soru. Konu: Sayısal Yetenek der
- s notları\, Şenol Aydın. Soru: Sayısal Yetenek soru bankası\, Şenol
-  Aydın
+DESCRIPTION:23.15–24.00 konu testi. Konu: Sayısal Yetenek ders notları
+ \, Şenol Aydın. Soru: Sayısal Yetenek soru bankası\, Şenol Aydın
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -954,13 +925,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-23-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270123T120000
 DTEND:20270123T140000
 SUMMARY:Sözel: Paragrafta anlam (2/4)
-DESCRIPTION:13.15–14.00 konu testi\, 30 soru. Konu: Sözel Yetenek ders 
- notları\, Kadir Gümüş. Soru: Sözel Yetenek soru bankası\, Kadir Gü
- müş
+DESCRIPTION:13.15–14.00 konu testi. Konu: Sözel Yetenek ders notları\,
+  Kadir Gümüş. Soru: Sözel Yetenek soru bankası\, Kadir Gümüş
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -969,12 +939,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-23-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270124T150000
 DTEND:20270124T170000
 SUMMARY:Mevzuat: 222 İlköğretim ve Eğitim Kanunu (2/2)
-DESCRIPTION:16.15–17.00 konu testi\, 30 soru. Konu: Mevzuat ders notlar
- ı\, Erdal Kesekler. Soru: Mevzuat soru bankası\, Erdal Kesekler
+DESCRIPTION:16.15–17.00 konu testi. Konu: Mevzuat ders notları\, Erdal 
+ Kesekler. Soru: Mevzuat soru bankası\, Erdal Kesekler
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -983,7 +953,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-23-5@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270124T170000
 DTEND:20270124T180000
 SUMMARY:Sözel: Mantık seti: sözel ve sayısal
@@ -997,7 +967,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-24-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270124T120000
 DTEND:20270124T140000
 SUMMARY:Haftalık tekrar: bu haftanın EB konuları
@@ -1009,7 +979,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-24-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270124T200000
 DTEND:20270124T220000
 SUMMARY:Yanlış defteri + mantık seti
@@ -1021,7 +991,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-24-5@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270124T220000
 DTEND:20270124T230000
 SUMMARY:Ek soru
@@ -1034,7 +1004,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-25-2@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270125T090000
 DTEND:20270125T110000
 SUMMARY:Eğitim Bilimleri: Eğitimin Temelleri (40 soru + analiz)
@@ -1047,7 +1017,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-25-3@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270125T110000
 DTEND:20270125T130000
 SUMMARY:Sayısal: Soru: Sayılar ve basamaklar
@@ -1060,7 +1030,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-25-4@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270125T140000
 DTEND:20270125T160000
 SUMMARY:Tarih: Soru: İslamiyet öncesi ve Türk-İslam devletleri
@@ -1073,13 +1043,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-25-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270125T160000
 DTEND:20270125T180000
 SUMMARY:Eğitim Bilimleri: Program Okuryazarlığı (2/3)
-DESCRIPTION:17.15–18.00 konu testi\, 30 soru. Konu: Eğitim Bilimleri de
- rs notları\, Sabri Zahit. Soru: Eğitim Bilimleri soru bankası\, Sabri 
- Zahit
+DESCRIPTION:17.15–18.00 konu testi. Konu: Eğitim Bilimleri ders notlar
+ ı\, Sabri Zahit. Soru: Eğitim Bilimleri soru bankası\, Sabri Zahit
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -1088,13 +1057,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-25-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270125T220000
 DTEND:20270126T000000
 SUMMARY:Sayısal: Problemler (1/4)
-DESCRIPTION:23.15–24.00 konu testi\, 30 soru. Konu: Sayısal Yetenek der
- s notları\, Şenol Aydın. Soru: Sayısal Yetenek soru bankası\, Şenol
-  Aydın
+DESCRIPTION:23.15–24.00 konu testi. Konu: Sayısal Yetenek ders notları
+ \, Şenol Aydın. Soru: Sayısal Yetenek soru bankası\, Şenol Aydın
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -1103,7 +1071,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-26-2@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270126T090000
 DTEND:20270126T110000
 SUMMARY:Eğitim Bilimleri: Gelişim Psikolojisi (40 soru + analiz)
@@ -1116,7 +1084,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-26-3@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270126T110000
 DTEND:20270126T130000
 SUMMARY:Sözel: Soru: Sözcükte anlam
@@ -1129,7 +1097,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-26-4@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270126T140000
 DTEND:20270126T160000
 SUMMARY:Mevzuat: Soru: Anayasa: genel yapı ve ilkeler
@@ -1142,13 +1110,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-26-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270126T160000
 DTEND:20270126T180000
 SUMMARY:Eğitim Bilimleri: Program Okuryazarlığı (3/3)
-DESCRIPTION:17.15–18.00 konu testi\, 30 soru. Konu: Eğitim Bilimleri de
- rs notları\, Sabri Zahit. Soru: Eğitim Bilimleri soru bankası\, Sabri 
- Zahit
+DESCRIPTION:17.15–18.00 konu testi. Konu: Eğitim Bilimleri ders notlar
+ ı\, Sabri Zahit. Soru: Eğitim Bilimleri soru bankası\, Sabri Zahit
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -1157,13 +1124,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-26-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270126T220000
 DTEND:20270127T000000
 SUMMARY:Sözel: Paragrafta anlam (3/4)
-DESCRIPTION:23.15–24.00 konu testi\, 30 soru. Konu: Sözel Yetenek ders 
- notları\, Kadir Gümüş. Soru: Sözel Yetenek soru bankası\, Kadir Gü
- müş
+DESCRIPTION:23.15–24.00 konu testi. Konu: Sözel Yetenek ders notları\,
+  Kadir Gümüş. Soru: Sözel Yetenek soru bankası\, Kadir Gümüş
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -1172,7 +1138,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-27-2@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270127T090000
 DTEND:20270127T110000
 SUMMARY:Eğitim Bilimleri: Öğrenme Psikolojisi (40 soru + analiz)
@@ -1185,7 +1151,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-27-3@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270127T110000
 DTEND:20270127T130000
 SUMMARY:Sayısal: Soru: Bölünebilme\, EBOB-EKOK
@@ -1198,7 +1164,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-27-4@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270127T140000
 DTEND:20270127T160000
 SUMMARY:Coğrafya: Soru: Türkiye'nin konumu ve yer şekilleri
@@ -1211,13 +1177,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-27-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270127T160000
 DTEND:20270127T180000
 SUMMARY:Eğitim Bilimleri: Ölçme ve Değerlendirme (1/5)
-DESCRIPTION:17.15–18.00 konu testi\, 30 soru. Konu: Eğitim Bilimleri de
- rs notları\, Sabri Zahit. Soru: Eğitim Bilimleri soru bankası\, Sabri 
- Zahit
+DESCRIPTION:17.15–18.00 konu testi. Konu: Eğitim Bilimleri ders notlar
+ ı\, Sabri Zahit. Soru: Eğitim Bilimleri soru bankası\, Sabri Zahit
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -1226,12 +1191,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-27-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270127T220000
 DTEND:20270128T000000
 SUMMARY:Mevzuat: 7528 Öğretmenlik Mesleği Kanunu (1/2)
-DESCRIPTION:23.15–24.00 konu testi\, 30 soru. Konu: Mevzuat ders notlar
- ı\, Erdal Kesekler. Soru: Mevzuat soru bankası\, Erdal Kesekler
+DESCRIPTION:23.15–24.00 konu testi. Konu: Mevzuat ders notları\, Erdal 
+ Kesekler. Soru: Mevzuat soru bankası\, Erdal Kesekler
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -1240,7 +1205,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-28-2@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270128T090000
 DTEND:20270128T110000
 SUMMARY:Eğitim Bilimleri: Öğretim Yöntem ve Teknikleri (40 soru + anal
@@ -1254,7 +1219,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-28-3@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270128T110000
 DTEND:20270128T130000
 SUMMARY:Sözel: Soru: Deyim\, atasözü\, söz sanatları
@@ -1267,7 +1232,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-28-4@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270128T140000
 DTEND:20270128T160000
 SUMMARY:Mevzuat: Soru: Temel haklar ve insan hakları
@@ -1280,13 +1245,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-28-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270128T160000
 DTEND:20270128T180000
 SUMMARY:Eğitim Bilimleri: Ölçme ve Değerlendirme (2/5)
-DESCRIPTION:17.15–18.00 konu testi\, 30 soru. Konu: Eğitim Bilimleri de
- rs notları\, Sabri Zahit. Soru: Eğitim Bilimleri soru bankası\, Sabri 
- Zahit
+DESCRIPTION:17.15–18.00 konu testi. Konu: Eğitim Bilimleri ders notlar
+ ı\, Sabri Zahit. Soru: Eğitim Bilimleri soru bankası\, Sabri Zahit
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -1295,13 +1259,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-28-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270128T220000
 DTEND:20270129T000000
 SUMMARY:Coğrafya: Su kaynakları ve topraklar
-DESCRIPTION:23.15–24.00 konu testi\, 30 soru. Konu: Türkiye Coğrafyas
- ı ders notları\, Bayram Meral. Soru: Türkiye Coğrafyası soru bankas
- ı\, Bayram Meral
+DESCRIPTION:23.15–24.00 konu testi. Konu: Türkiye Coğrafyası ders not
+ ları\, Bayram Meral. Soru: Türkiye Coğrafyası soru bankası\, Bayram 
+ Meral
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -1310,7 +1274,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-29-2@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270129T090000
 DTEND:20270129T110000
 SUMMARY:Eğitim Bilimleri: Sınıf Yönetimi (40 soru + analiz)
@@ -1323,7 +1287,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-29-3@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270129T110000
 DTEND:20270129T130000
 SUMMARY:Sayısal: Soru: Kesirler\, üslü ve köklü sayılar
@@ -1336,7 +1300,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-29-4@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270129T140000
 DTEND:20270129T160000
 SUMMARY:Haftanın en zayıf konusunu yeniden çalış
@@ -1348,13 +1312,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-29-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270129T160000
 DTEND:20270129T180000
 SUMMARY:Eğitim Bilimleri: Ölçme ve Değerlendirme (3/5)
-DESCRIPTION:17.15–18.00 konu testi\, 30 soru. Konu: Eğitim Bilimleri de
- rs notları\, Sabri Zahit. Soru: Eğitim Bilimleri soru bankası\, Sabri 
- Zahit
+DESCRIPTION:17.15–18.00 konu testi. Konu: Eğitim Bilimleri ders notlar
+ ı\, Sabri Zahit. Soru: Eğitim Bilimleri soru bankası\, Sabri Zahit
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -1363,13 +1326,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-29-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270129T220000
 DTEND:20270130T000000
 SUMMARY:Sayısal: Problemler (2/4)
-DESCRIPTION:23.15–24.00 konu testi\, 30 soru. Konu: Sayısal Yetenek der
- s notları\, Şenol Aydın. Soru: Sayısal Yetenek soru bankası\, Şenol
-  Aydın
+DESCRIPTION:23.15–24.00 konu testi. Konu: Sayısal Yetenek ders notları
+ \, Şenol Aydın. Soru: Sayısal Yetenek soru bankası\, Şenol Aydın
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -1378,13 +1340,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-30-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270130T120000
 DTEND:20270130T140000
 SUMMARY:Sözel: Paragrafta anlam (4/4)
-DESCRIPTION:13.15–14.00 konu testi\, 30 soru. Konu: Sözel Yetenek ders 
- notları\, Kadir Gümüş. Soru: Sözel Yetenek soru bankası\, Kadir Gü
- müş
+DESCRIPTION:13.15–14.00 konu testi. Konu: Sözel Yetenek ders notları\,
+  Kadir Gümüş. Soru: Sözel Yetenek soru bankası\, Kadir Gümüş
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -1393,12 +1354,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-30-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270130T200000
 DTEND:20270130T220000
 SUMMARY:Tarih: Millî Mücadele
-DESCRIPTION:21.15–22.00 konu testi\, 30 soru. Konu: Tarih ders notları\
- , Ramazan Yetgin. Soru: Tarih soru bankası\, Ramazan Yetgin
+DESCRIPTION:21.15–22.00 konu testi. Konu: Tarih ders notları\, Ramazan 
+ Yetgin. Soru: Tarih soru bankası\, Ramazan Yetgin
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -1407,7 +1368,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-30-5@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270130T220000
 DTEND:20270130T230000
 SUMMARY:Sözel: Mantık seti: sözel ve sayısal
@@ -1421,7 +1382,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-31-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270131T120000
 DTEND:20270131T140000
 SUMMARY:Haftalık tekrar: bu haftanın konuları
@@ -1433,7 +1394,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-31-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270131T200000
 DTEND:20270131T230000
 SUMMARY:Deneme 3 (süre tutarak) + ilk analiz
@@ -1446,7 +1407,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-01-2@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270201T090000
 DTEND:20270201T110000
 SUMMARY:Eğitim Bilimleri: Program Okuryazarlığı (40 soru + analiz)
@@ -1459,7 +1420,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-01-3@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270201T110000
 DTEND:20270201T130000
 SUMMARY:Sözel: Soru: Cümlede anlam
@@ -1472,7 +1433,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-01-4@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270201T140000
 DTEND:20270201T160000
 SUMMARY:Tarih: Soru: Osmanlı tarihi
@@ -1485,13 +1446,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-01-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270201T160000
 DTEND:20270201T180000
 SUMMARY:Eğitim Bilimleri: Ölçme ve Değerlendirme (4/5)
-DESCRIPTION:17.15–18.00 konu testi\, 30 soru. Konu: Eğitim Bilimleri de
- rs notları\, Sabri Zahit. Soru: Eğitim Bilimleri soru bankası\, Sabri 
- Zahit
+DESCRIPTION:17.15–18.00 konu testi. Konu: Eğitim Bilimleri ders notlar
+ ı\, Sabri Zahit. Soru: Eğitim Bilimleri soru bankası\, Sabri Zahit
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -1500,13 +1460,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-01-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270201T220000
 DTEND:20270202T000000
 SUMMARY:Sayısal: Problemler (3/4)
-DESCRIPTION:23.15–24.00 konu testi\, 30 soru. Konu: Sayısal Yetenek der
- s notları\, Şenol Aydın. Soru: Sayısal Yetenek soru bankası\, Şenol
-  Aydın
+DESCRIPTION:23.15–24.00 konu testi. Konu: Sayısal Yetenek ders notları
+ \, Şenol Aydın. Soru: Sayısal Yetenek soru bankası\, Şenol Aydın
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -1515,7 +1474,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-02-2@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270202T090000
 DTEND:20270202T110000
 SUMMARY:Eğitim Bilimleri: Soru: Gelişim ve Öğrenme Psikolojisi
@@ -1528,7 +1487,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-02-3@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270202T110000
 DTEND:20270202T130000
 SUMMARY:Sayısal: Soru: Oran-orantı ve denklemler
@@ -1541,7 +1500,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-02-4@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270202T140000
 DTEND:20270202T160000
 SUMMARY:Coğrafya: Soru: İklim\, su kaynakları ve topraklar
@@ -1554,13 +1513,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-02-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270202T160000
 DTEND:20270202T180000
 SUMMARY:Eğitim Bilimleri: Ölçme ve Değerlendirme (5/5)
-DESCRIPTION:17.15–18.00 konu testi\, 30 soru. Konu: Eğitim Bilimleri de
- rs notları\, Sabri Zahit. Soru: Eğitim Bilimleri soru bankası\, Sabri 
- Zahit
+DESCRIPTION:17.15–18.00 konu testi. Konu: Eğitim Bilimleri ders notlar
+ ı\, Sabri Zahit. Soru: Eğitim Bilimleri soru bankası\, Sabri Zahit
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -1569,7 +1527,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-02-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270202T220000
 DTEND:20270203T000000
 SUMMARY:Sözel: Paragraf + sözel mantık seti
@@ -1583,7 +1541,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-03-2@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270203T090000
 DTEND:20270203T110000
 SUMMARY:Eğitim Bilimleri: Ölçme ve Değerlendirme (40 soru + analiz)
@@ -1596,7 +1554,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-03-3@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270203T110000
 DTEND:20270203T130000
 SUMMARY:Sözel: Soru: Anlatımın oluşması
@@ -1609,7 +1567,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-03-4@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270203T140000
 DTEND:20270203T160000
 SUMMARY:Mevzuat: Soru: 1739 ve 222 sayılı kanunlar
@@ -1622,13 +1580,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-03-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270203T160000
 DTEND:20270203T180000
 SUMMARY:Eğitim Bilimleri: Rehberlik (1/3)
-DESCRIPTION:17.15–18.00 konu testi\, 30 soru. Konu: Eğitim Bilimleri de
- rs notları\, Ayşegül Aldemir. Soru: Eğitim Bilimleri soru bankası\, 
- Ayşegül Aldemir
+DESCRIPTION:17.15–18.00 konu testi. Konu: Eğitim Bilimleri ders notlar
+ ı\, Ayşegül Aldemir. Soru: Eğitim Bilimleri soru bankası\, Ayşegül
+  Aldemir
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -1637,12 +1595,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-03-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270203T220000
 DTEND:20270204T000000
 SUMMARY:Mevzuat: 7528 Öğretmenlik Mesleği Kanunu (2/2)
-DESCRIPTION:23.15–24.00 konu testi\, 30 soru. Konu: Mevzuat ders notlar
- ı\, Erdal Kesekler. Soru: Mevzuat soru bankası\, Erdal Kesekler
+DESCRIPTION:23.15–24.00 konu testi. Konu: Mevzuat ders notları\, Erdal 
+ Kesekler. Soru: Mevzuat soru bankası\, Erdal Kesekler
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -1651,7 +1609,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-04-2@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270204T090000
 DTEND:20270204T110000
 SUMMARY:Eğitim Bilimleri: Soru: Öğretim Yöntemleri ve Sınıf Yönetim
@@ -1665,7 +1623,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-04-3@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270204T110000
 DTEND:20270204T130000
 SUMMARY:Sayısal: Soru: Sayılar\, bölünebilme\, kesirler
@@ -1678,7 +1636,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-04-4@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270204T140000
 DTEND:20270204T160000
 SUMMARY:Tarih: Soru: Millî Mücadele
@@ -1691,13 +1649,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-04-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270204T160000
 DTEND:20270204T180000
 SUMMARY:Eğitim Bilimleri: Rehberlik (2/3)
-DESCRIPTION:17.15–18.00 konu testi\, 30 soru. Konu: Eğitim Bilimleri de
- rs notları\, Ayşegül Aldemir. Soru: Eğitim Bilimleri soru bankası\, 
- Ayşegül Aldemir
+DESCRIPTION:17.15–18.00 konu testi. Konu: Eğitim Bilimleri ders notlar
+ ı\, Ayşegül Aldemir. Soru: Eğitim Bilimleri soru bankası\, Ayşegül
+  Aldemir
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -1706,13 +1664,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-04-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270204T220000
 DTEND:20270205T000000
 SUMMARY:Coğrafya: Nüfus\, göç ve yerleşme
-DESCRIPTION:23.15–24.00 konu testi\, 30 soru. Konu: Türkiye Coğrafyas
- ı ders notları\, Bayram Meral. Soru: Türkiye Coğrafyası soru bankas
- ı\, Bayram Meral
+DESCRIPTION:23.15–24.00 konu testi. Konu: Türkiye Coğrafyası ders not
+ ları\, Bayram Meral. Soru: Türkiye Coğrafyası soru bankası\, Bayram 
+ Meral
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -1721,7 +1679,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-05-2@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270205T090000
 DTEND:20270205T110000
 SUMMARY:Eğitim Bilimleri: Soru: Program Okuryazarlığı ve Ölçme
@@ -1734,7 +1692,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-05-3@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270205T110000
 DTEND:20270205T130000
 SUMMARY:Sözel: Soru: Cümlede anlam + anlatım bozukluğu
@@ -1747,7 +1705,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-05-4@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270205T140000
 DTEND:20270205T160000
 SUMMARY:Haftanın en zayıf konusunu yeniden çalış
@@ -1759,13 +1717,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-05-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270205T160000
 DTEND:20270205T180000
 SUMMARY:Eğitim Bilimleri: Rehberlik (3/3)
-DESCRIPTION:17.15–18.00 konu testi\, 30 soru. Konu: Eğitim Bilimleri de
- rs notları\, Ayşegül Aldemir. Soru: Eğitim Bilimleri soru bankası\, 
- Ayşegül Aldemir
+DESCRIPTION:17.15–18.00 konu testi. Konu: Eğitim Bilimleri ders notlar
+ ı\, Ayşegül Aldemir. Soru: Eğitim Bilimleri soru bankası\, Ayşegül
+  Aldemir
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -1774,13 +1732,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-05-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270205T220000
 DTEND:20270206T000000
 SUMMARY:Sayısal: Problemler (4/4)
-DESCRIPTION:23.15–24.00 konu testi\, 30 soru. Konu: Sayısal Yetenek der
- s notları\, Şenol Aydın. Soru: Sayısal Yetenek soru bankası\, Şenol
-  Aydın
+DESCRIPTION:23.15–24.00 konu testi. Konu: Sayısal Yetenek ders notları
+ \, Şenol Aydın. Soru: Sayısal Yetenek soru bankası\, Şenol Aydın
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -1789,7 +1746,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-06-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270206T120000
 DTEND:20270206T140000
 SUMMARY:Sayısal: Problemler
@@ -1802,7 +1759,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-06-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270207T150000
 DTEND:20270207T170000
 SUMMARY:Mevzuat: Mevzuat tekrar + soru
@@ -1815,7 +1772,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-06-5@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270207T170000
 DTEND:20270207T180000
 SUMMARY:Sözel: Mantık seti: sözel ve sayısal
@@ -1829,7 +1786,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-07-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270207T120000
 DTEND:20270207T140000
 SUMMARY:Haftalık tekrar: bu haftanın EB konuları
@@ -1841,7 +1798,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-07-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270207T200000
 DTEND:20270207T220000
 SUMMARY:Yanlış defteri + mantık seti
@@ -1853,7 +1810,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-07-5@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270207T220000
 DTEND:20270207T230000
 SUMMARY:Ek soru
@@ -1866,7 +1823,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-08-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270208T160000
 DTEND:20270208T180000
 SUMMARY:Eğitim Bilimleri: Rehberlik (40 soru + analiz)
@@ -1879,13 +1836,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-08-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270208T220000
 DTEND:20270209T000000
 SUMMARY:Sayısal: Grafik ve tablo yorumlama (1/2)
-DESCRIPTION:23.15–24.00 konu testi\, 30 soru. Konu: Sayısal Yetenek der
- s notları\, Şenol Aydın. Soru: Sayısal Yetenek soru bankası\, Şenol
-  Aydın
+DESCRIPTION:23.15–24.00 konu testi. Konu: Sayısal Yetenek ders notları
+ \, Şenol Aydın. Soru: Sayısal Yetenek soru bankası\, Şenol Aydın
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -1894,7 +1850,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-09-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270209T160000
 DTEND:20270209T180000
 SUMMARY:Eğitim Bilimleri: Öğretim Teknolojileri (40 soru + analiz)
@@ -1907,7 +1863,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-09-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270209T220000
 DTEND:20270210T000000
 SUMMARY:Sözel: Paragraf + sözel mantık seti
@@ -1921,13 +1877,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-10-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270210T160000
 DTEND:20270210T180000
 SUMMARY:Eğitim Bilimleri: Türk Millî Eğitim Sistemi (1/4)
-DESCRIPTION:17.15–18.00 konu testi\, 30 soru. Konu: Eğitim Bilimleri de
- rs notları\, Ayşegül Aldemir. Soru: Eğitim Bilimleri soru bankası\, 
- Ayşegül Aldemir
+DESCRIPTION:17.15–18.00 konu testi. Konu: Eğitim Bilimleri ders notlar
+ ı\, Ayşegül Aldemir. Soru: Eğitim Bilimleri soru bankası\, Ayşegül
+  Aldemir
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -1936,7 +1892,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-10-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270210T220000
 DTEND:20270211T000000
 SUMMARY:Mevzuat: Mevzuat tekrar + soru
@@ -1949,13 +1905,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-11-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270211T160000
 DTEND:20270211T180000
 SUMMARY:Eğitim Bilimleri: Türk Millî Eğitim Sistemi (2/4)
-DESCRIPTION:17.15–18.00 konu testi\, 30 soru. Konu: Eğitim Bilimleri de
- rs notları\, Ayşegül Aldemir. Soru: Eğitim Bilimleri soru bankası\, 
- Ayşegül Aldemir
+DESCRIPTION:17.15–18.00 konu testi. Konu: Eğitim Bilimleri ders notlar
+ ı\, Ayşegül Aldemir. Soru: Eğitim Bilimleri soru bankası\, Ayşegül
+  Aldemir
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -1964,12 +1920,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-11-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270211T220000
 DTEND:20270212T000000
 SUMMARY:Tarih: Atatürk ilkeleri ve inkılapları
-DESCRIPTION:23.15–24.00 konu testi\, 30 soru. Konu: Tarih ders notları\
- , Ramazan Yetgin. Soru: Tarih soru bankası\, Ramazan Yetgin
+DESCRIPTION:23.15–24.00 konu testi. Konu: Tarih ders notları\, Ramazan 
+ Yetgin. Soru: Tarih soru bankası\, Ramazan Yetgin
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -1978,13 +1934,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-12-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270212T160000
 DTEND:20270212T180000
 SUMMARY:Eğitim Bilimleri: Türk Millî Eğitim Sistemi (3/4)
-DESCRIPTION:17.15–18.00 konu testi\, 30 soru. Konu: Eğitim Bilimleri de
- rs notları\, Ayşegül Aldemir. Soru: Eğitim Bilimleri soru bankası\, 
- Ayşegül Aldemir
+DESCRIPTION:17.15–18.00 konu testi. Konu: Eğitim Bilimleri ders notlar
+ ı\, Ayşegül Aldemir. Soru: Eğitim Bilimleri soru bankası\, Ayşegül
+  Aldemir
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -1993,13 +1949,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-12-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270212T220000
 DTEND:20270213T000000
 SUMMARY:Sayısal: Grafik ve tablo yorumlama (2/2)
-DESCRIPTION:23.15–24.00 konu testi\, 30 soru. Konu: Sayısal Yetenek der
- s notları\, Şenol Aydın. Soru: Sayısal Yetenek soru bankası\, Şenol
-  Aydın
+DESCRIPTION:23.15–24.00 konu testi. Konu: Sayısal Yetenek ders notları
+ \, Şenol Aydın. Soru: Sayısal Yetenek soru bankası\, Şenol Aydın
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -2008,13 +1963,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-13-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270213T120000
 DTEND:20270213T140000
 SUMMARY:Sözel: Sözel mantık (1/3)
-DESCRIPTION:13.15–14.00 konu testi\, 30 soru. Konu: Sözel Yetenek ders 
- notları\, Kadir Gümüş. Soru: Sözel Yetenek soru bankası\, Kadir Gü
- müş
+DESCRIPTION:13.15–14.00 konu testi. Konu: Sözel Yetenek ders notları\,
+  Kadir Gümüş. Soru: Sözel Yetenek soru bankası\, Kadir Gümüş
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -2023,13 +1977,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-13-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270213T200000
 DTEND:20270213T220000
 SUMMARY:Coğrafya: Tarım ve hayvancılık
-DESCRIPTION:21.15–22.00 konu testi\, 30 soru. Konu: Türkiye Coğrafyas
- ı ders notları\, Bayram Meral. Soru: Türkiye Coğrafyası soru bankas
- ı\, Bayram Meral
+DESCRIPTION:21.15–22.00 konu testi. Konu: Türkiye Coğrafyası ders not
+ ları\, Bayram Meral. Soru: Türkiye Coğrafyası soru bankası\, Bayram 
+ Meral
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -2038,7 +1992,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-13-5@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270213T220000
 DTEND:20270213T230000
 SUMMARY:Sözel: Mantık seti: sözel ve sayısal
@@ -2052,7 +2006,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-14-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270214T120000
 DTEND:20270214T140000
 SUMMARY:Haftalık tekrar: bu haftanın konuları
@@ -2064,7 +2018,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-14-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270214T200000
 DTEND:20270214T230000
 SUMMARY:Deneme 4 (süre tutarak) + ilk analiz
@@ -2077,13 +2031,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-15-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270215T160000
 DTEND:20270215T180000
 SUMMARY:Eğitim Bilimleri: Türk Millî Eğitim Sistemi (4/4)
-DESCRIPTION:17.15–18.00 konu testi\, 30 soru. Konu: Eğitim Bilimleri de
- rs notları\, Ayşegül Aldemir. Soru: Eğitim Bilimleri soru bankası\, 
- Ayşegül Aldemir
+DESCRIPTION:17.15–18.00 konu testi. Konu: Eğitim Bilimleri ders notlar
+ ı\, Ayşegül Aldemir. Soru: Eğitim Bilimleri soru bankası\, Ayşegül
+  Aldemir
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -2092,13 +2046,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-15-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270215T220000
 DTEND:20270216T000000
 SUMMARY:Sayısal: Sayısal mantık (1/2)
-DESCRIPTION:23.15–24.00 konu testi\, 30 soru. Konu: Sayısal Yetenek der
- s notları\, Şenol Aydın. Soru: Sayısal Yetenek soru bankası\, Şenol
-  Aydın
+DESCRIPTION:23.15–24.00 konu testi. Konu: Sayısal Yetenek ders notları
+ \, Şenol Aydın. Soru: Sayısal Yetenek soru bankası\, Şenol Aydın
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -2107,13 +2060,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-16-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270216T160000
 DTEND:20270216T180000
 SUMMARY:Eğitim Bilimleri: Türkiye Yüzyılı Maarif Modeli (1/3)
-DESCRIPTION:17.15–18.00 konu testi\, 30 soru. Konu: Eğitim Bilimleri de
- rs notları\, Ayşegül Aldemir. Soru: Eğitim Bilimleri soru bankası\, 
- Ayşegül Aldemir
+DESCRIPTION:17.15–18.00 konu testi. Konu: Eğitim Bilimleri ders notlar
+ ı\, Ayşegül Aldemir. Soru: Eğitim Bilimleri soru bankası\, Ayşegül
+  Aldemir
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -2122,13 +2075,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-16-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270216T220000
 DTEND:20270217T000000
 SUMMARY:Sözel: Sözel mantık (2/3)
-DESCRIPTION:23.15–24.00 konu testi\, 30 soru. Konu: Sözel Yetenek ders 
- notları\, Kadir Gümüş. Soru: Sözel Yetenek soru bankası\, Kadir Gü
- müş
+DESCRIPTION:23.15–24.00 konu testi. Konu: Sözel Yetenek ders notları\,
+  Kadir Gümüş. Soru: Sözel Yetenek soru bankası\, Kadir Gümüş
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -2137,13 +2089,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-17-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270217T160000
 DTEND:20270217T180000
 SUMMARY:Eğitim Bilimleri: Türkiye Yüzyılı Maarif Modeli (2/3)
-DESCRIPTION:17.15–18.00 konu testi\, 30 soru. Konu: Eğitim Bilimleri de
- rs notları\, Ayşegül Aldemir. Soru: Eğitim Bilimleri soru bankası\, 
- Ayşegül Aldemir
+DESCRIPTION:17.15–18.00 konu testi. Konu: Eğitim Bilimleri ders notlar
+ ı\, Ayşegül Aldemir. Soru: Eğitim Bilimleri soru bankası\, Ayşegül
+  Aldemir
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -2152,7 +2104,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-17-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270217T220000
 DTEND:20270218T000000
 SUMMARY:Sayısal: Problemler
@@ -2165,13 +2117,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-18-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270218T160000
 DTEND:20270218T180000
 SUMMARY:Eğitim Bilimleri: Türkiye Yüzyılı Maarif Modeli (3/3)
-DESCRIPTION:17.15–18.00 konu testi\, 30 soru. Konu: Eğitim Bilimleri de
- rs notları\, Ayşegül Aldemir. Soru: Eğitim Bilimleri soru bankası\, 
- Ayşegül Aldemir
+DESCRIPTION:17.15–18.00 konu testi. Konu: Eğitim Bilimleri ders notlar
+ ı\, Ayşegül Aldemir. Soru: Eğitim Bilimleri soru bankası\, Ayşegül
+  Aldemir
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -2180,12 +2132,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-18-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270218T220000
 DTEND:20270219T000000
 SUMMARY:Tarih: Çağdaş Türk ve dünya tarihi
-DESCRIPTION:23.15–24.00 konu testi\, 30 soru. Konu: Tarih ders notları\
- , Ramazan Yetgin. Soru: Tarih soru bankası\, Ramazan Yetgin
+DESCRIPTION:23.15–24.00 konu testi. Konu: Tarih ders notları\, Ramazan 
+ Yetgin. Soru: Tarih soru bankası\, Ramazan Yetgin
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -2194,7 +2146,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-19-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270219T160000
 DTEND:20270219T180000
 SUMMARY:Eğitim Bilimleri: Türk Millî Eğitim Sistemi (40 soru + analiz)
@@ -2207,13 +2159,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-19-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270219T220000
 DTEND:20270220T000000
 SUMMARY:Sayısal: Sayısal mantık (2/2)
-DESCRIPTION:23.15–24.00 konu testi\, 30 soru. Konu: Sayısal Yetenek der
- s notları\, Şenol Aydın. Soru: Sayısal Yetenek soru bankası\, Şenol
-  Aydın
+DESCRIPTION:23.15–24.00 konu testi. Konu: Sayısal Yetenek ders notları
+ \, Şenol Aydın. Soru: Sayısal Yetenek soru bankası\, Şenol Aydın
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -2222,13 +2173,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-20-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270220T120000
 DTEND:20270220T140000
 SUMMARY:Sözel: Sözel mantık (3/3)
-DESCRIPTION:13.15–14.00 konu testi\, 30 soru. Konu: Sözel Yetenek ders 
- notları\, Kadir Gümüş. Soru: Sözel Yetenek soru bankası\, Kadir Gü
- müş
+DESCRIPTION:13.15–14.00 konu testi. Konu: Sözel Yetenek ders notları\,
+  Kadir Gümüş. Soru: Sözel Yetenek soru bankası\, Kadir Gümüş
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -2237,7 +2187,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-20-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270221T150000
 DTEND:20270221T170000
 SUMMARY:Sayısal: Problemler
@@ -2250,7 +2200,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-20-5@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270221T170000
 DTEND:20270221T180000
 SUMMARY:Sözel: Mantık seti: sözel ve sayısal
@@ -2264,7 +2214,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-21-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270221T120000
 DTEND:20270221T140000
 SUMMARY:Haftalık tekrar: bu haftanın EB konuları
@@ -2276,7 +2226,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-21-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270221T200000
 DTEND:20270221T220000
 SUMMARY:Yanlış defteri + mantık seti
@@ -2288,7 +2238,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-21-5@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270221T220000
 DTEND:20270221T230000
 SUMMARY:Ek soru
@@ -2301,7 +2251,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-22-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270222T160000
 DTEND:20270222T180000
 SUMMARY:Eğitim Bilimleri: Maarif Modeli (40 soru + analiz)
@@ -2314,7 +2264,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-22-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270222T220000
 DTEND:20270223T000000
 SUMMARY:Sayısal: Sayısal karışık soru
@@ -2327,7 +2277,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-23-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270223T160000
 DTEND:20270223T180000
 SUMMARY:Eğitim Bilimleri: Eğitim Bilimleri karışık soru + tekrar
@@ -2341,7 +2291,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-23-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270223T220000
 DTEND:20270224T000000
 SUMMARY:Sözel: Paragraf + sözel mantık seti
@@ -2355,7 +2305,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-24-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270224T160000
 DTEND:20270224T180000
 SUMMARY:Eğitim Bilimleri: Eğitim Bilimleri karışık soru + tekrar
@@ -2369,7 +2319,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-24-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270224T220000
 DTEND:20270225T000000
 SUMMARY:Mevzuat: Mevzuat tekrar + soru
@@ -2382,7 +2332,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-25-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270225T160000
 DTEND:20270225T180000
 SUMMARY:Eğitim Bilimleri: Eğitim Bilimleri karışık soru + tekrar
@@ -2396,13 +2346,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-25-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270225T220000
 DTEND:20270226T000000
 SUMMARY:Coğrafya: Maden\, enerji\, sanayi\, ulaşım\, turizm (1/2)
-DESCRIPTION:23.15–24.00 konu testi\, 30 soru. Konu: Türkiye Coğrafyas
- ı ders notları\, Bayram Meral. Soru: Türkiye Coğrafyası soru bankas
- ı\, Bayram Meral
+DESCRIPTION:23.15–24.00 konu testi. Konu: Türkiye Coğrafyası ders not
+ ları\, Bayram Meral. Soru: Türkiye Coğrafyası soru bankası\, Bayram 
+ Meral
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -2411,7 +2361,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-26-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270226T160000
 DTEND:20270226T180000
 SUMMARY:Eğitim Bilimleri: Eğitim Bilimleri karışık soru + tekrar
@@ -2425,7 +2375,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-26-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270226T220000
 DTEND:20270227T000000
 SUMMARY:Sayısal: Sayısal karışık soru
@@ -2438,7 +2388,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-27-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270227T120000
 DTEND:20270227T140000
 SUMMARY:Sözel: Paragraf + sözel mantık seti
@@ -2452,7 +2402,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-27-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270227T200000
 DTEND:20270227T220000
 SUMMARY:Tarih: Tarih tekrar + soru
@@ -2465,7 +2415,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-27-5@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270227T220000
 DTEND:20270227T230000
 SUMMARY:Sözel: Mantık seti: sözel ve sayısal
@@ -2479,7 +2429,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-28-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270228T120000
 DTEND:20270228T140000
 SUMMARY:Haftalık tekrar: bu haftanın konuları
@@ -2491,7 +2441,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-28-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270228T200000
 DTEND:20270228T230000
 SUMMARY:Deneme 5 (süre tutarak) + ilk analiz
@@ -2504,7 +2454,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-01-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270301T160000
 DTEND:20270301T180000
 SUMMARY:Eğitim Bilimleri: Eğitimin Temelleri (40 soru + analiz)
@@ -2517,7 +2467,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-01-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270301T220000
 DTEND:20270302T000000
 SUMMARY:Sayısal: Problemler
@@ -2530,7 +2480,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-02-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270302T160000
 DTEND:20270302T180000
 SUMMARY:Eğitim Bilimleri: Gelişim Psikolojisi (40 soru + analiz)
@@ -2543,7 +2493,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-02-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270302T220000
 DTEND:20270303T000000
 SUMMARY:Sözel: Paragrafta anlam
@@ -2557,7 +2507,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-03-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270303T160000
 DTEND:20270303T180000
 SUMMARY:Eğitim Bilimleri: Öğrenme Psikolojisi (40 soru + analiz)
@@ -2570,7 +2520,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-03-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270303T220000
 DTEND:20270304T000000
 SUMMARY:Mevzuat: Mevzuat soru + madde tekrarı: Anayasa\, temel haklar\, i
@@ -2584,7 +2534,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-04-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270304T160000
 DTEND:20270304T180000
 SUMMARY:Eğitim Bilimleri: Öğretim Yöntem ve Teknikleri (40 soru + anal
@@ -2598,13 +2548,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-04-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270304T220000
 DTEND:20270305T000000
 SUMMARY:Coğrafya: Maden\, enerji\, sanayi\, ulaşım\, turizm (2/2)
-DESCRIPTION:23.15–24.00 konu testi\, 30 soru. Konu: Türkiye Coğrafyas
- ı ders notları\, Bayram Meral. Soru: Türkiye Coğrafyası soru bankas
- ı\, Bayram Meral
+DESCRIPTION:23.15–24.00 konu testi. Konu: Türkiye Coğrafyası ders not
+ ları\, Bayram Meral. Soru: Türkiye Coğrafyası soru bankası\, Bayram 
+ Meral
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Oturum 10 dakika sonra
@@ -2613,7 +2563,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-05-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270305T160000
 DTEND:20270305T180000
 SUMMARY:Eğitim Bilimleri: Sınıf Yönetimi (40 soru + analiz)
@@ -2626,7 +2576,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-05-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270305T220000
 DTEND:20270306T000000
 SUMMARY:Sayısal: Sözel + sayısal mantık setleri (2+2)
@@ -2640,7 +2590,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-06-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270306T120000
 DTEND:20270306T140000
 SUMMARY:Haftanın en zayıf konusunu yeniden çalış
@@ -2652,7 +2602,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-06-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270307T150000
 DTEND:20270307T170000
 SUMMARY:Coğrafya: Coğrafya soru + tekrar: iklim\, nüfus\, ekonomi
@@ -2665,7 +2615,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-06-5@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270307T170000
 DTEND:20270307T180000
 SUMMARY:Sözel: Mantık seti: sözel ve sayısal
@@ -2679,7 +2629,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-07-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270307T120000
 DTEND:20270307T140000
 SUMMARY:Haftalık tekrar: bu haftanın konuları
@@ -2691,7 +2641,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-07-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270307T200000
 DTEND:20270307T230000
 SUMMARY:Deneme 6 (süre tutarak) + ilk analiz
@@ -2704,7 +2654,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-08-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270308T160000
 DTEND:20270308T180000
 SUMMARY:Eğitim Bilimleri: Program Okuryazarlığı (40 soru + analiz)
@@ -2717,7 +2667,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-08-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270308T220000
 DTEND:20270309T000000
 SUMMARY:Sayısal: Oran-orantı ve denklemler
@@ -2730,7 +2680,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-09-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270309T160000
 DTEND:20270309T180000
 SUMMARY:Eğitim Bilimleri: Ölçme ve Değerlendirme (40 soru + analiz)
@@ -2743,7 +2693,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-09-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270309T220000
 DTEND:20270310T000000
 SUMMARY:Sözel: Sözel mantık
@@ -2756,7 +2706,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-10-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270310T160000
 DTEND:20270310T180000
 SUMMARY:Eğitim Bilimleri: Rehberlik (40 soru + analiz)
@@ -2769,7 +2719,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-10-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270310T220000
 DTEND:20270311T000000
 SUMMARY:Mevzuat: Mevzuat soru + madde tekrarı: 1739\, 222\, 7528
@@ -2782,7 +2732,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-11-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270311T160000
 DTEND:20270311T180000
 SUMMARY:Eğitim Bilimleri: Öğretim Teknolojileri (40 soru + analiz)
@@ -2795,7 +2745,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-11-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270311T220000
 DTEND:20270312T000000
 SUMMARY:Tarih: Tarih soru + tekrar: Atatürk ilkeleri\, çağdaş tarih
@@ -2808,7 +2758,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-12-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270312T160000
 DTEND:20270312T180000
 SUMMARY:Eğitim Bilimleri: Türk Millî Eğitim Sistemi (40 soru + analiz)
@@ -2821,7 +2771,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-12-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270312T220000
 DTEND:20270313T000000
 SUMMARY:Sayısal: Problemler
@@ -2834,7 +2784,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-13-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270313T120000
 DTEND:20270313T140000
 SUMMARY:Haftanın en zayıf konusunu yeniden çalış
@@ -2846,7 +2796,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-13-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270313T200000
 DTEND:20270313T220000
 SUMMARY:Coğrafya: Coğrafya soru + tekrar: konum\, yer şekilleri\, su
@@ -2859,7 +2809,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-13-5@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270313T220000
 DTEND:20270313T230000
 SUMMARY:Sözel: Mantık seti: sözel ve sayısal
@@ -2873,7 +2823,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-14-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270314T120000
 DTEND:20270314T140000
 SUMMARY:Haftalık tekrar: bu haftanın konuları
@@ -2885,7 +2835,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-14-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270314T200000
 DTEND:20270314T230000
 SUMMARY:Deneme 7 (süre tutarak) + ilk analiz
@@ -2898,7 +2848,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-15-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270315T160000
 DTEND:20270315T180000
 SUMMARY:Eğitim Bilimleri: Maarif Modeli (40 soru + analiz)
@@ -2911,7 +2861,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-15-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270315T220000
 DTEND:20270316T000000
 SUMMARY:Sayısal: Sayısal mantık
@@ -2924,7 +2874,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-16-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270316T160000
 DTEND:20270316T180000
 SUMMARY:Eğitim Bilimleri: Eğitimin Temelleri (40 soru + analiz)
@@ -2937,7 +2887,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-16-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270316T220000
 DTEND:20270317T000000
 SUMMARY:Sözel: Cümlede anlam + anlatım bozukluğu
@@ -2950,7 +2900,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-17-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270317T160000
 DTEND:20270317T180000
 SUMMARY:Eğitim Bilimleri: Gelişim Psikolojisi (40 soru + analiz)
@@ -2963,7 +2913,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-17-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270317T220000
 DTEND:20270318T000000
 SUMMARY:Mevzuat: Mevzuat soru + madde tekrarı: Anayasa\, temel haklar\, i
@@ -2977,7 +2927,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-18-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270318T160000
 DTEND:20270318T180000
 SUMMARY:Eğitim Bilimleri: Öğrenme Psikolojisi (40 soru + analiz)
@@ -2990,7 +2940,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-18-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270318T220000
 DTEND:20270319T000000
 SUMMARY:Tarih: Tarih soru + tekrar: Osmanlı\, Millî Mücadele
@@ -3003,7 +2953,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-19-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270319T160000
 DTEND:20270319T180000
 SUMMARY:Eğitim Bilimleri: Öğretim Yöntem ve Teknikleri (40 soru + anal
@@ -3017,7 +2967,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-19-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270319T220000
 DTEND:20270320T000000
 SUMMARY:Sayısal: Sözel + sayısal mantık setleri (2+2)
@@ -3031,7 +2981,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-20-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270320T120000
 DTEND:20270320T140000
 SUMMARY:Haftanın en zayıf konusunu yeniden çalış
@@ -3043,7 +2993,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-20-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270321T150000
 DTEND:20270321T170000
 SUMMARY:Coğrafya: Coğrafya soru + tekrar: iklim\, nüfus\, ekonomi
@@ -3056,7 +3006,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-20-5@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270321T170000
 DTEND:20270321T180000
 SUMMARY:Sözel: Mantık seti: sözel ve sayısal
@@ -3070,7 +3020,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-21-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270321T120000
 DTEND:20270321T140000
 SUMMARY:Haftalık tekrar: bu haftanın konuları
@@ -3082,7 +3032,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-21-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270321T200000
 DTEND:20270321T230000
 SUMMARY:Deneme 8 (süre tutarak) + ilk analiz
@@ -3095,7 +3045,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-22-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270322T160000
 DTEND:20270322T180000
 SUMMARY:Eğitim Bilimleri: Sınıf Yönetimi (40 soru + analiz)
@@ -3108,7 +3058,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-22-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270322T220000
 DTEND:20270323T000000
 SUMMARY:Sayısal: Grafik ve tablo
@@ -3121,7 +3071,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-23-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270323T160000
 DTEND:20270323T180000
 SUMMARY:Eğitim Bilimleri: Program Okuryazarlığı (40 soru + analiz)
@@ -3134,7 +3084,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-23-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270323T220000
 DTEND:20270324T000000
 SUMMARY:Sözel: Sözcük\, deyim\, söz sanatları
@@ -3147,7 +3097,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-24-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270324T160000
 DTEND:20270324T180000
 SUMMARY:Eğitim Bilimleri: Ölçme ve Değerlendirme (40 soru + analiz)
@@ -3160,7 +3110,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-24-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270324T220000
 DTEND:20270325T000000
 SUMMARY:Mevzuat: Mevzuat soru + madde tekrarı: 1739\, 222\, 7528
@@ -3173,7 +3123,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-25-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270325T160000
 DTEND:20270325T180000
 SUMMARY:Eğitim Bilimleri: Rehberlik (40 soru + analiz)
@@ -3186,7 +3136,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-25-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270325T220000
 DTEND:20270326T000000
 SUMMARY:Tarih: Tarih soru + tekrar: İslamiyet öncesi\, Türk-İslam devl
@@ -3200,7 +3150,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-26-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270326T160000
 DTEND:20270326T180000
 SUMMARY:Eğitim Bilimleri: Öğretim Teknolojileri (40 soru + analiz)
@@ -3213,7 +3163,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-26-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270326T220000
 DTEND:20270327T000000
 SUMMARY:Sayısal: Problemler
@@ -3226,7 +3176,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-27-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270327T120000
 DTEND:20270327T140000
 SUMMARY:Haftanın en zayıf konusunu yeniden çalış
@@ -3238,7 +3188,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-27-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270327T200000
 DTEND:20270327T220000
 SUMMARY:Coğrafya: Coğrafya soru + tekrar: konum\, yer şekilleri\, su
@@ -3251,7 +3201,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-27-5@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270327T220000
 DTEND:20270327T230000
 SUMMARY:Sözel: Mantık seti: sözel ve sayısal
@@ -3265,7 +3215,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-28-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270328T120000
 DTEND:20270328T140000
 SUMMARY:Haftalık tekrar: bu haftanın konuları
@@ -3277,7 +3227,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-28-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270328T200000
 DTEND:20270328T230000
 SUMMARY:Deneme 9 (süre tutarak) + ilk analiz
@@ -3290,7 +3240,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-29-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270329T160000
 DTEND:20270329T180000
 SUMMARY:Eğitim Bilimleri: Türk Millî Eğitim Sistemi (40 soru + analiz)
@@ -3303,7 +3253,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-29-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270329T220000
 DTEND:20270330T000000
 SUMMARY:Sayısal: Sayılar\, bölünebilme\, kesirler
@@ -3316,7 +3266,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-30-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270330T160000
 DTEND:20270330T180000
 SUMMARY:Eğitim Bilimleri: Maarif Modeli (40 soru + analiz)
@@ -3329,7 +3279,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-30-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270330T220000
 DTEND:20270331T000000
 SUMMARY:Sözel: Paragrafta anlam
@@ -3343,7 +3293,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-31-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270331T160000
 DTEND:20270331T180000
 SUMMARY:Eğitim Bilimleri: Eğitimin Temelleri (40 soru + analiz)
@@ -3356,7 +3306,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-31-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270331T220000
 DTEND:20270401T000000
 SUMMARY:Mevzuat: Mevzuat soru + madde tekrarı: Anayasa\, temel haklar\, i
@@ -3370,7 +3320,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-01-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270401T160000
 DTEND:20270401T180000
 SUMMARY:Eğitim Bilimleri: Gelişim Psikolojisi (40 soru + analiz)
@@ -3383,7 +3333,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-01-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270401T220000
 DTEND:20270402T000000
 SUMMARY:Tarih: Tarih soru + tekrar: Osmanlı\, Millî Mücadele
@@ -3396,7 +3346,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-02-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270402T160000
 DTEND:20270402T180000
 SUMMARY:Eğitim Bilimleri: Öğrenme Psikolojisi (40 soru + analiz)
@@ -3409,7 +3359,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-02-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270402T220000
 DTEND:20270403T000000
 SUMMARY:Sayısal: Sözel + sayısal mantık setleri (2+2)
@@ -3423,7 +3373,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-03-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270403T120000
 DTEND:20270403T140000
 SUMMARY:Haftanın en zayıf konusunu yeniden çalış
@@ -3435,7 +3385,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-03-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270404T200000
 DTEND:20270404T220000
 SUMMARY:Coğrafya: Coğrafya soru + tekrar: iklim\, nüfus\, ekonomi
@@ -3448,7 +3398,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-03-5@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270404T220000
 DTEND:20270404T230000
 SUMMARY:Sözel: Mantık seti: sözel ve sayısal
@@ -3462,7 +3412,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-04-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270404T150000
 DTEND:20270404T170000
 SUMMARY:Haftalık tekrar: bu haftanın konuları
@@ -3474,7 +3424,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-04-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270404T100000
 DTEND:20270404T130000
 SUMMARY:Deneme 10 (süre tutarak) + ilk analiz
@@ -3487,7 +3437,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-05-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270405T160000
 DTEND:20270405T180000
 SUMMARY:Eğitim Bilimleri: Öğretim Yöntem ve Teknikleri (40 soru + anal
@@ -3501,7 +3451,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-05-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270405T220000
 DTEND:20270406T000000
 SUMMARY:Sayısal: Problemler
@@ -3514,7 +3464,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-06-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270406T160000
 DTEND:20270406T180000
 SUMMARY:Eğitim Bilimleri: Türk Millî Eğitim Sistemi (40 soru + analiz)
@@ -3527,7 +3477,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-06-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270406T220000
 DTEND:20270407T000000
 SUMMARY:Sözel: Sözel mantık
@@ -3540,7 +3490,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-07-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270407T160000
 DTEND:20270407T180000
 SUMMARY:Eğitim Bilimleri: Program Okuryazarlığı (40 soru + analiz)
@@ -3553,7 +3503,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-07-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270407T220000
 DTEND:20270408T000000
 SUMMARY:Mevzuat: Mevzuat soru + madde tekrarı: 1739\, 222\, 7528
@@ -3566,7 +3516,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-08-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270408T160000
 DTEND:20270408T180000
 SUMMARY:Eğitim Bilimleri: Ölçme ve Değerlendirme (40 soru + analiz)
@@ -3579,7 +3529,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-08-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270408T220000
 DTEND:20270409T000000
 SUMMARY:Tarih: Tarih soru + tekrar: Atatürk ilkeleri\, çağdaş tarih
@@ -3592,7 +3542,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-09-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270409T160000
 DTEND:20270409T180000
 SUMMARY:Eğitim Bilimleri: Rehberlik (40 soru + analiz)
@@ -3605,7 +3555,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-09-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270409T220000
 DTEND:20270410T000000
 SUMMARY:Sayısal: Grafik ve tablo
@@ -3618,7 +3568,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-10-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270410T120000
 DTEND:20270410T140000
 SUMMARY:Haftanın en zayıf konusunu yeniden çalış
@@ -3630,7 +3580,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-10-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270410T200000
 DTEND:20270410T220000
 SUMMARY:Coğrafya: Coğrafya soru + tekrar: konum\, yer şekilleri\, su
@@ -3643,7 +3593,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-10-5@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270410T220000
 DTEND:20270410T230000
 SUMMARY:Sözel: Mantık seti: sözel ve sayısal
@@ -3657,7 +3607,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-11-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270411T150000
 DTEND:20270411T170000
 SUMMARY:Haftalık tekrar: bu haftanın konuları
@@ -3669,7 +3619,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-11-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270411T100000
 DTEND:20270411T130000
 SUMMARY:Deneme 11 (süre tutarak) + ilk analiz
@@ -3682,7 +3632,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-12-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270412T160000
 DTEND:20270412T180000
 SUMMARY:Eğitim Bilimleri: Denemede yanlış çıkan EB konuları
@@ -3696,7 +3646,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-12-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270412T220000
 DTEND:20270413T000000
 SUMMARY:Sayısal: Sayısal + sözel mantık setleri
@@ -3710,7 +3660,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-13-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270413T160000
 DTEND:20270413T180000
 SUMMARY:Deneme 12
@@ -3723,7 +3673,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-13-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270413T220000
 DTEND:20270414T000000
 SUMMARY:Deneme analizi: yanlış konuları listele
@@ -3735,7 +3685,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-14-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270414T160000
 DTEND:20270414T180000
 SUMMARY:Eğitim Bilimleri: Denemede yanlış çıkan EB konuları
@@ -3749,7 +3699,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-14-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270414T220000
 DTEND:20270415T000000
 SUMMARY:Mevzuat: Mevzuat hızlı tekrar + soru
@@ -3762,7 +3712,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-15-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270415T160000
 DTEND:20270415T180000
 SUMMARY:Deneme 13
@@ -3775,7 +3725,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-15-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270415T220000
 DTEND:20270416T000000
 SUMMARY:Deneme analizi: yanlış konuları listele
@@ -3787,7 +3737,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-16-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270416T160000
 DTEND:20270416T180000
 SUMMARY:Eğitim Bilimleri: Denemede yanlış çıkan EB konuları
@@ -3801,7 +3751,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-16-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270416T220000
 DTEND:20270417T000000
 SUMMARY:Sayısal: Problemler
@@ -3814,7 +3764,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-17-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270417T120000
 DTEND:20270417T140000
 SUMMARY:Zayıf konu tekrarı
@@ -3826,7 +3776,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-17-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270418T200000
 DTEND:20270418T220000
 SUMMARY:Tarih: Tarih soru + tekrar: Osmanlı\, Millî Mücadele
@@ -3839,7 +3789,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-17-5@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270418T220000
 DTEND:20270418T230000
 SUMMARY:Sözel: Mantık seti: sözel ve sayısal
@@ -3853,7 +3803,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-18-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270418T150000
 DTEND:20270418T170000
 SUMMARY:Haftalık tekrar: bu haftanın konuları
@@ -3865,7 +3815,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-18-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270418T100000
 DTEND:20270418T130000
 SUMMARY:Deneme 14 (süre tutarak) + ilk analiz
@@ -3878,7 +3828,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-19-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270419T160000
 DTEND:20270419T180000
 SUMMARY:Eğitim Bilimleri: Denemede yanlış çıkan EB konuları
@@ -3892,7 +3842,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-19-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270419T220000
 DTEND:20270420T000000
 SUMMARY:Sayısal: Sayısal + sözel mantık setleri
@@ -3906,7 +3856,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-20-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270420T160000
 DTEND:20270420T180000
 SUMMARY:Deneme 15
@@ -3919,7 +3869,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-20-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270420T220000
 DTEND:20270421T000000
 SUMMARY:Deneme analizi: yanlış konuları listele
@@ -3931,7 +3881,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-21-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270421T160000
 DTEND:20270421T180000
 SUMMARY:Eğitim Bilimleri: Denemede yanlış çıkan EB konuları
@@ -3945,7 +3895,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-21-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270421T220000
 DTEND:20270422T000000
 SUMMARY:Mevzuat: Mevzuat hızlı tekrar + soru
@@ -3958,7 +3908,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-22-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270422T160000
 DTEND:20270422T180000
 SUMMARY:Deneme 16
@@ -3971,7 +3921,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-22-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270422T220000
 DTEND:20270423T000000
 SUMMARY:Deneme analizi: yanlış konuları listele
@@ -3983,7 +3933,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-23-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270423T160000
 DTEND:20270423T180000
 SUMMARY:Eğitim Bilimleri: Denemede yanlış çıkan EB konuları
@@ -3997,7 +3947,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-23-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270423T220000
 DTEND:20270424T000000
 SUMMARY:Sayısal: Grafik ve tablo
@@ -4010,7 +3960,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-24-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270424T120000
 DTEND:20270424T140000
 SUMMARY:Zayıf konu tekrarı
@@ -4022,7 +3972,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-24-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270424T200000
 DTEND:20270424T220000
 SUMMARY:Coğrafya: Coğrafya soru + tekrar: iklim\, nüfus\, ekonomi
@@ -4035,7 +3985,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-24-5@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270424T220000
 DTEND:20270424T230000
 SUMMARY:Sözel: Mantık seti: sözel ve sayısal
@@ -4049,7 +3999,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-25-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270425T150000
 DTEND:20270425T170000
 SUMMARY:Haftalık tekrar: bu haftanın konuları
@@ -4061,7 +4011,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-25-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270425T100000
 DTEND:20270425T130000
 SUMMARY:Deneme 17 (süre tutarak) + ilk analiz
@@ -4074,7 +4024,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-26-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270426T160000
 DTEND:20270426T180000
 SUMMARY:Eğitim Bilimleri: Denemede yanlış çıkan EB konuları
@@ -4088,7 +4038,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-26-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270426T220000
 DTEND:20270427T000000
 SUMMARY:Sayısal: Sayısal + sözel mantık setleri
@@ -4102,7 +4052,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-27-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270427T160000
 DTEND:20270427T180000
 SUMMARY:Deneme 18
@@ -4115,7 +4065,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-27-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270427T220000
 DTEND:20270428T000000
 SUMMARY:Deneme analizi: yanlış konuları listele
@@ -4127,7 +4077,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-28-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270428T160000
 DTEND:20270428T180000
 SUMMARY:Eğitim Bilimleri: Denemede yanlış çıkan EB konuları
@@ -4141,7 +4091,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-28-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270428T220000
 DTEND:20270429T000000
 SUMMARY:Mevzuat: Mevzuat hızlı tekrar + soru
@@ -4154,7 +4104,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-29-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270429T160000
 DTEND:20270429T180000
 SUMMARY:Deneme 19
@@ -4167,7 +4117,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-29-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270429T220000
 DTEND:20270430T000000
 SUMMARY:Deneme analizi: yanlış konuları listele
@@ -4179,7 +4129,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-30-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270430T160000
 DTEND:20270430T180000
 SUMMARY:Eğitim Bilimleri: Denemede yanlış çıkan EB konuları
@@ -4193,7 +4143,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-30-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270430T220000
 DTEND:20270501T000000
 SUMMARY:Sayısal: Problemler
@@ -4206,7 +4156,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-01-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270501T120000
 DTEND:20270501T140000
 SUMMARY:Zayıf konu tekrarı
@@ -4218,7 +4168,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-01-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270502T200000
 DTEND:20270502T220000
 SUMMARY:Tarih: Tarih soru + tekrar: Atatürk ilkeleri\, çağdaş tarih
@@ -4231,7 +4181,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-01-5@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270502T220000
 DTEND:20270502T230000
 SUMMARY:Sözel: Mantık seti: sözel ve sayısal
@@ -4245,7 +4195,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-02-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270502T150000
 DTEND:20270502T170000
 SUMMARY:Haftalık tekrar: bu haftanın konuları
@@ -4257,7 +4207,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-02-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270502T100000
 DTEND:20270502T130000
 SUMMARY:Deneme 20 (süre tutarak) + ilk analiz
@@ -4270,7 +4220,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-03-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270503T160000
 DTEND:20270503T180000
 SUMMARY:Eğitim Bilimleri: Denemede yanlış çıkan EB konuları
@@ -4284,7 +4234,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-03-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270503T220000
 DTEND:20270504T000000
 SUMMARY:Sayısal: Sayısal + sözel mantık setleri
@@ -4298,7 +4248,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-04-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270504T160000
 DTEND:20270504T180000
 SUMMARY:Deneme 21
@@ -4311,7 +4261,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-04-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270504T220000
 DTEND:20270505T000000
 SUMMARY:Deneme analizi: yanlış konuları listele
@@ -4323,7 +4273,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-05-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270505T160000
 DTEND:20270505T180000
 SUMMARY:Eğitim Bilimleri: EB özet tabloları: karıştırılanlar
@@ -4337,7 +4287,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-05-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270505T220000
 DTEND:20270506T000000
 SUMMARY:Tarih: Tarih ve coğrafya kronoloji özeti
@@ -4351,7 +4301,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-06-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270506T160000
 DTEND:20270506T180000
 SUMMARY:Mevzuat: Mevzuat madde özetleri
@@ -4364,7 +4314,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-06-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270506T220000
 DTEND:20270507T000000
 SUMMARY:Yanlış defteri son okuma
@@ -4376,7 +4326,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-07-0@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270507T160000
 DTEND:20270507T180000
 SUMMARY:Hafif genel bakış: özet sayfaları (1 saat)
@@ -4388,7 +4338,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-07-1@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART:20270507T220000
 DTEND:20270508T000000
 SUMMARY:Dinlen\, belgeleri hazırla\, erken uyu
@@ -4400,7 +4350,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hat-h@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART;VALUE=DATE:20270315
 SUMMARY:AGS başvurusuna hazırlan
 DESCRIPTION:Diploma ve formasyon belgen elinin altında olsun. e-Devlet’
@@ -4413,7 +4363,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hat-k@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART;VALUE=DATE:20270319
 SUMMARY:2027 AGS kılavuzunu kontrol et
 DESCRIPTION:Alanının puan türü ve başvuru şartları değişmiş mi? 
@@ -4426,7 +4376,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hat-b@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART;VALUE=DATE:20270319
 SUMMARY:AGS başvurusu başladı
 DESCRIPTION:Başvuru yeri: ais.osym.gov.tr. Son güne bırakma.
@@ -4438,7 +4388,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hat-b2@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART;VALUE=DATE:20270329
 SUMMARY:AGS başvurusu: son gün
 DESCRIPTION:Başvuru yeri: ais.osym.gov.tr. Son güne bırakma.
@@ -4450,7 +4400,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hat-g@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART;VALUE=DATE:20270406
 SUMMARY:Geç başvuru günü
 DESCRIPTION:Başvurunu yapmadıysan bugün son şansın: ais.osym.gov.tr
@@ -4462,7 +4412,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sinav@ags-ajanda
-DTSTAMP:20261223T090001Z
+DTSTAMP:20261223T090000Z
 DTSTART;VALUE=DATE:20270508
 SUMMARY:AGS sınav günü
 END:VEVENT
