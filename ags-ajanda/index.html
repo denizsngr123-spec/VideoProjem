@@ -168,7 +168,7 @@ details summary{cursor:pointer;min-height:44px;display:flex;align-items:center;f
 .pr7 h3{margin:18px 0 6px}.pr7>p{margin:0 0 8px}
 .b7{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:8px;margin:10px 0 4px;text-align:center;max-width:560px}
 .b7 .cb{position:relative;height:120px;margin-top:8px;border-radius:6px 6px 0 0;background:var(--fill);border-bottom:2px solid var(--line)}
-.b7 .cb i{position:absolute;inset:auto 0 0;background:var(--mt);border-radius:4px 4px 0 0}.b7 .cb b{position:absolute;left:0;right:0;font-size:16px;line-height:22px}
+.b7 .cb i{position:absolute;inset:auto 0 0;background:var(--mt);border-radius:4px 4px 0 0}.b7 .cb .n{background:color-mix(in srgb,var(--mt) 32%,var(--card))}.b7 .cb b{position:absolute;left:0;right:0;font-size:16px;line-height:22px}
 .b7 .cb.yok{background:none;border:1.5px dashed var(--line)}.b7 .cb.yok b{top:48px;color:var(--soft)}
 .b7 span{display:block;font-weight:700;font-size:14px;margin-top:4px}.b7 small{display:block;min-height:18px;color:var(--soft);font-size:12px;line-height:18px;white-space:nowrap}
 .d4{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:4px 0 12px;max-width:560px}@media(min-width:560px){.d4{grid-template-columns:repeat(4,minmax(0,1fr))}}
@@ -209,8 +209,7 @@ details summary{cursor:pointer;min-height:44px;display:flex;align-items:center;f
 .tp button{display:flex;width:100%;align-items:center;justify-content:space-between;gap:12px;text-align:left;padding:4px 2px;font-weight:600;border-bottom:1px solid var(--line);border-radius:0;line-height:1.3}
 .pip{display:flex;gap:3px;flex:none}.pip i{width:13px;height:13px;border-radius:4px;border:2px solid var(--c)}.pip i.on{background:var(--c)}
 .okk{flex:1 0 100%;display:flex;flex-wrap:wrap;gap:8px;align-items:end}.okk label{flex:1 1 250px;margin:0}.okk details{flex:1 0 100%}.okk details div{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 0;border-top:1px solid var(--line)}.okk details span{min-width:0;overflow-wrap:anywhere}.okk small{display:block}.okp{flex:1 0 100%}
-.prg{flex:1 0 100%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
-.uc{flex:1 0 100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;align-items:end}.kt .uc{margin:6px 0 4px}
+.uc{flex:1 0 100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;align-items:end}.dort{grid-template-columns:repeat(2,minmax(0,1fr))}@media(min-width:700px){.dort{grid-template-columns:repeat(4,minmax(0,1fr))}}.kt .uc{margin:6px 0 4px}
 .pgc{margin-bottom:16px}.pgc h4{margin:0;font-size:16px}.pgc p{margin:2px 0 6px;color:var(--soft);font-size:15px}.pgc svg{display:block;width:100%}.pgc text{font:600 13px Nunito,sans-serif;fill:var(--soft)}
 .zk{display:flex;width:100%;min-height:44px;align-items:center;justify-content:space-between;gap:12px;text-align:left;font-weight:600;border-top:1px solid var(--line);border-radius:0;padding:4px 2px;line-height:1.3}.zk small{white-space:nowrap}
 .kl summary{scroll-margin-top:12px}
@@ -441,7 +440,7 @@ const TEMA={
 const DAY=['Pazar','Pazartesi','Salı','Çarşamba','Perşembe','Cuma','Cumartesi'],DS=['Pt','Sa','Ça','Pe','Cu','Ct','Pz'];
 const HAB=['Telefonsuz çalıştım','Yanlış defteri','Zamanında uyudum'];
 // Her günün görevleri. Alışkanlıklarla aynı kayıtta dururlar: sıra numaraları 3-6. Dördüncü değer: süre (dk), beşincisi sayacın kayıt harfi.
-const GUN=[[3,'20 dk kitap okuma','İstediğin bir kitaptan',20,'g'],[4,'20 paragraf sorusu','Marka Paragraf Soru Bankası'],[5,'Çalıştığın kadar soru','O günün konusundan'],[6,'15 dk yanlış tekrarı','Yatmadan önce, yanlış defterinden',15,'y']];
+const GUN=[[3,'20 dk kitap okuma','İstediğin bir kitaptan',20,'g'],[4,'Çözebildiğin kadar paragraf','Marka Paragraf Soru Bankası'],[5,'Çalıştığın kadar soru','O günün konusundan'],[6,'15 dk yanlış tekrarı','Yatmadan önce, yanlış defterinden',15,'y']];
 const gt=id=>GUN.find(g=>g[4]&&id?.startsWith(g[4]+'-2'));
 /* Tam gün müsait olunan günler: PLAN'daki iki oturuma ek olarak 09-11, 11-13 ve 14-16. Kayıtlarda sıra numaraları 2, 3, 4. */
 const EK={
@@ -1384,13 +1383,13 @@ const TS={};
 for(const s of SES)if(s.kind==='Konu'){s.test=TN[s.t];s.tk=s.part===s.of?'t':'t'+s.part;(TS[s.test]??=[]).push(s)}
 const TALL=Object.values(TS).flat();
 const tslot=s=>{const e=s.a+s.h;return`${e-1}.15–${e}.00`};
-// Soru sonucu: n boşsa doğru + yanlış sayılır. rn kutuda görünen sayı, p yüzde başarı
-const snc=(r,esk)=>{const v=x=>x==null||!(+x>=0&&+x<=300)?null:+x,d=v(r.d),y=v(r.y),rn=r.n===undefined&&d!=null&&esk?30:v(r.n),n=Math.max(rn||0,(d||0)+(y||0))||null;return{rn,n,d:n?d:null,y,p:n&&d!=null?Math.floor(d/n*100):null}};
-const tr=s=>{const D=doc('q-'+s.test);return snc(D[s.tk]||D['t'+s.part]||{},true)};
+// Soru sonucu: n boşsa doğru + yanlış sayılır, yalnız doğru yazıldıysa sonuç eksiktir. r ile başlayanlar kutuda görünen sayılar, p yüzde başarı; esk: n alanı olmayan eski kaydın soru sayısı
+const snc=(r,esk)=>{const v=x=>x==null||!(+x>=0&&+x<=300)?null:+x,d=v(r.d),y=v(r.y),rn=r.n===undefined&&d!=null&&esk?esk:v(r.n),n=rn==null&&y==null?null:Math.max(rn||0,(d||0)+(y||0))||null;return{rn,rd:d,ry:y,n,d:n?d:null,y,p:n&&d!=null?Math.floor(d/n*100):null}};
+const tr=s=>{const D=doc('q-'+s.test);return snc(D[s.tk]||D['t'+s.part]||{},30)};
 // Günün toplamı d-<gün>.so içindedir; yazılmadıysa oturum kartlarındaki sonuçların toplamı
-const sog=d=>{const L=onDay(d).filter(o=>o.s.test).map(o=>tr(o.s)).filter(x=>x.n),t=q=>L.some(x=>x[q]!=null)?L.reduce((n,x)=>n+(x[q]||0),0):null,k=snc({n:t('n'),d:t('d'),y:t('y')}),o=snc(doc('d-'+d).so||{});return o.n&&o.n>=(k.n||0)?o:k};
-const syz=({n,d,y,p})=>!n?'Kaç soru çözdüysen yaz.':d==null?`${n} soru çözdün. Doğru sayısını da yaz.`:`${n} soruda ${d} doğru, ${y||0} yanlış, ${n-d-(y||0)} boş. Başarın %${p}.`;
-const sku=(k,id,x)=>`<div class="uc">${[['n','Soru sayısı'],['d','Doğru'],['y','Yanlış']].map(([q,l])=>`<label for="${k}-${id}-${q}">${l}<input id="${k}-${id}-${q}" data-${k}="${id}|${q}" inputmode="numeric" maxlength="3" value="${(q==='n'?x.rn:x[q])??''}"></label>`).join('')}</div>`;
+const sog=d=>{const L=onDay(d).filter(o=>o.s.test).map(o=>tr(o.s)).filter(x=>x.n),t=q=>L.some(x=>x[q]!=null)?L.reduce((n,x)=>n+(x[q]||0),0):null,k=snc({n:t('n'),d:t('d'),y:t('y')}),o=snc(doc('d-'+d).so||{});return o.n>=(k.n||0)||!k.n?o:k};
+const syz=({n,d,y,p,rd})=>!n?(rd!=null?'Soru sayısını da yaz.':'Kaç soru çözdüysen yaz.'):d==null?`${n} soru çözdün. Doğru sayısını da yaz.`:`${n} soruda ${d} doğru, ${y||0} yanlış, ${n-d-(y||0)} boş. Başarın %${p}.`;
+const sku=(k,id,x,ek='')=>`<div class="uc ${ek&&'dort'}">${[['n','Soru sayısı'],['d','Doğru'],['y','Yanlış']].map(([q,l])=>`<label for="${k}-${id}-${q}">${l}<input id="${k}-${id}-${q}" data-${k}="${id}|${q}" inputmode="numeric" maxlength="3" value="${x['r'+q]??''}"></label>`).join('')+ek}</div>`;
 const sobox=d=>d>today()?'':(x=>sku('so',d,x)+`<p class="okp mut" id="sr-${d}">${syz(x)}</p>`)(sog(d));
 // Üç kutu birlikte denetlenir; geçerliyse { n, d, y }, değilse uyarı yazısı döner
 const sal=(k,id)=>{const E=['n','d','y'].map(q=>$(k+'-'+id+'-'+q)),v=E.map(e=>e.value.trim()===''?null:+e.value.trim()),t=v.map((n,i)=>n===null||Number.isInteger(n)&&n>=(i?0:1)&&n<=300),top=v[0]===null||(v[1]||0)+(v[2]||0)<=v[0];
@@ -1488,29 +1487,30 @@ function ozet(w,p){
  const t=today(),a=add('2026-12-21',(w-1)*7);if((a<START?START:a)>t)return'';
  const n=new Date(),hh=n.getHours()+n.getMinutes()/60,O=haftaO(w),D=O.filter(o=>o.x.done),bit=o=>o.e<t||o.e===t&&hh>=o.s.a+o.s.h,G=O.filter(o=>!o.x.done&&bit(o));
  const T=O.filter(o=>o.s.test),R=T.map(o=>[o.s,tr(o.s).p]).filter(x=>x[1]!=null),days=[...Array(7)].map((_,i)=>add(a,i)).filter(d=>d>=START&&d<=LAST),P=days.map(prg),av=L=>L.length?L.reduce((x,y)=>x+y,0)/L.length:null;
- const pg=days.filter(d=>hab(d,4)).length,pd1=av(P.map(x=>x.d).filter(x=>x!=null)),pm=av(P.map(x=>x.m).filter(x=>x!=null)),ge=SUB.map(([n],k)=>[n,sa(G.filter(o=>o.s.k===k))]).filter(x=>x[1]).sort((x,y)=>y[1]-x[1]);
+ const pg=days.filter(d=>hab(d,4)).length,pd1=P.filter(x=>x.d!=null),pm=av(P.map(x=>x.m).filter(x=>x!=null)),ge=SUB.map(([n],k)=>[n,sa(G.filter(o=>o.s.k===k))]).filter(x=>x[1]).sort((x,y)=>y[1]-x[1]);
  const C=[];
  if(!O.some(bit))C.push('Bu haftanın ilk oturumu henüz bitmedi.');
  else C.push(ge.length?`<b>Geride kalan:</b> ${ge.map(([n,h])=>`${n} ${h} saat`).join(', ')}. ${t<=LAST?'Telafi listesi Bugün sayfasının altında.':''}`:'<b>Geride kalan dersin yok.</b>');
  if(w>2&&O.every(bit)){const f=sa(D)-sa(haftaO(w-1).filter(o=>o.x.done));C.push(f?`Önceki haftadan ${Math.abs(f)} saat ${f>0?'fazla':'az'} çalıştın.`:'Önceki haftayla aynı süre çalıştın.')}
  const SO=days.filter(d=>d<=t).map(sog).filter(x=>x.n),SD=SO.filter(x=>x.d!=null),top=(L,q)=>L.reduce((n,x)=>n+x[q],0);
  if(SO.length)C.push(`<b>Çözdüğün soru:</b> ${top(SO,'n')}${SD.length?`, ${top(SD,'d')} doğru (%${Math.floor(top(SD,'d')/top(SD,'n')*100)})`:''}.`);
- if(pd1!=null||pm!=null)C.push(`<b>Paragraf ortalaman:</b> ${[pd1!=null?num(pd1)+' / 20 doğru':'',pm!=null?num(pm)+' dakika':''].filter(Boolean).join(', ')}.`);
+ if(pd1.length||pm!=null)C.push(`<b>Paragraf:</b> ${[pd1.length?`${top(pd1,'n')} soruda ${top(pd1,'d')} doğru (%${Math.floor(top(pd1,'d')/top(pd1,'n')*100)})`:'',pm!=null?'günde ortalama '+num(pm)+' dakika':''].filter(Boolean).join(', ')}.`);
  for(const o of O.filter(o=>o.s.no)){const x=doc('e-'+o.s.no).p;if(x!=null)C.push(`<b>Deneme ${o.s.no}:</b> ${num(x)} puan.`)}
  const Z=R.filter(x=>x[1]<70).sort((x,y)=>x[1]-y[1]);
  return`<h2 class="sec">Haftanın özeti</h2><div class="two oz"><div class="box"><div class="fig"><div><b>${sa(D)}</b><span>/ ${sa(O)} saat</span></div><div><b>${R.length}</b><span>/ ${T.length} konu testi</span></div><div><b>${pg}</b><span>/ ${days.length} gün paragraf</span></div><div><b>${R.length?'%'+Math.round(av(R.map(x=>x[1]))):'–'}</b><span>test başarısı</span></div></div>${C.map(c=>`<p>${c}</p>`).join('')}${Z.length?`<div class="kt"><b>Bu hafta %70’in altında kalanlar</b>${Z.map(([q])=>`<button class="zk" id="${p}z-${q.id}" data-a="konu" data-v="${q.test}"><span>${esc(q.t)}${q.of>1?`, ${q.part}/${q.of}`:''}</span><small>${(x=>x.d+' / '+x.n)(tr(q))}</small></button>`).join('')}</div>`:''}</div>
  <div class="box"><h3>Derslere göre saat</h3>${SUB.map(([n],k)=>{const x=O.filter(o=>o.s.k===k),b=sa(x),c=sa(x.filter(o=>o.x.done));return b?`<div class="pb" ${st(k)}><span>${n}</span><em>${c} / ${b}</em><div><i style="width:${c/b*100}%"></i></div></div>`:''}).join('')}</div></div>`;
 }
-// Haftalık paragraf raporu. Puan = haftanın doğrusu / (gün x 20). Çözülmeyen gün 0 sayılır; işaretli ama doğrusu yazılmamış gün hesaba girmez.
+// Haftalık paragraf raporu. Puan = haftanın doğrusu / çözülen soru. Çözülmeyen gün, çözülen günlerin ortalaması kadar boş soru sayılır; işaretli ama doğrusu yazılmamış gün hesaba girmez.
 const DRC=[['Çok kötü',0,'#c62f36','M7 7l10 10M17 7 7 17'],['Kötü',50,'#b4530a','M12 6v12m-5-5 5 5 5-5'],['İyi',70,'#1f6fe0','m5 12.5 4.500 4.500L19 7.500'],['Çok iyi',85,'#15804b','m12 4 2.400 5.200 5.600.600-4.200 3.800 1.200 5.600L12 16.300 7 19.200l1.200-5.600L4 9.800l5.600-.600z']];
 function phaf(w){
  const a=add('2026-12-21',(w-1)*7),days=[...Array(7)].map((_,i)=>add(a,i)).filter(d=>d>=START&&d<=LAST),e=days.at(-1),t=today();
- const G=days.map(d=>({g:d,...prg(d),h:hab(d,4)})),K=G.filter(x=>x.d!=null),B=G.filter(x=>x.d==null&&x.h),Y=G.filter(x=>x.d==null&&!x.h),M=G.filter(x=>x.m!=null),top=K.reduce((n,x)=>n+x.d,0),of=(K.length+Y.length)*20,yz=of?top/of*100:0;
+ const G=days.map(d=>({g:d,...prg(d),h:hab(d,4)})),K=G.filter(x=>x.d!=null),B=G.filter(x=>x.d==null&&x.h),Y=G.filter(x=>x.d==null&&!x.h),M=G.filter(x=>x.m!=null),top=K.reduce((n,x)=>n+x.d,0),say=K.reduce((n,x)=>n+x.n,0),gn=K.length?say/K.length:20,bos=Math.round(Y.length*gn),of=say+bos,yz=of?top/of*100:0,Z=K.filter(x=>x.m!=null);
  // İlk hafta 4 gün; kutular sonradan eklendiği için az kayıtla not verilmez
  const not=of&&!(w===1&&K.length<3)&&(K.length||!B.length)?DRC.findLastIndex(x=>yz>=x[1]):null;
- return{w,a:days[0],e,G,K,B,Y,top,of,yz,not,od:K.length?top/K.length:null,om:M.length?M.reduce((n,x)=>n+x.m,0)/M.length:null,bitti:t>e||t===e&&prg(e).d!=null};
+ return{w,a:days[0],e,G,K,B,Y,top,say,gn,bos,of,yz,not,op:say?top/say*100:null,om:M.length?M.reduce((n,x)=>n+x.m,0)/M.length:null,os:Z.length?Z.reduce((n,x)=>n+x.m,0)*60/Z.reduce((n,x)=>n+x.n,0):null,bitti:t>e||t===e&&prg(e).d!=null};
 }
-const b7=p=>`<div class="b7" role="img" aria-label="${p.G.map(x=>`${DAY[pd(x.g).getDay()]} ${x.d!=null?x.d+' doğru'+(x.m!=null?', '+x.m+' dakika':''):x.h?'sonuç yazılmamış':x.g<today()?'çözülmedi':'henüz yok'}`).join('; ')}">${p.G.map(x=>`<div><div class="cb ${x.d==null?'yok':''}">${x.d!=null?`<i style="height:${x.d/20*100}%"></i><b style="bottom:${x.d>3?`calc(${x.d/20*100}% - 25px);color:var(--card)`:x.d/20*100+'%'}">${x.d}</b>`:`<b>${x.h?'?':x.g<today()?'–':''}</b>`}</div><span>${DS[(pd(x.g).getDay()+6)%7]}</span><small>${x.m!=null?x.m+' dk':''}</small></div>`).join('')}</div>`;
+// Açık sütun çözülen soru, koyu sütun doğru
+const b7=p=>{const hi=Math.max(20,...p.K.map(x=>x.n));return`<div class="b7" role="img" aria-label="${p.G.map(x=>`${DAY[pd(x.g).getDay()]} ${x.d!=null?x.n+' soruda '+x.d+' doğru'+(x.m!=null?', '+x.m+' dakika':''):x.h?'sonuç yazılmamış':x.g<today()?'çözülmedi':'henüz yok'}`).join('; ')}">${p.G.map(x=>{const y=x.d/hi*100;return`<div><div class="cb ${x.d==null?'yok':''}">${x.d!=null?`<i class="n" style="height:${x.n/hi*100}%"></i><i style="height:${y}%"></i><b style="bottom:${y>19?`calc(${y}% - 25px);color:var(--card)`:y+'%'}">${x.d}</b>`:`<b>${x.h?'?':x.g<today()?'–':''}</b>`}</div><span>${DS[(pd(x.g).getDay()+6)%7]}</span><small>${x.d!=null?'/ '+x.n:''}</small><small>${x.m!=null?x.m+' dk':''}</small></div>`}).join('')}</div>`};
 const gad=L=>L.map(x=>DAY[pd(x.g).getDay()]).join(', ');
 let ph=0;const sonP=()=>{for(let w=20;w;w--)if(phaf(w).bitti)return w;return 0};
 function prapor(w,bas='Haftanın paragraf raporu'){
@@ -1518,24 +1518,24 @@ function prapor(w,bas='Haftanın paragraf raporu'){
  const p=phaf(w),t=today();if(t<p.e)return'';
  const H=`<h2 class="sec">${bas}</h2>`;
  if(!p.bitti)return H+'<p class="mut" style="margin:-6px 0 0">Bugünün paragraf sonucunu yazınca haftanın raporu burada çıkar.</p>';
- const o=w>1?phaf(w-1):null,C=[],ks=v=>{const s=Math.round(v*3);return`${Math.floor(s/60)?Math.floor(s/60)+' dk ':''}${s%60?s%60+' sn':''}`.trim()};
- C.push(p.Y.length?`<b>Eksik gün:</b> ${gad(p.Y)}. ${p.Y.length*20} soru çözülmedi.`:p.B.length?'<b>Çözmediğin gün yok.</b>':'<b>Eksik günün yok:</b> her gün çözdün.');
+ const o=w>1?phaf(w-1):null,C=[];
+ C.push(p.Y.length?`<b>Eksik gün:</b> ${gad(p.Y)}.`:p.B.length?'<b>Çözmediğin gün yok.</b>':'<b>Eksik günün yok:</b> her gün çözdün.');
  if(p.B.length)C.push(`<b>Doğru sayısı yazılmamış:</b> ${gad(p.B)}. Bu günler nota girmedi.`);
  if(p.K.length){
-  C.push(`<b>Ortalama:</b> günde ${num(p.od)} / 20 doğru${p.om!=null?`, ${num(p.om)} dakika (soru başına ${ks(p.om)})`:''}.`);
-  const S=[...p.K].sort((x,y)=>y.d-x.d),i=S[0],z=S.at(-1);
-  if(i.d!==z.d)C.push(`<b>En iyi gün:</b> ${gad(p.K.filter(x=>x.d===i.d))}, ${i.d} doğru. <b>En düşük gün:</b> ${gad(p.K.filter(x=>x.d===z.d))}, ${z.d} doğru.`);
+  C.push(`<b>Ortalama:</b> günde ${num(p.gn)} soru, %${Math.floor(p.op)} başarı${p.os?`, soru başına ${sny(p.os)}`:''}.`);
+  const S=[...p.K].sort((x,y)=>y.p-x.p),i=S[0].p,z=S.at(-1).p;
+  if(i!==z)C.push(`<b>En iyi gün:</b> ${gad(p.K.filter(x=>x.p===i))}, %${i}. <b>En düşük gün:</b> ${gad(p.K.filter(x=>x.p===z))}, %${z}.`);
  }
  if(p.K.length>2&&o?.K.length>2){
-  const f=p.od-o.od,g=p.om!=null&&o.om!=null?p.om-o.om:null,yon=(v,a,b,u)=>Math.abs(v)<.5?null:`${num(Math.abs(v))} ${u} ${v>0?a:b}`,L=[yon(f,'arttı','azaldı','doğru'),g==null?null:yon(g,'uzadı','kısaldı','dakika')];
-  C.push(`<b>Önceki haftaya göre:</b> ${L[0]||L[1]?[L[0]?'ortalaman '+L[0]:'doğru ortalaman aynı kaldı',L[1]?'süren '+L[1]:''].filter(Boolean).join(', '):'belirgin bir değişiklik yok'}.${f<=-.5&&g<=-.5?' Hızlanırken doğrun düşmüş, biraz yavaşla.':f>=.5&&g<=-.5?' Hem hızlandın hem doğrun arttı.':''}`);
+  const f=p.op-o.op,g=p.os&&o.os?p.os-o.os:0,a=Math.round(Math.abs(f)),b=Math.round(Math.abs(g)),fa=a>=2,ga=b>=2;
+  C.push(`<b>Önceki haftaya göre:</b> ${fa||ga?[fa?`başarın ${a} puan ${f>0?'arttı':'azaldı'}`:'başarın aynı kaldı',ga?`soru başına süren ${sny(b)} ${g>0?'uzadı':'kısaldı'}`:''].filter(Boolean).join(', '):'belirgin bir değişiklik yok'}.${fa&&ga&&g<0?f<0?' Hızlanırken doğrun düşmüş, biraz yavaşla.':' Hem hızlandın hem doğrun arttı.':''}`);
  }
- const yan=p.K.length*20-p.top,bos=p.Y.length*20,n=p.not;
- const ne=n===3?'Aynı düzeni koru. Doğrun düşmeden süreni biraz kısaltmayı dene.':bos>=yan?`En büyük kaybın çözmediğin günler. ${p.Y.length>2?'En az '+Math.min(7,Math.max(4,p.G.length-p.Y.length+2))+' gün':'Her gün'} çöz; yorgun günde yarısını çözmek de boş geçmekten iyidir.`:'En büyük kaybın yanlışlar. Her yanlışta sorunun türünü (ana düşünce, çıkarım, sıralama gibi) yanlış defterine yaz ve en çok çıkan türe çalış.';
- return H+`<div class="box pr7"><p class="mut">${dm(p.a)} – ${dm(p.e)}, 20 soruda doğru sayısı</p>
+ const yan=p.say-p.top,bos=p.bos,n=p.not;
+ const ne=n===3?p.gn<10?'Başarın çok yüksek. Şimdi günlük soru sayını biraz artır.':'Aynı düzeni koru. Doğrun düşmeden süreni biraz kısaltmayı dene.':bos>=yan?`En büyük kaybın çözmediğin günler. ${p.Y.length>2?'En az '+Math.min(7,Math.max(4,p.G.length-p.Y.length+2))+' gün':'Her gün'} çöz; yorgun günde birkaç soru çözmek de boş geçmekten iyidir.`:'En büyük kaybın yanlışlar. Her yanlışta sorunun türünü (ana düşünce, çıkarım, sıralama gibi) yanlış defterine yaz ve en çok çıkan türe çalış.';
+ return H+`<div class="box pr7"><p class="mut">${dm(p.a)} – ${dm(p.e)}. Koyu sütun doğrun, açık sütun ve alttaki sayı çözdüğün soru.</p>
  ${b7(p)}
  <h3>Eksikler ve analiz</h3>${C.map(c=>`<p>${c}</p>`).join('')}
- <h3>Değerlendirme</h3>${n==null?`<p>${p.K.length?'İlk hafta için kayıt az, not verilmedi. En az 3 günün sonucu gerekiyor.':p.B.length?'Doğru sayıları yazılmadığı için not verilemedi.':'Bu hafta paragraf kaydı yok, not verilmedi.'}</p>`:`<div class="d4">${DRC.map(([ad,,c,ik],i)=>`<span class="${i===n?'on':''}" style="--k:${c}" ${i===n?'aria-current="true"':''}>${i===n?`<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${ik}"/></svg>`:''}${ad}</span>`).join('')}</div><p>${p.of} soruda <b>${p.top} doğru</b>, %${Math.floor(p.yz)}.${bos?' Çözmediğin günlerin soruları da sayıldı.':''}</p>${w<20?`<p><b>Önümüzdeki hafta:</b> ${ne}</p>`:''}<p class="mut" style="font-size:14px">Çok iyi: %85 ve üstü. İyi: %70–84. Kötü: %50–69. Çok kötü: %50’nin altı.</p>`}</div>`;
+ <h3>Değerlendirme</h3>${n==null?`<p>${p.K.length?'İlk hafta için kayıt az, not verilmedi. En az 3 günün sonucu gerekiyor.':p.B.length?'Doğru sayıları yazılmadığı için not verilemedi.':'Bu hafta paragraf kaydı yok, not verilmedi.'}</p>`:`<div class="d4">${DRC.map(([ad,,c,ik],i)=>`<span class="${i===n?'on':''}" style="--k:${c}" ${i===n?'aria-current="true"':''}>${i===n?`<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${ik}"/></svg>`:''}${ad}</span>`).join('')}</div><p>${p.K.length?`${p.say} soruda <b>${p.top} doğru</b>, %${Math.floor(p.op)}.${bos?` Çözmediğin günler, ortalama günün kadar boş soru sayıldı; notun %${Math.floor(p.yz)} üzerinden.`:''}`:'Bu hafta hiç paragraf çözmedin.'}</p>${w<20?`<p><b>Önümüzdeki hafta:</b> ${ne}</p>`:''}<p class="mut" style="font-size:14px">Çok iyi: %85 ve üstü. İyi: %70–84. Kötü: %50–69. Çok kötü: %50’nin altı.</p>`}</div>`;
 }
 // Eksik analizi, ders ders: açık yanlış, zayıf konu, çalışılmış ama sonucu yazılmamış konu testi, günü geçmiş oturum
 const defter=()=>ids().filter(i=>i.startsWith('m-')).map(i=>({i,...doc(i)})).filter(m=>!m.del);
@@ -1556,9 +1556,11 @@ function yanliz(){
 }
 const habits=d=>`<div class="hab">${HAB.map((h,i)=>`<button id="h-${d}-${i}" data-a="hab" data-v="${d}|${i}" aria-pressed="${hab(d,i)}"><span class="o"></span>${h}</button>`).join('')}</div>`;
 
-// Paragraf kaydı d-<gün>.pr içindedir: d doğru (0–20), m dakika
-const prg=d=>{const r=doc('d-'+d).pr||{};return{d:r.d??null,m:r.m??null}};
-const prbox=d=>d>today()?'':`<div class="prg">${[['d','Doğru (20 soruda)'],['m','Süre (dakika)']].map(([q,l])=>`<label for="pr-${d}-${q}">${l}<input id="pr-${d}-${q}" data-pr="${d}|${q}" inputmode="numeric" maxlength="3" value="${prg(d)[q]??''}"></label>`).join('')}</div>`;
+// Paragraf kaydı d-<gün>.pr içindedir: n soru (yoksa eski kayıttır, 20 soru), d doğru, y yanlış, m dakika. sn soru başına saniye
+const prg=d=>{const r=doc('d-'+d).pr||{},x=snc(r,20),m=r.m??null;return{...x,m,sn:m&&x.n?m*60/x.n:null}};
+const sny=v=>{const s=Math.round(v);return`${s>59?Math.floor(s/60)+' dk ':''}${s%60?s%60+' sn':''}`.trim()};
+const pyz=x=>syz(x)+(x.sn?` Soru başına ${sny(x.sn)}.`:'');
+const prbox=d=>d>today()?'':(x=>sku('pr',d,x,`<label for="pr-${d}-m">Süre (dakika)<input id="pr-${d}-m" data-pr="${d}|m" inputmode="numeric" maxlength="3" value="${x.m??''}"></label>`)+`<p class="okp mut" id="pt-${d}">${pyz(x)}</p>`)(prg(d));
 // Okuduğum kitaplar: y.k = { <sıra>: { n ad, b başladığı gün, e bitirdiği gün, x silindi } }. Bitiş günü olmayan kitap şu an okunandır.
 const kits=()=>Object.entries(doc('y').k||{}).filter(([,o])=>o&&!o.x).sort((a,b)=>a[0]<b[0]?-1:1),kit0=()=>kits().filter(([,o])=>!o.e).at(-1),kitB=()=>kits().filter(([,o])=>o.e&&o.n).reverse();
 const okbox=d=>{
@@ -1636,8 +1638,8 @@ const VIEW={
  },
  paragraf(){
   const t=today(),L=sonP(),w=ph&&ph<=L?ph:L,b=t>=START&&t<=LAST?phaf(weekOf(t)):null;
-  return`<div class="bar"><h2>Paragraf analizi</h2><p>${b?'Her gün 20 soru. Hafta bitince raporun ve notun çıkar.':t<START?'Program başlayınca paragraf kayıtların burada toplanır.':'Program boyunca çözdüğün paragraflar.'}</p></div>
-  ${b?`${daily(t,4)}${b.bitti?'':`<h2 class="sec">Bu hafta</h2><div class="box pr7">${b7(b)}<p class="mut">${b.K.length?`Şu ana kadar ${b.K.length*20} soruda ${b.top} doğru.`:'Bu hafta henüz sonuç yazmadın.'}</p></div>`}`:''}
+  return`<div class="bar"><h2>Paragraf analizi</h2><p>${b?'Her gün çözebildiğin kadar. Hafta bitince raporun ve notun çıkar.':t<START?'Program başlayınca paragraf kayıtların burada toplanır.':'Program boyunca çözdüğün paragraflar.'}</p></div>
+  ${b?`${daily(t,4)}${b.bitti?'':`<h2 class="sec">Bu hafta</h2><div class="box pr7">${b7(b)}<p class="mut">${b.K.length?`Şu ana kadar ${b.say} soruda ${b.top} doğru, %${Math.floor(b.op)}.`:'Bu hafta henüz sonuç yazmadın.'}</p></div>`}`:''}
   ${L?`${prapor(w,'Haftalık rapor')}${L>1?`<div class="acts" style="margin-top:12px;display:flex;gap:8px"><button class="btn" id="pw0" data-a="phafta" data-v="${w-1}" ${w<2?'disabled style="opacity:.4"':''}>‹ Önceki hafta</button><button class="btn" id="pw1" data-a="phafta" data-v="${w+1}" ${w>=L?'disabled style="opacity:.4"':''}>Sonraki hafta ›</button></div>`:''}`:b?`<h2 class="sec">Haftalık rapor</h2><p class="mut" style="margin:-6px 0 0">İlk raporun ${dm(b.e)} ${DAY[pd(b.e).getDay()]} günü, o günün sonucunu yazınca çıkar.</p>`:''}
   <h2 class="sec">Genel gidiş</h2><div class="box" id="pgr"></div>`;
  },
@@ -1699,18 +1701,18 @@ function live(){
  $('ech').onpointerover=e=>{const i=e.target.dataset?.tip,t=$('tip');t.hidden=i==null;if(i!=null){t.textContent=`Deneme ${P[i][0]}: ${num(P[i][1])}`;t.style.left=Math.min(W-60,Math.max(60,x(P[i][0])))+'px';t.style.top=y(P[i][1])+'px'}};
 }
 
-// Paragraf grafikleri: doğru ve süre ayrı ölçek olduğu için iki ayrı çizim
+// Paragraf grafikleri: başarı, soru sayısı ve süre ayrı ölçek olduğu için üç ayrı çizim
 function pgraf(){
- const L=[];for(let d=START;d<=EXAM&&d<=today();d=add(d,1)){const r=prg(d);if(r.d!=null||r.m!=null)L.push({g:d,...r})}
+ const L=[];for(let d=START;d<=EXAM&&d<=today();d=add(d,1)){const r=prg(d);if(r.n||r.m!=null)L.push({g:d,...r})}
  const av=(q,a)=>{const v=a.map(r=>r[q]).filter(x=>x!=null);return v.length?v.reduce((x,y)=>x+y,0)/v.length:null},e=$('pgr');
  if(!L.length)return void(e.innerHTML='<p class="mut">İlk paragraf sonucunu yazınca grafiğin burada oluşur.</p>');
- const cut=q=>{const v=L.filter(r=>r[q]!=null);return v.length<10?null:[av(q,v.slice(0,5)),av(q,v.slice(-5))]},say=(q,b)=>{const c=cut(q);return c?`İlk 5 kayıtta ${num(c[0])}${b}, son 5 kayıtta ${num(c[1])}${b}.`:''};
- const W=e.clientWidth||300,H=130,n0=L[0].g,sp=Math.max(13,diff(n0,L.at(-1).g)),x=d=>30+diff(n0,d)/sp*(W-44);
- const ch=(q,ad,b)=>{
+ const cut=q=>{const v=L.filter(r=>r[q]!=null);return v.length<10?null:[av(q,v.slice(0,5)),av(q,v.slice(-5))]},bir=(q,v)=>q==='p'?'%'+Math.round(v):q==='sn'?sny(v):num(v)+' soru',say=q=>{const c=cut(q);return c?`İlk 5 kayıtta ${bir(q,c[0])}, son 5 kayıtta ${bir(q,c[1])}.`:''};
+ const cs=getComputedStyle(e),W=e.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight)||300,H=130,n0=L[0].g,sp=Math.max(13,diff(n0,L.at(-1).g)),x=d=>30+diff(n0,d)/sp*(W-44);
+ const ch=(q,ad)=>{
   const P=L.filter(r=>r[q]!=null);if(!P.length)return'';
-  const hi=q==='d'?20:Math.max(10,Math.ceil(Math.max(...P.map(r=>r.m))/10)*10),y=v=>10+(1-v/hi)*(H-34),A7=av(q,P.slice(-7));
-  return`<div class="pgc"><h4>${ad}</h4><p>Son ${Math.min(7,P.length)} kayıt ortalaması: <b>${num(A7)}${b}</b>${say(q,b)?'<br>'+say(q,b):''}</p><svg role="img" height="${H}" aria-label="${ad}: ${P.slice(-7).map(r=>dm(r.g)+' '+r[q]+b).join(', ')}">${[0,hi/2,hi].map(v=>`<line x1="30" x2="${W-6}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="24" y="${y(v)+4}" text-anchor="end">${num(v)}</text>`).join('')}<text x="30" y="${H-4}">${dm(n0)}</text>${L.length>1&&x(L.at(-1).g)>150?`<text x="${x(L.at(-1).g)+8}" y="${H-4}" text-anchor="end">${dm(L.at(-1).g)}</text>`:''}<polyline points="${P.map(r=>x(r.g)+','+y(r[q])).join(' ')}" fill="none" stroke="var(--mt)" stroke-width="2" stroke-linejoin="round"/>${P.map((r,i)=>P.length<32||i===P.length-1?`<circle cx="${x(r.g)}" cy="${y(r[q])}" r="4" fill="var(--mt)" stroke="var(--card)" stroke-width="2"/>`:'').join('')}</svg></div>`};
- e.innerHTML=ch('d','Doğru sayısı',' doğru')+ch('m','Süre',' dakika')+(H=>H.length?`<div class="tl"><h4>Haftalık değerlendirmeler</h4>${H.map(p=>`<button data-a="phafta" data-v="${p.w}"><span>${dm(p.a)} – ${dm(p.e)}</span><small>${p.not==null?'Not yok':DRC[p.not][0]+', %'+Math.floor(p.yz)}</small></button>`).join('')}</div>`:'')([...Array(20)].map((_,i)=>phaf(20-i)).filter(p=>p.bitti&&(p.K.length||p.w>1)))+`<details><summary>Bütün kayıtlar (${L.length})</summary><div class="tl">${[...L].reverse().map(r=>`<button data-a="goday" data-v="${r.g}"><span>${dm(r.g)}</span><small>${[r.d!=null?r.d+' / 20 doğru':'',r.m!=null?r.m+' dakika':''].filter(Boolean).join(', ')}</small></button>`).join('')}</div></details>`;
+  const hi=q==='p'?100:Math.max(20,Math.ceil(Math.max(...P.map(r=>r[q]))/20)*20),y=v=>10+(1-v/hi)*(H-34),A7=av(q,P.slice(-7));
+  return`<div class="pgc"><h4>${ad}</h4><p>Son ${Math.min(7,P.length)} kayıt ortalaması: <b>${bir(q,A7)}</b>${say(q)?'<br>'+say(q):''}</p><svg role="img" height="${H}" aria-label="${ad}: ${P.slice(-7).map(r=>dm(r.g)+' '+bir(q,r[q])).join(', ')}">${[0,hi/2,hi].map(v=>`<line x1="30" x2="${W-6}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="24" y="${y(v)+4}" text-anchor="end">${num(v)}</text>`).join('')}<text x="30" y="${H-4}">${dm(n0)}</text>${L.length>1&&x(L.at(-1).g)>150?`<text x="${x(L.at(-1).g)+8}" y="${H-4}" text-anchor="end">${dm(L.at(-1).g)}</text>`:''}<polyline points="${P.map(r=>x(r.g)+','+y(r[q])).join(' ')}" fill="none" stroke="var(--mt)" stroke-width="2" stroke-linejoin="round"/>${P.map((r,i)=>P.length<32||i===P.length-1?`<circle cx="${x(r.g)}" cy="${y(r[q])}" r="4" fill="var(--mt)" stroke="var(--card)" stroke-width="2"/>`:'').join('')}</svg></div>`};
+ e.innerHTML=ch('p','Başarı (%)')+ch('n','Çözdüğün soru')+ch('sn','Soru başına süre (saniye)')+(H=>H.length?`<div class="tl"><h4>Haftalık değerlendirmeler</h4>${H.map(p=>`<button data-a="phafta" data-v="${p.w}"><span>${dm(p.a)} – ${dm(p.e)}</span><small>${p.not==null?'Not yok':DRC[p.not][0]+', %'+Math.floor(p.yz)}</small></button>`).join('')}</div>`:'')([...Array(20)].map((_,i)=>phaf(20-i)).filter(p=>p.bitti&&(p.K.length||p.w>1)))+`<details><summary>Bütün kayıtlar (${L.length})</summary><div class="tl">${[...L].reverse().map(r=>`<button data-a="goday" data-v="${r.g}"><span>${dm(r.g)}</span><small>${[r.d!=null?r.d+' / '+r.n+' doğru':r.n?r.n+' soru':'',r.m!=null?r.m+' dakika':''].filter(Boolean).join(', ')}</small></button>`).join('')}</div></details>`;
 }
 
 function flora(T,mo,X,B){
@@ -2120,7 +2122,7 @@ V.addEventListener('input',e=>{
   const id=x.kt.split('|')[0],ts=BY[id],v=sal('kt',id),d=eff(ts);
   if(v.trim)$('kr-'+id).textContent=v;
   else{put('q-'+ts.test,{[ts.tk]:v},800);$('kr-'+id).textContent=tsum(ts);if(tr(ts).n){put('d-'+d,{h:{5:true}},800);$('h-'+d+'-5')?.setAttribute('aria-pressed','true')}
-   if($('sr-'+d)){const g=sog(d);for(const q of 'ndy')$('so-'+d+'-'+q).value=(q==='n'?g.rn:g[q])??'';$('sr-'+d).textContent=syz(g)}}
+   if($('sr-'+d)){const g=sog(d);for(const q of 'ndy')$('so-'+d+'-'+q).value=g['r'+q]??'';$('sr-'+d).textContent=syz(g)}}
  }
  else if(x.so){
   const d=x.so.split('|')[0],v=sal('so',d);
@@ -2129,8 +2131,9 @@ V.addEventListener('input',e=>{
  }
  else if(x.okn){const[i,o]=kit0()||[],n=el.value;if(i||n.trim())put('y',{k:{[i||'k'+Date.now().toString(36)]:{n,...(o?.n?.trim()?{}:{b:today()})}}},800);$('okb').hidden=!n.trim()}
  else if(x.pr){
-  const[d,q]=x.pr.split('|'),v=el.value.trim(),n=v===''?null:+v,ok=n===null||(Number.isInteger(n)&&n>=(q==='m'?1:0)&&n<=(q==='m'?180:20));el.setAttribute('aria-invalid',!ok);
-  if(ok){put('d-'+d,{pr:{[q]:n},...(n===null?{}:{h:{4:true}})},800);if(n!==null)$('h-'+d+'-4')?.setAttribute('aria-pressed','true');dirty=true}
+  const[d,q]=x.pr.split('|'),t=$('pr-'+d+'-m').value.trim(),m=t===''?null:+t,ok=m===null||Number.isInteger(m)&&m>0&&m<=300,v=sal('pr',d);$('pr-'+d+'-m').setAttribute('aria-invalid',!ok);
+  if(v.trim||!ok)$('pt-'+d).textContent=v.trim?v:'Süreyi dakika olarak yaz.';
+  else{const dolu=[v.n,v.d,v.y,m].some(a=>a!=null);put('d-'+d,{pr:{...v,m},...(dolu?{h:{4:true}}:{})},800);if(dolu)$('h-'+d+'-4')?.setAttribute('aria-pressed','true');$('pt-'+d).textContent=pyz(prg(d));dirty=true}
  }
  else if(x.q){const[a,k,q]=x.q.split('|');if((n=val(100))!==undefined){put('e-'+a,{r:{[k]:{[q]:n}}},800);live()}}
  else if(x.y){if((n=val(100))!=null){put('y',{[x.y]:n},800);live()}}
